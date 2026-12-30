@@ -65,6 +65,14 @@ OUT_DIR = ROOT / "docs"
 
 DEFAULT_BASE_URL = "https://lab.atomyfabl.com"
 DEFAULT_CNAME = "lab.atomyfabl.com"
+ADSENSE_CLIENT = "ca-pub-2593360757733558"
+
+
+def render_adsense_head() -> str:
+    """Google AdSense auto-ads — injected once into <head> of every generated page."""
+    return (
+        f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={ADSENSE_CLIENT}" crossorigin="anonymous"></script>\n'
+    )
 SITE_NAME = "FABL Product Lab"
 SITE_TAGLINE = "Ingredient · Formulation · Technology · Evidence"
 DEFAULT_LANG = "ko"
@@ -1242,7 +1250,7 @@ def render_shell(
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="{GOOGLE_FONTS_URL}" rel="stylesheet">
 <link rel="stylesheet" href="{root}/assets/style.css">
-{extra_head}</head>
+{render_adsense_head()}{extra_head}</head>
 <body>
 {render_header(lang_code, root, posts_by_lang, slug=current_slug)}
 {body_html}
@@ -1812,7 +1820,7 @@ def build_root_chooser(base_url: str, default_og: str | None) -> str:
 <link rel="stylesheet" href="assets/style.css">
 <link rel="alternate" hreflang="x-default" href="{html.escape(base_url, quote=True)}/">
 {"".join(f'<link rel="alternate" hreflang="{cfg["code"]}" href="{base_url}/{cfg["code"]}/">' for cfg in LANGS)}
-</head>
+{render_adsense_head()}</head>
 <body class="chooser-page">
 <main id="content" class="chooser">
   <div class="chooser-inner">
@@ -1864,7 +1872,7 @@ def build_404(base_url: str) -> str:
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="{GOOGLE_FONTS_URL}" rel="stylesheet">
 <link rel="stylesheet" href="{path_prefix}/assets/style.css">
-</head>
+{render_adsense_head()}</head>
 <body>
 <main id="content">
   <section class="coming-soon">
@@ -1996,7 +2004,7 @@ def build(base_url: str, cname: str = DEFAULT_CNAME) -> None:
     (OUT_DIR / "assets").mkdir(exist_ok=True)
     for static_file in sorted(STATIC_DIR.iterdir()):
         if static_file.is_file():
-            if static_file.name == "manifest.webmanifest":
+            if static_file.name in ("manifest.webmanifest", "ads.txt"):
                 shutil.copy2(static_file, OUT_DIR / static_file.name)
             else:
                 shutil.copy2(static_file, OUT_DIR / "assets" / static_file.name)
