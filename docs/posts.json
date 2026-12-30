@@ -12,9 +12,31 @@
     "fa",
     "ky"
   ],
-  "generated": "2026-12-30",
-  "count": 27,
+  "generated": "2026-12-31",
+  "count": 36,
   "posts": [
+    {
+      "title": "Atomy Diş Macunu Plus (Propolis Diş Macunu) — 663 ppm florür, ilaç dışı diş macunu, aile için düşük florür tasarımı",
+      "lang": "tr",
+      "date": "2026-12-30",
+      "category": "household",
+      "category_label": "Ev ürünleri",
+      "slug": "004-atomy-toothpaste",
+      "url": "https://lab.atomyfabl.com/tr/004-atomy-toothpaste/",
+      "summary": "Atomy Diş Macunu Plus'ın (eski Propolis Diş Macunu) boyutlara göre fiyatı ve PV'si; ilaç dışı diş macunu olarak 663 ppm florür ve 4 etkin madde; propolis, ksilitol, yeşil çay, mür ve damla sakızı gibi içeriklerin rolü; 6 yaş altı kullanım uyarıları; ihracat sürümleriyle farklar — yalnızca kamuya açık kaynaklarla.",
+      "tags": [
+        "diş macunu",
+        "propolis",
+        "florür",
+        "663ppm",
+        "ilaç dışı ürün",
+        "amino asit yüzey aktif",
+        "ksilitol",
+        "ağız bakımı"
+      ],
+      "image": "https://lab.atomyfabl.com/assets/004-atomy-toothpaste/diagram-ar.webp",
+      "reading_minutes": 14
+    },
     {
       "title": "Atomy Absolute CellActive Cilt Bakımı — 6 ürün 465 mL, 5 fonksiyonel kozmetik ve CellActive kodu·iletim teknolojisinin bilimsel temeli",
       "lang": "tr",
@@ -77,6 +99,28 @@
       ],
       "image": "https://lab.atomyfabl.com/assets/001-what-we-analyze/img-1.png",
       "reading_minutes": 6
+    },
+    {
+      "title": "Atomy Toothpaste+ (ยาสีฟันโพรโพลิส) — ฟลูออไรด์ 663 ppm ยาใช้ภายนอกประเภทยาสีฟัน ออกแบบฟลูออไรด์ต่ำสำหรับครอบครัว",
+      "lang": "th",
+      "date": "2026-12-30",
+      "category": "household",
+      "category_label": "ของใช้ในบ้าน",
+      "slug": "004-atomy-toothpaste",
+      "url": "https://lab.atomyfabl.com/th/004-atomy-toothpaste/",
+      "summary": "ราคาและ PV ตามขนาดของ Atomy Toothpaste+ (เดิมยาสีฟันโพรโพลิส); ฟลูออไรด์ 663 ppm และสารออกฤทธิ์ 4 ชนิดในฐานะยาใช้ภายนอกประเภทยาสีฟัน; บทบาทของโพรโพลิส ไซลิทอล ชาเขียว มดยอบ มาสติก; ข้อควรระวังสำหรับเด็กอายุต่ำกว่า 6 ปี; ความต่างของรุ่นส่งออก — จากแหล่งข้อมูลสาธารณะเท่านั้น",
+      "tags": [
+        "ยาสีฟัน",
+        "โพรโพลิส",
+        "ฟลูออไรด์",
+        "663ppm",
+        "ยาใช้ภายนอก",
+        "สารทำความสะอาดแบบอะมิโน",
+        "ไซลิทอล",
+        "สุขภาพช่องปาก"
+      ],
+      "image": "https://lab.atomyfabl.com/assets/004-atomy-toothpaste/diagram-ar.webp",
+      "reading_minutes": 13
     },
     {
       "title": "Atomy Absolute CellActive Skincare — 6 ชิ้น 465 มล. เครื่องสำอางเพื่อการวิเคราะห์ 5 ชนิด และพื้นฐานทางวิทยาศาสตร์ของเซลล์แอ็กทีฟโค้ด",
@@ -142,6 +186,28 @@
       "reading_minutes": 6
     },
     {
+      "title": "Atomy Toothpaste+ (прополисная зубная паста) — 663 ppm фтора, продукт вне класса лекарств, низкофтористая формула для всей семьи",
+      "lang": "ru",
+      "date": "2026-12-30",
+      "category": "household",
+      "category_label": "Товары для дома",
+      "slug": "004-atomy-toothpaste",
+      "url": "https://lab.atomyfabl.com/ru/004-atomy-toothpaste/",
+      "summary": "Цены и PV по объёмам Atomy Toothpaste+ (ранее прополисная зубная паста); 663 ppm фтора и 4 действующих вещества как продукт вне класса лекарств; роль прополиса, ксилита, зелёного чая, мирры и мастики; предосторожности для детей до 6 лет; отличия экспортных версий — только по открытым источникам.",
+      "tags": [
+        "зубная паста",
+        "прополис",
+        "фтор",
+        "663ppm",
+        "продукт вне класса лекарств",
+        "аминокислотный ПАВ",
+        "ксилит",
+        "гигиена полости рта"
+      ],
+      "image": "https://lab.atomyfabl.com/assets/004-atomy-toothpaste/diagram-ar.webp",
+      "reading_minutes": 14
+    },
+    {
       "title": "Atomy Absolute CellActive Skincare — 6 средств 465 mL, 5 функциональных косметических средств и научная основа кода CellActive",
       "lang": "ru",
       "date": "2026-12-30",
@@ -203,6 +269,28 @@
       ],
       "image": "https://lab.atomyfabl.com/assets/001-what-we-analyze/img-1.png",
       "reading_minutes": 6
+    },
+    {
+      "title": "Atomy Toothpaste+ (прополис тиш пастасы) — 663 ppm фторид, дары катмарынан сырткары тиш пастасы, үй-бүлө үчүн аз фториддүү",
+      "lang": "ky",
+      "date": "2026-12-30",
+      "category": "household",
+      "category_label": "Үй буюмдары",
+      "slug": "004-atomy-toothpaste",
+      "url": "https://lab.atomyfabl.com/ky/004-atomy-toothpaste/",
+      "summary": "Atomy Toothpaste+ (мурда прополис тиш пастасы) баасы жана PV; дары катмарынан сырткары тиш пастасы катары 663 ppm фторид жана 4 активдүү зат; прополис, ксилитол, жашыл чай, мирра жана мастиканын ролу; 6 жаштан төмөн балдар үчүн эскертүүлөр; экспорттук версиялардын айырмасы — ачык булактарга гана таянып.",
+      "tags": [
+        "тиш пастасы",
+        "прополис",
+        "фторид",
+        "663ppm",
+        "дары катмарынан сырткары",
+        "аминокислоталуу ПАВ",
+        "ксилитол",
+        "ооз гигиенасы"
+      ],
+      "image": "https://lab.atomyfabl.com/assets/004-atomy-toothpaste/diagram-ar.webp",
+      "reading_minutes": 13
     },
     {
       "title": "Atomy Absolute CellActive тери камкордугу — 6 каражат 465 мл, 5 функционалдык косметика жана CellActive кодунун илимий негизи",
@@ -268,6 +356,28 @@
       "reading_minutes": 6
     },
     {
+      "title": "애터미 치약 플러스(프로폴리스 치약) — 불소 663 ppm, 의약외품 치약제, 가족용 저불소 설계와 성분의 의미",
+      "lang": "ko",
+      "date": "2026-12-30",
+      "category": "household",
+      "category_label": "생활용품",
+      "slug": "004-atomy-toothpaste",
+      "url": "https://lab.atomyfabl.com/ko/004-atomy-toothpaste/",
+      "summary": "애터미 치약 플러스(구 프로폴리스 치약)의 규격별 가격·PV, 의약외품 치약제로서 불소 663 ppm과 유효성분 4종, 프로폴리스·자일리톨·녹차·몰약·매스틱 등 전성분의 역할, 6세 이하 사용 주의, 수출용 버전과의 차이까지 공개 자료만으로 정리했습니다.",
+      "tags": [
+        "치약",
+        "프로폴리스",
+        "불소",
+        "663ppm",
+        "의약외품",
+        "아미노산계면활성제",
+        "자일리톨",
+        "구강관리"
+      ],
+      "image": "https://lab.atomyfabl.com/assets/004-atomy-toothpaste/diagram-ar.webp",
+      "reading_minutes": 14
+    },
+    {
       "title": "애터미 앱솔루트 셀랙티브 스킨케어 — 6종 465 mL, 기능성 화장품 5종, 그리고 셀랙티브 코드·전달기술의 과학적 근거",
       "lang": "ko",
       "date": "2026-12-30",
@@ -329,6 +439,28 @@
       ],
       "image": "https://lab.atomyfabl.com/assets/001-what-we-analyze/img-1.png",
       "reading_minutes": 5
+    },
+    {
+      "title": "خمیر دندان آتومی پلاس (خمیر دندان بروپولیس) — ۶۶۳ ppm فلوراید، فرآورده بهداشتی خارج از طبقه دارو، طراحی کم‌فلوراید برای خانواده",
+      "lang": "fa",
+      "date": "2026-12-30",
+      "category": "household",
+      "category_label": "محصولات خانگی",
+      "slug": "004-atomy-toothpaste",
+      "url": "https://lab.atomyfabl.com/fa/004-atomy-toothpaste/",
+      "summary": "قیمت و PV اندازه‌های آتومی خمیر دندان پلاس (سابقاً خمیر دندان بروپولیس)؛ ۶۶۳ ppm فلوراید و ۴ ماده مؤثر به‌عنوان فرآورده بهداشتی خارج از طبقه دارو؛ نقش بروپولیس، زایلیتول، چای سبز، مُر و ماستیک؛ هشدارهای کودکان زیر ۶ سال؛ تفاوت نسخه‌های صادراتی — تنها بر پایه منابع عمومی.",
+      "tags": [
+        "خمیر دندان",
+        "بروپولیس",
+        "فلوراید",
+        "663ppm",
+        "خارج از طبقه دارو",
+        "سورفکتانت آمینواسیدی",
+        "زایلیتول",
+        "بهداشت دهان"
+      ],
+      "image": "https://lab.atomyfabl.com/assets/004-atomy-toothpaste/diagram-ar.webp",
+      "reading_minutes": 12
     },
     {
       "title": "آتومی ابسولوت سل‌اکتیو برای مراقبت پوست — ۶ محصول ۴۶۵ میلی‌لیتر، ۵ آرایشی‌بهداشتی عملکردی و پایه علمی کد CellActive",
@@ -394,6 +526,28 @@
       "reading_minutes": 5
     },
     {
+      "title": "Atomy Toothpaste+ (Propolis-Zahnpasta) — 663 ppm Fluorid, Arzneimittel-fremde Zahnpasta, niedrig dosiert für die Familie",
+      "lang": "de",
+      "date": "2026-12-30",
+      "category": "household",
+      "category_label": "Haushaltsprodukte",
+      "slug": "004-atomy-toothpaste",
+      "url": "https://lab.atomyfabl.com/de/004-atomy-toothpaste/",
+      "summary": "Preise und PV der Größen von Atomy Toothpaste+ (früher Propolis-Zahnpasta); 663 ppm Fluorid und 4 Wirkstoffe als Arzneimittel-fremde Zahnpasta; Aufgaben von Propolis, Xylitol, Grüntee, Myrrhe und Mastix; Hinweise für Kinder unter 6 Jahren; Unterschiede zu Exportversionen — nur aus öffentlichen Quellen.",
+      "tags": [
+        "Zahnpasta",
+        "Propolis",
+        "Fluorid",
+        "663ppm",
+        "Arzneimittel-fremd",
+        "Aminosäure-Tensid",
+        "Xylitol",
+        "Mundpflege"
+      ],
+      "image": "https://lab.atomyfabl.com/assets/004-atomy-toothpaste/diagram-ar.webp",
+      "reading_minutes": 14
+    },
+    {
       "title": "Atomy Absolute CellActive Skincare — 6 Produkte, 465 mL, 5 funktionelle Kosmetika und die wissenschaftliche Basis von CellActive Code und Transporttechnologie",
       "lang": "de",
       "date": "2026-12-30",
@@ -457,6 +611,28 @@
       "reading_minutes": 6
     },
     {
+      "title": "Atomy Toothpaste+ (прополисна паста за зъби) — 663 ppm флуор, продукт извън класа на лекарствата, нискофлуорна рецепта за цялото семейство",
+      "lang": "bg",
+      "date": "2026-12-30",
+      "category": "household",
+      "category_label": "Домашни продукти",
+      "slug": "004-atomy-toothpaste",
+      "url": "https://lab.atomyfabl.com/bg/004-atomy-toothpaste/",
+      "summary": "Цени и PV по разфасовки на Atomy Toothpaste+ (бивша прополисна паста); 663 ppm флуор и 4 активни вещества като продукт извън класа на лекарствата; роля на прополиса, ксилитола, зеления чай, мира и мастиката; предупреждения за деца под 6 г.; разлики с експортните версии — само по публични източници.",
+      "tags": [
+        "паста за зъби",
+        "прополис",
+        "флуор",
+        "663ppm",
+        "извън класа на лекарствата",
+        "аминокиселинен ПАВ",
+        "ксилитол",
+        "орална хигиена"
+      ],
+      "image": "https://lab.atomyfabl.com/assets/004-atomy-toothpaste/diagram-ar.webp",
+      "reading_minutes": 13
+    },
+    {
       "title": "Atomy Absolute CellActive Skincare — 6 продукта, 465 mL, 5 функционални козметики и научната основа на CellActive кода и транспортната технология",
       "lang": "bg",
       "date": "2026-12-30",
@@ -518,6 +694,28 @@
       ],
       "image": "https://lab.atomyfabl.com/assets/001-what-we-analyze/img-1.png",
       "reading_minutes": 6
+    },
+    {
+      "title": "أتومي معجون الأسنان بلس (معجون البروبوليس) — ٦٦٣ ppm فلوريد، معجون خارج تصنيف الأدوية، تصميم منخفض الفلوريد للعائلة",
+      "lang": "ar",
+      "date": "2026-12-30",
+      "category": "household",
+      "category_label": "منتجات منزلية",
+      "slug": "004-atomy-toothpaste",
+      "url": "https://lab.atomyfabl.com/ar/004-atomy-toothpaste/",
+      "summary": "أسعار وPV أحجام أتومي معجون الأسنان بلس (سابقاً معجون البروبوليس)؛ ٦٦٣ ppm فلوريد و4 مواد فعّالة كمعجون خارج تصنيف الأدوية؛ دور البروبوليس والزيليتول والشاي الأخضر والمرّ والمستكة؛ تنبيهات الأطفال تحت 6 سنوات؛ فروق نسخ التصدير — من المصادر المعلنة فقط.",
+      "tags": [
+        "معجون أسنان",
+        "بروبوليس",
+        "فلوريد",
+        "663ppm",
+        "خارج تصنيف الأدوية",
+        "منظف أميني",
+        "زيليتول",
+        "صحة الفم"
+      ],
+      "image": "https://lab.atomyfabl.com/assets/004-atomy-toothpaste/diagram-ar.webp",
+      "reading_minutes": 12
     },
     {
       "title": "أتومي أبسولوت سيل أكتيف للعناية بالبشرة — 6 منتجات ٤٦٥ مل، 5 مستحضرات تجميل وظيفية والأساس العلمي لكود CellActive",
