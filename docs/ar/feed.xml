@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>FABL Product Lab — العربية</title>
+    <link>https://lab.atomyfabl.com/ar/</link>
+    <description>نتحقّق من المصادر المعلنة مما لا تذكره صفحة المنتج الرسمية: التركيبة والتقنية والأدلة والتحذيرات. بتسع لغات: الكورية والتركية والبلغارية والروسية والألمانية والعربية والتايلاندية والفارسية والقرغيزية.</description>
+    <language>ar</language>
+    <atom:link href="https://lab.atomyfabl.com/ar/feed.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>ماذا يحلّل مختبر FABL وكيف؟</title>
+      <link>https://lab.atomyfabl.com/ar/001-what-we-analyze/</link>
+      <guid isPermaLink="true">https://lab.atomyfabl.com/ar/001-what-we-analyze/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <description>إلى جانب ما تقوله صفحة المنتج الرسمية نضع بطاقة المكوّنات والبيانات المعلنة وإصدارات الجهات التنظيمية والدراسات، ونكتب بشكل منفصل ما ثبت وما لم يثبت. نبدأ بنشر الطبقات الخمس والمعايير الخمسة التي نقرأ بها المنتج.</description>
+      <language>ar</language>
+      <category>دليل التحليل</category><category>تحليل المنتج</category><category>المكوّنات</category><category>التركيبة</category><category>التقنية</category><category>الأدلة</category><category>التحذيرات</category><enclosure url="https://lab.atomyfabl.com/assets/001-what-we-analyze/img-1.png" type="image/png" length="0"/>
+    </item>
+  </channel>
+</rss>

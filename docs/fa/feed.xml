@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>FABL Product Lab — فارسی</title>
+    <link>https://lab.atomyfabl.com/fa/</link>
+    <description>آنچه صفحهٔ رسمی محصول نمی‌گوید را از منابع عمومی بررسی می‌کنیم: ترکیب، فناوری، شواهد و هشدارها. به ۹ زبان: کره‌ای، ترکی، بلغاری، روسی، آلمانی، عربی، تایلندی، فارسی و قرقیزی.</description>
+    <language>fa-IR</language>
+    <atom:link href="https://lab.atomyfabl.com/fa-IR/feed.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>تحلیل محصول FABL چه چیزی را و چگونه بررسی می‌کند</title>
+      <link>https://lab.atomyfabl.com/fa/001-what-we-analyze/</link>
+      <guid isPermaLink="true">https://lab.atomyfabl.com/fa/001-what-we-analyze/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <description>در کنار آنچه صفحهٔ رسمی محصول می‌گوید، برچسب ترکیبات، داده‌های عمومی، اطلاعیه‌های نهادهای نظارتی و پژوهش‌ها را می‌گذاریم و جداگانه می‌نویسیم چه چیزی تأیید شده و چه چیزی نه. نخستین مطلب، پنج لایه و پنج معیار خواندن محصول را اعلام می‌کند.</description>
+      <language>fa-IR</language>
+      <category>راهنمای تحلیل</category><category>تحلیل محصول</category><category>ترکیبات</category><category>فرمول</category><category>فناوری</category><category>شواهد</category><category>هشدارها</category><enclosure url="https://lab.atomyfabl.com/assets/001-what-we-analyze/img-1.png" type="image/png" length="0"/>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>FABL Product Lab — Кыргызча</title>
+    <link>https://lab.atomyfabl.com/ky/</link>
+    <description>Расмий баракча айтпаган курам, технология, далилдер жана эскертүүлөрдү ачык булактардан текшеребиз. 9 тилде: корей, түрк, болгар, орус, немис, араб, тай, фарсы жана кыргыз.</description>
+    <language>ky-KG</language>
+    <atom:link href="https://lab.atomyfabl.com/ky-KG/feed.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>FABL продукт анализи эмнени жана кантип карайт</title>
+      <link>https://lab.atomyfabl.com/ky/001-what-we-analyze/</link>
+      <guid isPermaLink="true">https://lab.atomyfabl.com/ky/001-what-we-analyze/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Расмий баракча айткандардын жанына курам этикеткасын, ачык маалыматтарды, көзөмөл органдарынын жарыяларын жана изилдөөлөрдү коюп, эмне тастыкталганын, эмне тастыкталбаганын өз-өзүнчө жазабыз. Биринчи макала катары беш катмарды жана беш принципти жарыялайбыз.</description>
+      <language>ky-KG</language>
+      <category>Анализ жолдомосу</category><category>продукт талдоо</category><category>курам</category><category>формула</category><category>технология</category><category>далилдер</category><category>эскертүүлөр</category><enclosure url="https://lab.atomyfabl.com/assets/001-what-we-analyze/img-1.png" type="image/png" length="0"/>
+    </item>
+  </channel>
+</rss>

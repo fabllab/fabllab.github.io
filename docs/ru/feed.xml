@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>FABL Product Lab — Русский</title>
+    <link>https://lab.atomyfabl.com/ru/</link>
+    <description>Проверяем по открытым источникам то, о чём не рассказывает официальная страница: состав, формулу, технологию, доказательства и предостережения. На 9 языках: корейский, турецкий, болгарский, русский, немецкий, арабский, тайский, персидский и киргизский.</description>
+    <language>ru-RU</language>
+    <atom:link href="https://lab.atomyfabl.com/ru-RU/feed.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Что и как рассматривает анализ FABL</title>
+      <link>https://lab.atomyfabl.com/ru/001-what-we-analyze/</link>
+      <guid isPermaLink="true">https://lab.atomyfabl.com/ru/001-what-we-analyze/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Рядом с тем, что говорит официальная страница товара, мы кладём этикетку с составом, открытые данные, документы регуляторов и исследования — и отдельно пишем, что подтверждено, а что нет. Сначала публикуем пять слоёв и пять принципов, по которым читаем продукт.</description>
+      <language>ru-RU</language>
+      <category>Руководство</category><category>разбор</category><category>состав</category><category>формула</category><category>технология</category><category>доказательства</category><category>предостережения</category><enclosure url="https://lab.atomyfabl.com/assets/001-what-we-analyze/img-1.png" type="image/png" length="0"/>
+    </item>
+  </channel>
+</rss>

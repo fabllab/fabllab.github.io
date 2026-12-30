@@ -1,0 +1,199 @@
+{
+  "site": "FABL Product Lab",
+  "base_url": "https://lab.atomyfabl.com",
+  "languages": [
+    "ko",
+    "tr",
+    "bg",
+    "ru",
+    "de",
+    "ar",
+    "th",
+    "fa",
+    "ky"
+  ],
+  "generated": "2026-12-30",
+  "count": 9,
+  "posts": [
+    {
+      "title": "FABL ürün analizi neye, nasıl bakar?",
+      "lang": "tr",
+      "date": "2026-12-30",
+      "category": "guide",
+      "category_label": "Analiz rehberi",
+      "slug": "001-what-we-analyze",
+      "url": "https://lab.atomyfabl.com/tr/001-what-we-analyze/",
+      "summary": "Resmî ürün sayfasının anlattığının yanına içerik tablosunu, kamuya açık verileri, düzenleyici duyuruları ve araştırmaları koyup neyin doğrulandığını, neyin doğrulanmadığını yazıyoruz. Bu laboratuvarın ürünü okuduğu beş katmanı ve beş ilkesini önce açıklıyoruz.",
+      "tags": [
+        "ürün analizi",
+        "içerik",
+        "formül",
+        "teknoloji",
+        "kanıt",
+        "uyarı"
+      ],
+      "image": "https://lab.atomyfabl.com/assets/001-what-we-analyze/img-1.png",
+      "reading_minutes": 6
+    },
+    {
+      "title": "FABL วิเคราะห์ผลิตภัณฑ์อย่างไร และดูอะไรบ้าง",
+      "lang": "th",
+      "date": "2026-12-30",
+      "category": "guide",
+      "category_label": "คู่มือวิเคราะห์",
+      "slug": "001-what-we-analyze",
+      "url": "https://lab.atomyfabl.com/th/001-what-we-analyze/",
+      "summary": "นอกจากสิ่งที่หน้ารายละเอียดอย่างเป็นทางการบอก เราวางฉลากส่วนผสม ข้อมูลที่เปิดเผย ประกาศของหน่วยงานกำกับดูแล และงานวิจัยไว้ข้าง ๆ แล้วแยกบันทึกว่าอะไรยืนยันได้และอะไรยังไม่ได้ บทความแรกจึงประกาศห้าชั้นและห้าเกณฑ์ที่เราใช้อ่านผลิตภัณฑ์",
+      "tags": [
+        "วิเคราะห์ผลิตภัณฑ์",
+        "ส่วนผสม",
+        "สูตร",
+        "เทคโนโลยี",
+        "หลักฐาน",
+        "ข้อควรระวัง"
+      ],
+      "image": "https://lab.atomyfabl.com/assets/001-what-we-analyze/img-1.png",
+      "reading_minutes": 6
+    },
+    {
+      "title": "Что и как рассматривает анализ FABL",
+      "lang": "ru",
+      "date": "2026-12-30",
+      "category": "guide",
+      "category_label": "Руководство",
+      "slug": "001-what-we-analyze",
+      "url": "https://lab.atomyfabl.com/ru/001-what-we-analyze/",
+      "summary": "Рядом с тем, что говорит официальная страница товара, мы кладём этикетку с составом, открытые данные, документы регуляторов и исследования — и отдельно пишем, что подтверждено, а что нет. Сначала публикуем пять слоёв и пять принципов, по которым читаем продукт.",
+      "tags": [
+        "разбор",
+        "состав",
+        "формула",
+        "технология",
+        "доказательства",
+        "предостережения"
+      ],
+      "image": "https://lab.atomyfabl.com/assets/001-what-we-analyze/img-1.png",
+      "reading_minutes": 6
+    },
+    {
+      "title": "FABL продукт анализи эмнени жана кантип карайт",
+      "lang": "ky",
+      "date": "2026-12-30",
+      "category": "guide",
+      "category_label": "Анализ жолдомосу",
+      "slug": "001-what-we-analyze",
+      "url": "https://lab.atomyfabl.com/ky/001-what-we-analyze/",
+      "summary": "Расмий баракча айткандардын жанына курам этикеткасын, ачык маалыматтарды, көзөмөл органдарынын жарыяларын жана изилдөөлөрдү коюп, эмне тастыкталганын, эмне тастыкталбаганын өз-өзүнчө жазабыз. Биринчи макала катары беш катмарды жана беш принципти жарыялайбыз.",
+      "tags": [
+        "продукт талдоо",
+        "курам",
+        "формула",
+        "технология",
+        "далилдер",
+        "эскертүүлөр"
+      ],
+      "image": "https://lab.atomyfabl.com/assets/001-what-we-analyze/img-1.png",
+      "reading_minutes": 6
+    },
+    {
+      "title": "FABL 제품 분석은 무엇을, 어떻게 보는가",
+      "lang": "ko",
+      "date": "2026-12-30",
+      "category": "guide",
+      "category_label": "분석 가이드",
+      "slug": "001-what-we-analyze",
+      "url": "https://lab.atomyfabl.com/ko/001-what-we-analyze/",
+      "summary": "공식 상세페이지가 말하는 것 옆에 성분표·공개 자료·규제 고시·연구를 나란히 놓고 무엇이 확인되고 무엇이 확인되지 않았는지 적습니다. 이 연구소가 제품을 읽는 다섯 층과 다섯 가지 원칙을 먼저 공개합니다.",
+      "tags": [
+        "제품분석",
+        "성분",
+        "배합",
+        "기술",
+        "근거",
+        "주의사항"
+      ],
+      "image": "https://lab.atomyfabl.com/assets/001-what-we-analyze/img-1.png",
+      "reading_minutes": 5
+    },
+    {
+      "title": "تحلیل محصول FABL چه چیزی را و چگونه بررسی می‌کند",
+      "lang": "fa",
+      "date": "2026-12-30",
+      "category": "guide",
+      "category_label": "راهنمای تحلیل",
+      "slug": "001-what-we-analyze",
+      "url": "https://lab.atomyfabl.com/fa/001-what-we-analyze/",
+      "summary": "در کنار آنچه صفحهٔ رسمی محصول می‌گوید، برچسب ترکیبات، داده‌های عمومی، اطلاعیه‌های نهادهای نظارتی و پژوهش‌ها را می‌گذاریم و جداگانه می‌نویسیم چه چیزی تأیید شده و چه چیزی نه. نخستین مطلب، پنج لایه و پنج معیار خواندن محصول را اعلام می‌کند.",
+      "tags": [
+        "تحلیل محصول",
+        "ترکیبات",
+        "فرمول",
+        "فناوری",
+        "شواهد",
+        "هشدارها"
+      ],
+      "image": "https://lab.atomyfabl.com/assets/001-what-we-analyze/img-1.png",
+      "reading_minutes": 5
+    },
+    {
+      "title": "Was FABL-Produktanalysen prüfen – und wie",
+      "lang": "de",
+      "date": "2026-12-30",
+      "category": "guide",
+      "category_label": "Leitfaden",
+      "slug": "001-what-we-analyze",
+      "url": "https://lab.atomyfabl.com/de/001-what-we-analyze/",
+      "summary": "Neben das, was die offizielle Produktseite sagt, legen wir das Etikett mit den Inhaltsstoffen, offene Daten, Behördenveröffentlichungen und Studien – und halten getrennt fest, was bestätigt ist und was nicht. Zuerst veröffentlichen wir die fünf Ebenen und fünf Grundsätze, nach denen wir ein Produkt lesen.",
+      "tags": [
+        "Produktanalyse",
+        "Inhaltsstoffe",
+        "Rezeptur",
+        "Technologie",
+        "Belege",
+        "Hinweise"
+      ],
+      "image": "https://lab.atomyfabl.com/assets/001-what-we-analyze/img-1.png",
+      "reading_minutes": 6
+    },
+    {
+      "title": "Какво и как разглежда анализът на FABL",
+      "lang": "bg",
+      "date": "2026-12-30",
+      "category": "guide",
+      "category_label": "Наръчник",
+      "slug": "001-what-we-analyze",
+      "url": "https://lab.atomyfabl.com/bg/001-what-we-analyze/",
+      "summary": "До това, което казва официалната продуктова страница, слагаме етикета със състава, публичните данни, решенията на регулаторите и изследванията – и записваме какво е потвърдено и какво не. Първо публикуваме петте слоя и петте принципа, по които четем един продукт.",
+      "tags": [
+        "анализ",
+        "състав",
+        "формула",
+        "технология",
+        "доказателства",
+        "предупреждения"
+      ],
+      "image": "https://lab.atomyfabl.com/assets/001-what-we-analyze/img-1.png",
+      "reading_minutes": 6
+    },
+    {
+      "title": "ماذا يحلّل مختبر FABL وكيف؟",
+      "lang": "ar",
+      "date": "2026-12-30",
+      "category": "guide",
+      "category_label": "دليل التحليل",
+      "slug": "001-what-we-analyze",
+      "url": "https://lab.atomyfabl.com/ar/001-what-we-analyze/",
+      "summary": "إلى جانب ما تقوله صفحة المنتج الرسمية نضع بطاقة المكوّنات والبيانات المعلنة وإصدارات الجهات التنظيمية والدراسات، ونكتب بشكل منفصل ما ثبت وما لم يثبت. نبدأ بنشر الطبقات الخمس والمعايير الخمسة التي نقرأ بها المنتج.",
+      "tags": [
+        "تحليل المنتج",
+        "المكوّنات",
+        "التركيبة",
+        "التقنية",
+        "الأدلة",
+        "التحذيرات"
+      ],
+      "image": "https://lab.atomyfabl.com/assets/001-what-we-analyze/img-1.png",
+      "reading_minutes": 5
+    }
+  ]
+}
