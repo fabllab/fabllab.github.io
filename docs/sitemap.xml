@@ -17,6 +17,12 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://lab.atomyfabl.com/ko/005-atomy-toothbrush/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://lab.atomyfabl.com/ko/004-atomy-toothpaste/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
@@ -50,6 +56,12 @@
     <loc>https://lab.atomyfabl.com/tr/about/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://lab.atomyfabl.com/tr/005-atomy-toothbrush/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://lab.atomyfabl.com/tr/004-atomy-toothpaste/</loc>
@@ -87,6 +99,12 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://lab.atomyfabl.com/bg/005-atomy-toothbrush/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://lab.atomyfabl.com/bg/004-atomy-toothpaste/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
@@ -120,6 +138,12 @@
     <loc>https://lab.atomyfabl.com/ru/about/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://lab.atomyfabl.com/ru/005-atomy-toothbrush/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://lab.atomyfabl.com/ru/004-atomy-toothpaste/</loc>
@@ -157,6 +181,12 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://lab.atomyfabl.com/de/005-atomy-toothbrush/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://lab.atomyfabl.com/de/004-atomy-toothpaste/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
@@ -190,6 +220,12 @@
     <loc>https://lab.atomyfabl.com/ar/about/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://lab.atomyfabl.com/ar/005-atomy-toothbrush/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://lab.atomyfabl.com/ar/004-atomy-toothpaste/</loc>
@@ -227,6 +263,12 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://lab.atomyfabl.com/th/005-atomy-toothbrush/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://lab.atomyfabl.com/th/004-atomy-toothpaste/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
@@ -262,6 +304,12 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://lab.atomyfabl.com/fa/005-atomy-toothbrush/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://lab.atomyfabl.com/fa/004-atomy-toothpaste/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
@@ -295,6 +343,12 @@
     <loc>https://lab.atomyfabl.com/ky/about/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://lab.atomyfabl.com/ky/005-atomy-toothbrush/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://lab.atomyfabl.com/ky/004-atomy-toothpaste/</loc>
