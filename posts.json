@@ -13,8 +13,30 @@
     "ky"
   ],
   "generated": "2026-12-31",
-  "count": 36,
+  "count": 45,
   "posts": [
+    {
+      "title": "Atomy Diş Fırçası (ince uçlu) — 0,18 mm'den uç 0,03 mm'ye, altın tozu antibakteriyel testi ve 2 aylık değişim",
+      "lang": "tr",
+      "date": "2026-12-30",
+      "category": "household",
+      "category_label": "Ev ürünleri",
+      "slug": "005-atomy-toothbrush",
+      "url": "https://lab.atomyfabl.com/tr/005-atomy-toothbrush/",
+      "summary": "Atomy normal ve kompakt diş fırçasının adet·fiyat·PV·renk·malzemesi; PBT süper ince kıl 0,18 mm ve ucu 0,03 mm yuvarlatma; altın tozu antibakteriyel iddiası ve KIFA testi (E. coli %98,5·S. aureus %98,8, 24 sa); PCTG gövde·PP kapak·60 °C ısı dayanımı; resmî 2 ay ve diş hekimi 3–4 ay karşılaştırması; yurt dışı fiyatları — yalnızca kamu kaynaklarıyla.",
+      "tags": [
+        "diş fırçası",
+        "ince uç",
+        "altın tozu",
+        "PBT",
+        "PCTG",
+        "antibakteriyel",
+        "değişim aralığı",
+        "ağız bakımı"
+      ],
+      "image": "https://lab.atomyfabl.com/assets/005-atomy-toothbrush/diagram-ar.webp",
+      "reading_minutes": 10
+    },
     {
       "title": "Atomy Diş Macunu Plus (Propolis Diş Macunu) — 663 ppm florür, ilaç dışı diş macunu, aile için düşük florür tasarımı",
       "lang": "tr",
@@ -99,6 +121,28 @@
       ],
       "image": "https://lab.atomyfabl.com/assets/001-what-we-analyze/img-1.png",
       "reading_minutes": 6
+    },
+    {
+      "title": "แปรงสีฟัน Atomy (ขนนุ่มพิเศษ) — จาก 0.18 มม. ถึงปลาย 0.03 มม. การทดสอบผงทอง และรอบเปลี่ยน 2 เดือน",
+      "lang": "th",
+      "date": "2026-12-30",
+      "category": "household",
+      "category_label": "ของใช้ในบ้าน",
+      "slug": "005-atomy-toothbrush",
+      "url": "https://lab.atomyfabl.com/th/005-atomy-toothbrush/",
+      "summary": "จำนวน·ราคา·PV·สี·วัสดุของแปรง Atomy ปกติและคอมแพกต์; PBT ขนนุ่มพิเศษ 0.18 มม. ปลาย 0.03 มม.; การทดสอบผงทอง KIFA (อี.โคไล 98.5%·สแตฟ 98.8%, 24 ชม.); ด้าม PCTG·ฝา PP·60°C; ทางการ 2 เดือน เทียบทันตแพทย์ 3–4 เดือน; ราคาต่างประเทศ — จากแหล่งสาธารณะเท่านั้น",
+      "tags": [
+        "แปรงสีฟัน",
+        "ขนนุ่มพิเศษ",
+        "ผงทอง",
+        "PBT",
+        "PCTG",
+        "ต้านแบคทีเรีย",
+        "รอบเปลี่ยน",
+        "สุขภาพช่องปาก"
+      ],
+      "image": "https://lab.atomyfabl.com/assets/005-atomy-toothbrush/diagram-ar.webp",
+      "reading_minutes": 9
     },
     {
       "title": "Atomy Toothpaste+ (ยาสีฟันโพรโพลิส) — ฟลูออไรด์ 663 ppm ยาใช้ภายนอกประเภทยาสีฟัน ออกแบบฟลูออไรด์ต่ำสำหรับครอบครัว",
@@ -186,6 +230,28 @@
       "reading_minutes": 6
     },
     {
+      "title": "Зубная щётка Atomy (супертонкая щетина) — от 0,18 мм до кончика 0,03 мм, тест золотого порошка и замена раз в 2 месяца",
+      "lang": "ru",
+      "date": "2026-12-30",
+      "category": "household",
+      "category_label": "Товары для дома",
+      "slug": "005-atomy-toothbrush",
+      "url": "https://lab.atomyfabl.com/ru/005-atomy-toothbrush/",
+      "summary": "Количество·цена·PV·цвета·материал обычной и компактной щётки Atomy; PBT супертонкая щетина 0,18 мм и кончик 0,03 мм; тест KIFA на антибактериальный золотой порошок (E. coli 98,5%·S. aureus 98,8%, 24 ч); ручка PCTG·колпачок PP·60 °C; официально 2 месяца против 3–4 месяцев от стоматологов; цены за рубежом — только по открытым источникам.",
+      "tags": [
+        "зубная щётка",
+        "супертонкая щетина",
+        "золотой порошок",
+        "PBT",
+        "PCTG",
+        "антибактериальное",
+        "замена",
+        "гигиена полости рта"
+      ],
+      "image": "https://lab.atomyfabl.com/assets/005-atomy-toothbrush/diagram-ar.webp",
+      "reading_minutes": 10
+    },
+    {
       "title": "Atomy Toothpaste+ (прополисная зубная паста) — 663 ppm фтора, продукт вне класса лекарств, низкофтористая формула для всей семьи",
       "lang": "ru",
       "date": "2026-12-30",
@@ -269,6 +335,28 @@
       ],
       "image": "https://lab.atomyfabl.com/assets/001-what-we-analyze/img-1.png",
       "reading_minutes": 6
+    },
+    {
+      "title": "Atomy тиш щёткасы (суперфин кыл) — 0,18 ммден уч 0,03 ммге, алтын порошок сыноосу жана 2 айда алмаштыруу",
+      "lang": "ky",
+      "date": "2026-12-30",
+      "category": "household",
+      "category_label": "Үй буюмдары",
+      "slug": "005-atomy-toothbrush",
+      "url": "https://lab.atomyfabl.com/ky/005-atomy-toothbrush/",
+      "summary": "Atomy жөнөкөй жана компакт тиш щёткасынын саны·баасы·PV·түстөрү·материалы; PBT суперфин кыл 0,18 мм жана уч 0,03 мм; KIFA алтын порошок сыноосу (E. coli 98,5%·S. aureus 98,8%, 24 с); PCTG сабы·PP капкагы·60 °C; расмий 2 ай vs тиш дарыгерлери 3–4 ай; чет өлкө баалары — ачык булактарга гана таянып.",
+      "tags": [
+        "тиш щёткасы",
+        "суперфин кыл",
+        "алтын порошок",
+        "PBT",
+        "PCTG",
+        "бактерияга каршы",
+        "алмаштыруу",
+        "ооз гигиенасы"
+      ],
+      "image": "https://lab.atomyfabl.com/assets/005-atomy-toothbrush/diagram-ar.webp",
+      "reading_minutes": 10
     },
     {
       "title": "Atomy Toothpaste+ (прополис тиш пастасы) — 663 ppm фторид, дары катмарынан сырткары тиш пастасы, үй-бүлө үчүн аз фториддүү",
@@ -356,6 +444,28 @@
       "reading_minutes": 6
     },
     {
+      "title": "애터미 칫솔 (초미세모) — 0.18 mm에서 끝 0.03 mm, 금분말 항균 시험과 2개월 교체 안내",
+      "lang": "ko",
+      "date": "2026-12-30",
+      "category": "household",
+      "category_label": "생활용품",
+      "slug": "005-atomy-toothbrush",
+      "url": "https://lab.atomyfabl.com/ko/005-atomy-toothbrush/",
+      "summary": "애터미 칫솔 일반·콤팩트의 수량·가격·PV·색상·재질; PBT 슈퍼슬림모 0.18 mm·둥근 끝 0.03 mm 가공; 금분말 항균 주장과 KIFA 시험(대장균 98.5%·포도상구균 98.8%, 24h)의 의미; 칫솔대 PCTG·캡 PP·내열 60°C; 공식 2개월 교체 안내와 치과 권장 3~4개월 비교; 해외 판매 가격 — 공개 자료만으로 정리했습니다.",
+      "tags": [
+        "칫솔",
+        "초미세모",
+        "금분말",
+        "PBT",
+        "PCTG",
+        "항균",
+        "교체주기",
+        "구강관리"
+      ],
+      "image": "https://lab.atomyfabl.com/assets/005-atomy-toothbrush/diagram-ar.webp",
+      "reading_minutes": 13
+    },
+    {
       "title": "애터미 치약 플러스(프로폴리스 치약) — 불소 663 ppm, 의약외품 치약제, 가족용 저불소 설계와 성분의 의미",
       "lang": "ko",
       "date": "2026-12-30",
@@ -439,6 +549,28 @@
       ],
       "image": "https://lab.atomyfabl.com/assets/001-what-we-analyze/img-1.png",
       "reading_minutes": 5
+    },
+    {
+      "title": "مسواک آتومی (موی فوق‌نازک) — از ۰٫۱۸ میلی‌متر تا نوک ۰٫۰۳ میلی‌متر، آزمون پودر طلا و تعویض هر ۲ ماه",
+      "lang": "fa",
+      "date": "2026-12-30",
+      "category": "household",
+      "category_label": "محصولات خانگی",
+      "slug": "005-atomy-toothbrush",
+      "url": "https://lab.atomyfabl.com/fa/005-atomy-toothbrush/",
+      "summary": "تعداد·قیمت·PV·رنگ·جنس مسواک معمولی و کامپکت آتومی؛ PBT موی فوق‌نازک ۰٫۱۸ میلی‌متر و نوک ۰٫۰۳ میلی‌متر؛ آزمون KIFA پودر طلا (ای.کولای ۹۸٫۵٪·استاف ۹۸٫۸٪، ۲۴ ساعت)؛ دسته PCTG·درپوش PP·۶۰ °C؛ رسمی ۲ ماه در برابر ۳–۴ ماه دندان‌پزشکان؛ قیمت خارج — تنها از منابع عمومی.",
+      "tags": [
+        "مسواک",
+        "موی فوق‌نازک",
+        "پودر طلا",
+        "PBT",
+        "PCTG",
+        "ضدباکتری",
+        "تعویض",
+        "بهداشت دهان"
+      ],
+      "image": "https://lab.atomyfabl.com/assets/005-atomy-toothbrush/diagram-ar.webp",
+      "reading_minutes": 8
     },
     {
       "title": "خمیر دندان آتومی پلاس (خمیر دندان بروپولیس) — ۶۶۳ ppm فلوراید، فرآورده بهداشتی خارج از طبقه دارو، طراحی کم‌فلوراید برای خانواده",
@@ -526,6 +658,28 @@
       "reading_minutes": 5
     },
     {
+      "title": "Atomy Zahnbürste (Superfeinborste) — 0,18 mm bis Spitze 0,03 mm, Goldpulver-Antibakterielltest und Wechsel alle 2 Monate",
+      "lang": "de",
+      "date": "2026-12-30",
+      "category": "household",
+      "category_label": "Haushaltsprodukte",
+      "slug": "005-atomy-toothbrush",
+      "url": "https://lab.atomyfabl.com/de/005-atomy-toothbrush/",
+      "summary": "Menge·Preis·PV·Farben·Material der normalen und kompakten Atomy-Zahnbürste; PBT-Superfeinborste 0,18 mm und Spitze 0,03 mm; Goldpulver-Antibakteriellanspruch und KIFA-Test (E. coli 98,5 %·S. aureus 98,8 %, 24 h); PCTG-Stiel·PP-Kappe·60 °C; offiziell 2 Monate vs. Zahnarzt 3–4 Monate; Preise im Ausland — nur aus öffentlichen Quellen.",
+      "tags": [
+        "Zahnbürste",
+        "Superfeinborste",
+        "Goldpulver",
+        "PBT",
+        "PCTG",
+        "antibakteriell",
+        "Wechselintervall",
+        "Mundpflege"
+      ],
+      "image": "https://lab.atomyfabl.com/assets/005-atomy-toothbrush/diagram-ar.webp",
+      "reading_minutes": 10
+    },
+    {
       "title": "Atomy Toothpaste+ (Propolis-Zahnpasta) — 663 ppm Fluorid, Arzneimittel-fremde Zahnpasta, niedrig dosiert für die Familie",
       "lang": "de",
       "date": "2026-12-30",
@@ -611,6 +765,28 @@
       "reading_minutes": 6
     },
     {
+      "title": "Atomy четка за зъби (суперфин косъм) — от 0,18 mm до връх 0,03 mm, тест на златен прах и смяна на 2 месеца",
+      "lang": "bg",
+      "date": "2026-12-30",
+      "category": "household",
+      "category_label": "Домашни продукти",
+      "slug": "005-atomy-toothbrush",
+      "url": "https://lab.atomyfabl.com/bg/005-atomy-toothbrush/",
+      "summary": "Брой·цена·PV·цветове·материал на обикновената и компактната четка Atomy; PBT суперфин косъм 0,18 mm и връх 0,03 mm; тест за антибактериален златен прах KIFA (E. coli 98,5%·S. aureus 98,8%, 24 ч); PCTG дръжка·PP капак·60 °C; официално 2 месеца срещу 3–4 месеца от зъболекарите; цени в чужбина — само от публични източници.",
+      "tags": [
+        "четка за зъби",
+        "суперфин косъм",
+        "златен прах",
+        "PBT",
+        "PCTG",
+        "антибактериално",
+        "смяна",
+        "орална хигиена"
+      ],
+      "image": "https://lab.atomyfabl.com/assets/005-atomy-toothbrush/diagram-ar.webp",
+      "reading_minutes": 10
+    },
+    {
       "title": "Atomy Toothpaste+ (прополисна паста за зъби) — 663 ppm флуор, продукт извън класа на лекарствата, нискофлуорна рецепта за цялото семейство",
       "lang": "bg",
       "date": "2026-12-30",
@@ -694,6 +870,28 @@
       ],
       "image": "https://lab.atomyfabl.com/assets/001-what-we-analyze/img-1.png",
       "reading_minutes": 6
+    },
+    {
+      "title": "فرشاة أسنان أتومي (شعيرات فائقة الدقة) — من 0.18 مم إلى طرف 0.03 مم، اختبار مسحوق الذهب والاستبدال كل شهرين",
+      "lang": "ar",
+      "date": "2026-12-30",
+      "category": "household",
+      "category_label": "منتجات منزلية",
+      "slug": "005-atomy-toothbrush",
+      "url": "https://lab.atomyfabl.com/ar/005-atomy-toothbrush/",
+      "summary": "العدد·السعر·PV·الألوان·المادة للفرشاة العادية والكومباكت من أتومي؛ PBT شعيرة فائقة الدقة 0.18 مم وطرف 0.03 مم؛ اختبار KIFA للمسحوق الذهبي (إشريكية 98.5%·مكورات عنقودية 98.8%، 24 ساعة)؛ مقبض PCTG·غطاء PP·60°م؛ رسمياً شهران مقابل 3–4 أشهر من أطباء الأسنان؛ أسعار الخارج — من المصادر المعلنة فقط.",
+      "tags": [
+        "فرشاة أسنان",
+        "شعيرات فائقة الدقة",
+        "مسحوق الذهب",
+        "PBT",
+        "PCTG",
+        "مضاد للبكتيريا",
+        "الاستبدال",
+        "صحة الفم"
+      ],
+      "image": "https://lab.atomyfabl.com/assets/005-atomy-toothbrush/diagram-ar.webp",
+      "reading_minutes": 9
     },
     {
       "title": "أتومي معجون الأسنان بلس (معجون البروبوليس) — ٦٦٣ ppm فلوريد، معجون خارج تصنيف الأدوية، تصميم منخفض الفلوريد للعائلة",
