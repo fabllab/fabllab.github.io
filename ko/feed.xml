@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>FABL Product Lab — 한국어</title>
+    <link>https://lab.atomyfabl.com/ko/</link>
+    <description>공식 상세페이지가 다 말하지 않는 배합·기술·근거·주의사항까지 공개 자료로 확인해 정리합니다. 한국어·터키어·불가리아어·러시아어·독일어·아랍어·태국어·페르시아어·키르기스어 9개 언어.</description>
+    <language>ko-KR</language>
+    <atom:link href="https://lab.atomyfabl.com/ko-KR/feed.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>FABL 제품 분석은 무엇을, 어떻게 보는가</title>
+      <link>https://lab.atomyfabl.com/ko/001-what-we-analyze/</link>
+      <guid isPermaLink="true">https://lab.atomyfabl.com/ko/001-what-we-analyze/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <description>공식 상세페이지가 말하는 것 옆에 성분표·공개 자료·규제 고시·연구를 나란히 놓고 무엇이 확인되고 무엇이 확인되지 않았는지 적습니다. 이 연구소가 제품을 읽는 다섯 층과 다섯 가지 원칙을 먼저 공개합니다.</description>
+      <language>ko-KR</language>
+      <category>분석 가이드</category><category>제품분석</category><category>성분</category><category>배합</category><category>기술</category><category>근거</category><category>주의사항</category><enclosure url="https://lab.atomyfabl.com/assets/001-what-we-analyze/img-1.png" type="image/png" length="0"/>
+    </item>
+  </channel>
+</rss>
