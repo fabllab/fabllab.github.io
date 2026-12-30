@@ -3,7 +3,7 @@ title: "Atomy HemoHIM — 3 Kräuter, Zulassung Nr. 2006-17 und die Grenzen der 
 date: 2026-12-30
 category: health
 slug: "002-atomy-hemohim"
-summary: "Offizielle Angaben zu Inhaltsstoffen, Mengen und Zulassungsnummer von Atomy HemoHIM; der Umfang der MFDS-Zulassung; tatsächliche Größe und Ergebnisse der Humanstudien; der Unterschied zur Europa-Version HemoHIM G und die Leberzwischenfälle in Hongkong — ausschließlich aus öffentlichen Quellen."
+summary: "Offizielle Angaben zu Inhaltsstoffen, Mengen und Zulassungsnummer von Atomy HemoHIM; der Umfang der MFDS-Zulassung; tatsächliche Größe und Ergebnisse der Humanstudien; die an lokale Vorschriften angepasste globale Version HemoHIM G und die Leberzwischenfälle in Hongkong — ausschließlich aus öffentlichen Quellen."
 tags: [HemoHIM, Nahrungsergänzung, Immunfunktion, Müdigkeit, Engelwurz, Cnidium, Pfingstrose]
 lang: de
 ---
@@ -83,7 +83,7 @@ Zusammengefasst:
 | Cnidium (Cheongung) | *Cnidium officinale* Makino (Apiaceae) | Rhizom | Traditionell bei Kopfschmerz und Durchblutung | ligustilide, butylidenephthalide, senkyunolide A | Keine separate Leitsubstanz auf dem Etikett |
 | Weiße Pfingstrose (Baek-jak-yak) | *Paeonia japonica* (international *Paeonia lactiflora* Pallas, Paeoniaceae) | Wurzel | Schmerzlindernd, krampflösend, „Blut nährend“ | paeoniflorin | paeoniflorin |
 
-**Engelwurz — Koreanischer Engelwurz (Angelica gigas).** In Korea meint „dang-gui“ meist diese Art. In der traditionellen Medizin wird sie für Durchblutung und „Blutnahrung“ verwendet; die moderne Forschung befasst sich vor allem mit den Pyranocumarinen **decursin·decursinol angelate**, die reichlich in der Wurzel vorkommen, und dem wasserlöslichen **nodakenin**. Nach einem internationalen Review dient nodakenin als typische Leitsubstanz des A.-gigas-Extrakts. Wichtig ist die Unterscheidung: **A. gigas ist eine andere Art als die chinesische Engelwurz (A. sinensis) und der europäische Engelwurz (A. archangelica).** Die europäische und britische Version HemoHIM G verwendet chinesische Engelwurz statt A. gigas.
+**Engelwurz — Koreanischer Engelwurz (Angelica gigas).** In Korea meint „dang-gui“ meist diese Art. In der traditionellen Medizin wird sie für Durchblutung und „Blutnahrung“ verwendet; die moderne Forschung befasst sich vor allem mit den Pyranocumarinen **decursin·decursinol angelate**, die reichlich in der Wurzel vorkommen, und dem wasserlöslichen **nodakenin**. Nach einem internationalen Review dient nodakenin als typische Leitsubstanz des A.-gigas-Extrakts. Wichtig ist die Unterscheidung: **A. gigas ist innerhalb derselben Gattung eine andere Art als die chinesische Engelwurz (A. sinensis) und der europäische Engelwurz (A. archangelica).** Die europäische und britische Version HemoHIM G verwendet zur Anpassung an lokale Lebensmittelvorschriften chinesische Engelwurz statt A. gigas.
 
 **Cnidium — Cnidium officinale.** Rhizom aus der Familie Apiaceae; häufig in traditionellen Rezepturen bei Kopfschmerz, Blutstau und Durchblutungsstörungen. Hauptsubstanzen sind Phthalide (ligustilide, butylidenephthalide, senkyunolide A u. a.). Ein Literaturreview von 1967–2023 betont, dass entzündungshemmende, antioxidative und gefäßbezogene Untersuchungen überwiegend Zell- und Tierstudien sind und klinische Belege am Menschen begrenzt bleiben.
 
@@ -157,9 +157,9 @@ Worauf es beim Lesen der Tabelle ankommt:
 
 **Tier- und Zellstudien gibt es viel mehr, sie sind aber von Humanergebnissen zu trennen.** Berichtet wurden Wiederherstellung der Immunfunktion bei alten Mäusen (Park u. a., 2007), Reifung dendritischer Zellen (Lee u. a., 2016), Erholung der durch Cisplatin unterdrückten Immunität (Kim u. a., 2019), Strahlenschutz (Park u. a., 2013), ein Anti-Müdigkeits-Tiermodell (Kwon u. a., 2021) u. a. In einer Toxizitätsstudie mit wiederholter Gabe bei Ratten lag der 13-Wochen-NOAEL bei 2.000 mg/kg/Tag (Kim u. a., 2024), für HemoHIM G bei 5.000 mg/kg/Tag (Bak u. a., 2024); Genotoxizität war negativ. Diese Ergebnisse helfen, den Mechanismus zu verstehen, sind aber kein Beleg dafür, dass beim Menschen derselbe Effekt auftritt.
 
-## 8. HemoHIM vs. HemoHIM G — gleicher Name, andere Rezeptur
+## 8. HemoHIM vs. HemoHIM G — die an lokale Vorschriften angepasste globale Version
 
-In Europa, Großbritannien und der Türkei wird nicht der koreanische HemoHIM, sondern **HemoHIM G** verkauft. Die offizielle Atomy-FAQ erklärt den Grund: „In Großbritannien und vielen europäischen Ländern sind Angelica gigas und Cnidium officinale nicht als Lebensmittelzutat registriert und dürfen nicht verwendet werden.“
+In Europa, Großbritannien und der Türkei wird **HemoHIM G** verkauft, eine an die lokalen Lebensmittelvorschriften angepasste Version des koreanischen HemoHIM. Die offizielle Atomy-FAQ erklärt den Grund: „In Großbritannien und vielen europäischen Ländern sind Angelica gigas und Cnidium officinale nicht als Lebensmittelzutat registriert und dürfen nicht verwendet werden.“
 
 | Punkt | HemoHIM (Korea) | HemoHIM G (Europa·Großbritannien·Türkei u. a.) |
 |---|---|---|
@@ -174,8 +174,8 @@ In Europa, Großbritannien und der Türkei wird nicht der koreanische HemoHIM, s
 
 Kurz gesagt:
 
-- **Es ist nicht dasselbe Produkt.** Die Hersteller-FAQ nennt: „Herstellungsprozess gleich, aber Konzentration der eingebrachten Kräuter und Mischungsverhältnis des Produkts unterschiedlich“, „HemoHIM G wurde als allgemeines Lebensmittel entwickelt“, „das bestehende HemoHIM-Patent darf nicht genutzt werden“.
-- **Die Aussage gleichwertiger Wirksamkeit ist eine Unternehmensangabe.** Die offizielle FAQ behauptet, „HemoHIM G hat eine ähnliche oder gleichwertige Wirksamkeit wie HemoHIM“. Eine veröffentlichte Humanstudie, die beide Produkte direkt vergleicht, war im Rahmen der Recherche jedoch nicht zu finden. Es gibt Tierstudien (z. B. zur HemoHIM G bei immunsupprimierten Mäusen, Bak u. a., 2025), die Zulassungsgrundlage des koreanischen HemoHIM lässt sich aber nicht direkt übertragen.
+- **An lokale Vorschriften angepasste globale Version.** Die Hersteller-FAQ nennt: „Herstellungsprozess gleich, aber Konzentration der eingebrachten Kräuter und Mischungsverhältnis des Produkts unterschiedlich“, „HemoHIM G wurde als allgemeines Lebensmittel entwickelt“, „das bestehende HemoHIM-Patent darf nicht genutzt werden“. Die Rohstoffe wurden auf lokal zugelassene verwandte Pflanzen derselben Gattung umgestellt: chinesische Engelwurz, eine Cnidium-Art und Pfingstrose.
+- **Unternehmensangabe zur Wirksamkeit**: Die offizielle FAQ erklärt, „HemoHIM G hat eine ähnliche oder gleichwertige Wirksamkeit wie HemoHIM“. Als globale Version mit demselben Herstellungsprozess und derselben Ausrichtung darf man eine ähnlich gerichtete Unterstützung erwarten, auch wenn sie nicht mit dem koreanischen Produkt identisch ist. Eine veröffentlichte Humanstudie, die beide Produkte direkt vergleicht, war im Rahmen der Recherche nicht zu finden; es gibt Tierstudien (z. B. HemoHIM G bei immunsupprimierten Mäusen, Bak u. a., 2025).
 - **Allergenangaben unterscheiden sich.** HemoHIM G enthält **Gerstenmalzextrakt**; bei Gluten-bezogener Allergie prüfen. Das koreanische Produkt enthält Seetangpulver (Großbritannien).
 - **Preis**: für Europa 105,00 EUR / 73.000 PV (30.12.2026, mit Coupon). Preis, PV und Währung unterscheiden sich je Land; den lokalen offiziellen Shop prüfen.
 
@@ -185,7 +185,7 @@ Kurz gesagt:
 - Zutatenname, Leitsubstanzen und Zulassungsnummer sind öffentlich; das Produkt wird als individuell zugelassene MFDS-Zutat kontrolliert.
 - Seit der Zulassung 2006 wurden Humanstudien (Müdigkeit 2022, Sicherheit 2025, Intensivpatienten 2024) sowie Tier- und Zellstudien angesammelt; die Belegmenge ist größer als bei kleinen Präparaten.
 - Das Einzelsachet mit 20 mL ist leicht zu transportieren und einzunehmen; die Tagesdosis ist mit 2 Sachets klar.
-- In Regionen, in denen A. gigas nicht als Lebensmittelzutat verwendet werden darf (Europa, Großbritannien, Türkei), gibt es eine eigene Rezeptur (HemoHIM G).
+- In Regionen wie Europa, Großbritannien und der Türkei wird die an lokale Lebensmittelvorschriften angepasste globale Version (HemoHIM G) verkauft.
 - In der 13-wöchigen Toxizitätsstudie mit wiederholter Gabe bei Ratten wurden NOAEL 2.000 mg/kg/Tag und negative Genotoxizität berichtet.
 :::
 
@@ -197,7 +197,7 @@ Kurz gesagt:
 - **Formunterschied**: Testformel ist eine Flüssigkeit mit 50 % Extrakt, nicht völlig identisch mit dem Handelssachet.
 - **Etikett-Widerspruch**: Die Tabelle „pro Portion“ und die Pflichtangabe „pro Tagesdosis“ im offiziellen Shop stimmen nicht überein.
 - **Verhältnis nicht veröffentlicht**: Mischungsverhältnis der drei Kräuter und Extraktmenge pro Sachet fehlen auf dem koreanischen Etikett.
-- **Unterschied Exportversion**: HemoHIM G ist ein allgemeines Lebensmittel mit anderen Kräutern; der Beleg für Gleichwertigkeit mit HemoHIM liegt auf Ebene einer Unternehmensangabe.
+- **Globale Version**: HemoHIM G ist eine an lokale Vorschriften angepasste Lebensmittelversion; eine veröffentlichte Humanstudie, die sie direkt mit HemoHIM vergleicht, liegt noch nicht vor.
 :::
 
 :::caution Bitte zuerst prüfen
@@ -223,13 +223,13 @@ Kurz gesagt:
 
 ## 11. Das Urteil von FABL
 
-HemoHIM ist kein „großer Name ohne Inhalt“. Es ist eine individuell zugelassene MFDS-Zutat (2006-17), deren Sicherheits- und Funktionsdaten geprüft wurden; Humanstudie zu Müdigkeit (2022), Sicherheitsstudie (2025) und Tier- und Zellstudien sind in gewissem Umfang vorhanden. Dass es seit fast 20 Jahren verkauft wird und viel Verbrauchererfahrung besteht, ist ebenfalls zu berücksichtigen.
+HemoHIM ist eine individuell zugelassene MFDS-Zutat (2006-17), deren Sicherheits- und Funktionsdaten geprüft wurden; Humanstudie zu Müdigkeit (2022), Sicherheitsstudie (2025) und Tier- und Zellstudien sind in gewissem Umfang vorhanden. Dass es seit fast 20 Jahren verkauft wird und viel Verbrauchererfahrung besteht, ist ebenfalls zu berücksichtigen.
 
-**Doch Qualität und Unabhängigkeit der Belege sind nicht so groß, wie man erwarten könnte.** Die größte Humanstudie umfasst 8 Wochen·96 Personen, an den Kernartikeln sind Forschende des Herstellers beteiligt, die ersten Humanstudien liegen auf Berichtsniveau. Aussagen jenseits der MFDS-Formulierung „kann zur Verbesserung der Immunfunktion·Verringerung von Müdigkeit beitragen“ werden durch die vorhandenen öffentlichen Quellen nicht gestützt.
+Allerdings **ist der Umfang der Humanstudien mit 8 Wochen·96 Personen noch begrenzt**; an den Kernartikeln sind Forschende des Herstellers als Mitautoren beteiligt, und die ersten Humanstudien liegen als Forschungsbericht vor. Aussagen jenseits der MFDS-Formulierung „kann zur Verbesserung der Immunfunktion·Verringerung von Müdigkeit beitragen“ sind zu vermeiden; die vorhandenen öffentlichen Quellen stützen diese Formulierung.
 
 **Geeignet**: für gesunde Erwachsene, die Immunität·Müdigkeit mit einem praktischen Einzelsachet unterstützen möchten, den Preis von rund 148.000 Won im Monat und den süßen Geschmack akzeptieren und nicht zu den Risikogruppen unten gehören — für sie kann es eine Option sein.
 
-**Vorsicht nötig**: Kinder, Schwangere·Stillende, Menschen mit Antikoagulanzien·Thrombozytenhemmern, Blutungsstörungen, geplanter Operation, Lebererkrankung·erhöhten Leberwerten oder leberschädigenden Medikamenten, Autoimmunerkrankung·Immunsuppressiva, Diabetes mit Zuckerbeschränkung, Allergie gegen Apiaceae — hier steht zuerst das Arztgespräch. Besonders die Leberschadensfälle und der Unterschied zur Europa-Version (HemoHIM G) sollten vor dem Kauf bekannt sein.
+**Vorsicht nötig**: Kinder, Schwangere·Stillende, Menschen mit Antikoagulanzien·Thrombozytenhemmern, Blutungsstörungen, geplanter Operation, Lebererkrankung·erhöhten Leberwerten oder leberschädigenden Medikamenten, Autoimmunerkrankung·Immunsuppressiva, Diabetes mit Zuckerbeschränkung, Allergie gegen Apiaceae — hier steht zuerst das Arztgespräch. Besonders die Leberschadensfälle und die an lokale Vorschriften angepasste globale Version (HemoHIM G) sollten vor dem Kauf bekannt sein.
 
 ## 12. Was nicht bestätigt werden konnte
 

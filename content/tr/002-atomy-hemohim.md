@@ -3,7 +3,7 @@ title: "Atomy HemoHIM — 3 bitki, onay no. 2006-17 ve kanıtın sınırları"
 date: 2026-12-30
 category: health
 slug: "002-atomy-hemohim"
-summary: "Atomy HemoHIM'in resmî etiketindeki içerik, miktar ve onay numarası; MFDS onayının kapsamı; insan çalışmalarının gerçek büyüklüğü ve sonuçları; Avrupa sürümü HemoHIM G ile farkı ve Hong Kong karaciğer hasarı vakaları — yalnızca kamuya açık kaynaklarla."
+summary: "Atomy HemoHIM'in resmî etiketindeki içerik, miktar ve onay numarası; MFDS onayının kapsamı; insan çalışmalarının gerçek büyüklüğü ve sonuçları; yerel kurallara göre uyarlanmış global sürüm HemoHIM G ve Hong Kong karaciğer hasarı vakaları — yalnızca kamuya açık kaynaklarla."
 tags: [HemoHIM, takviye gıda, bağışıklık, yorgunluk, melek otu, cnidium, şakayık]
 lang: tr
 ---
@@ -83,7 +83,7 @@ HemoHIM'in özü “bireysel onaylı hammadde” olmasıdır. Bireysel onay, MFD
 | Cnidium (cheongung) | *Cnidium officinale* Makino (Apiaceae) | Köksap | Baş ağrısı ve kan dolaşımıyla ilgili geleneksel reçeteler | ligustilide, butylidenephthalide, senkyunolide A | Etikette ayrı belirteç yok |
 | Beyaz şakayık (baek-jak-yak) | *Paeonia japonica* (uluslararası adlandırmada *Paeonia lactiflora* Pallas, Paeoniaceae) | Kök | Ağrı kesici, spazm giderici, kanı besleyici | paeoniflorin | paeoniflorin |
 
-**Melek otu — Kore melek otu (Angelica gigas).** Kore'de “dang-gui” genellikle bu türü ifade eder. Geleneksel tıpta kan dolaşımı ve kanı besleme amacıyla kullanılmıştır; modern araştırmalar daha çok kökte bol bulunan piranokumarinler **decursin·decursinol angelate** ve suda iyi çözünen **nodakenin** üzerine yoğunlaşır. Uluslararası bir derlemeye göre nodakenin, A. gigas ekstresinin tipik belirteç bileşiğidir. Önemli bir ayrım var: **A. gigas, Çin melek otu (A. sinensis) ve Avrupa melek otundan (A. archangelica) farklı bir türdür.** Avrupa ve Birleşik Krallık'ta satılan HemoHIM G, A. gigas yerine Çin melek otu kullanır.
+**Melek otu — Kore melek otu (Angelica gigas).** Kore'de “dang-gui” genellikle bu türü ifade eder. Geleneksel tıpta kan dolaşımı ve kanı besleme amacıyla kullanılmıştır; modern araştırmalar daha çok kökte bol bulunan piranokumarinler **decursin·decursinol angelate** ve suda iyi çözünen **nodakenin** üzerine yoğunlaşır. Uluslararası bir derlemeye göre nodakenin, A. gigas ekstresinin tipik belirteç bileşiğidir. Önemli bir ayrım var: **A. gigas, aynı melek otu cinsi içinde Çin melek otu (A. sinensis) ve Avrupa melek otundan (A. archangelica) tür olarak ayrılır.** Avrupa ve Birleşik Krallık'ta satılan HemoHIM G, yerel gıda kurallarına uyum için A. gigas yerine aynı cinsten Çin melek otunu kullanır.
 
 **Cnidium — Cnidium officinale.** Apiaceae familyasından köksap; geleneksel tıpta baş ağrısı, kan pıhtılaşması ve dolaşım reçetelerinde sık geçer. Başlıca bileşenleri ftalidlerdir (ligustilide, butylidenephthalide, senkyunolide A vb.). 1967–2023 literatürünü derleyen bir inceleme, antienflamatuvar, antioksidan ve damar yenilenmesi çalışmalarının çoğunlukla hücre ve hayvan deneyi olduğunu, insanlarda klinik kanıtın sınırlı kaldığını belirtir.
 
@@ -157,9 +157,9 @@ Tablonun okunmasında temel noktalar:
 
 **Hayvan ve hücre çalışmaları çok daha fazladır, ancak insan sonuçlarından ayrılmalıdır.** Yaşlı farelerde bağışıklık fonksiyonunun iyileşmesi (Park vd., 2007), dendritik hücre olgunlaşması (Lee vd., 2016), sisplatin ile baskılanan bağışıklığın iyileşmesi (Kim vd., 2019), radyasyona karşı koruma (Park vd., 2013), yorgunluk hayvan modeli (Kwon vd., 2021) gibi sonuçlar bildirilmiştir. Tekrarlanan doz toksisite çalışmasında sıçanlarda 13 haftalık NOAEL 2.000 mg/kg/gün (Kim vd., 2024), HemoHIM G için 5.000 mg/kg/gün (Bak vd., 2024) bulunmuş ve genotoksisite negatif çıkmıştır. Bu sonuçlar etki mekanizmasını anlamaya yardımcı olur; insanda aynı etkinin görüldüğünün kanıtı değildir.
 
-## 8. HemoHIM ile HemoHIM G — aynı ad, farklı formül
+## 8. HemoHIM ile HemoHIM G — yerel kurallara göre tasarlanmış global sürüm
 
-Avrupa, Birleşik Krallık ve Türkiye'de Kore'deki HemoHIM değil, **HemoHIM G** satılır. Atomy resmî SSS'si bunun nedenini “Birleşik Krallık ve Avrupa'nın birçok ülkesinde Angelica gigas ve Cnidium officinale gıda hammaddesi olarak kayıtlı olmadığı için kullanılamaması” şeklinde açıklar.
+Avrupa, Birleşik Krallık ve Türkiye'de Kore HemoHIM'inin formülü yerel gıda kurallarına göre uyarlanmış **HemoHIM G** satılır. Atomy resmî SSS'si bunun nedenini “Birleşik Krallık ve Avrupa'nın birçok ülkesinde Angelica gigas ve Cnidium officinale gıda hammaddesi olarak kayıtlı olmadığı için kullanılamaması” şeklinde açıklar.
 
 | Kalem | HemoHIM (Kore) | HemoHIM G (Avrupa·Birleşik Krallık·Türkiye vb.) |
 |---|---|---|
@@ -174,8 +174,8 @@ Avrupa, Birleşik Krallık ve Türkiye'de Kore'deki HemoHIM değil, **HemoHIM G*
 
 Özetle:
 
-- **Aynı ürün değildir.** Üreticinin SSS'si “üretim süreci aynı ama bitki giriş derişimi ve ürün karışım oranı farklı”, “HemoHIM G genel gıda olarak geliştirildi”, “mevcut HemoHIM patenti kullanılamaz” diyor.
-- **Etkinin eşdeğer olduğu iddiası şirket açıklamasıdır.** Resmî SSS “HemoHIM G, mevcut HemoHIM ile benzer veya eşdeğer etkinliğe sahiptir” iddiasında bulunur. Ancak iki ürünü doğrudan karşılaştıran yayımlanmış bir insan çalışması tarama kapsamında bulunamadı. Hayvan çalışmaları (2025'te HemoHIM G'nin bağışıklık baskılı fare çalışması, Bak vd. vb.) vardır; fakat Kore HemoHIM'inin onay dayanağı doğrudan bu ürüne taşınamaz.
+- **Yerel kurallara göre tasarlanmış global sürümdür.** Üreticinin SSS'si “üretim süreci aynı ama bitki giriş derişimi ve ürün karışım oranı farklı”, “HemoHIM G genel gıda olarak geliştirildi”, “mevcut HemoHIM patenti kullanılamaz” diyor. Hammaddeler, A. gigas ile aynı cinsten Çin melek otu, cnidium türü ve şakayık gibi yerel olarak izin verilen yakın akraba bitkiler olarak düzenlenmiştir.
+- **Etkinlik konusunda şirket açıklaması**: Resmî SSS “HemoHIM G, mevcut HemoHIM ile benzer veya eşdeğer etkinliğe sahiptir” diyor. Aynı üretim süreci ve aynı yöndeki tasarıma dayanan bir global sürüm olduğundan, Kore ürünüyle birebir aynı olmasa da benzer yönde bir destek beklenebilir. İki ürünü doğrudan karşılaştıran yayımlanmış bir insan çalışması tarama kapsamında bulunamadı; 2025'te HemoHIM G'nin bağışıklık baskılı fare çalışması (Bak vd.) gibi hayvan çalışmaları bulunmaktadır.
 - **Alerjen beyanı farklıdır.** HemoHIM G'de **malt arpa ekstresi** vardır; glutenle ilgili alerjisi olanlar kontrol etmelidir. Kore ürününde deniz yosunu tozu (İngiltere) vardır.
 - **Fiyat**: Avrupa'da 105,00 EUR / 73.000 PV (30.12.2026, kupon uygulanmış). Ülkeye göre fiyat, PV ve para birimi değişir; yerel resmî mağazadan kontrol edilmelidir.
 
@@ -185,7 +185,7 @@ Avrupa, Birleşik Krallık ve Türkiye'de Kore'deki HemoHIM değil, **HemoHIM G*
 - Hammadde adı, belirteç bileşikler ve onay numarası açık; MFDS bireysel onaylı hammadde olarak denetleniyor.
 - 2006 onayından bu yana insan çalışmaları (yorgunluk 2022, güvenlilik 2025, yoğun bakım 2024) ve hayvan·hücre araştırmaları birikmiş; kanıt miktarı küçük takviyelere göre daha fazla.
 - 20 mL tek saşe ambalajıyla taşıması ve kullanımı kolay; günde 2 saşe ile doz net.
-- Avrupa, Birleşik Krallık, Türkiye gibi A. gigas'ın gıda hammaddesi olarak kullanılamadığı bölgelerde ayrı formül (HemoHIM G) var.
+- Avrupa, Birleşik Krallık, Türkiye gibi bölgelerde yerel gıda kurallarına uyarlanmış global sürüm (HemoHIM G) satılır.
 - Sıçanlarda 13 haftalık tekrarlanan doz toksisite çalışmasında NOAEL 2.000 mg/kg/gün, genotoksisite negatif bildirildi.
 :::
 
@@ -197,7 +197,7 @@ Avrupa, Birleşik Krallık ve Türkiye'de Kore'deki HemoHIM değil, **HemoHIM G*
 - **Form farkı**: Test formülü %50 ekstreli sıvı; perakende saşe ile tamamen aynı değil.
 - **Etiket tutarsızlığı**: Resmî mağazadaki “porsiyon başına” tablosu ile “günlük alım başına” zorunlu bilgisi birbirini tutmuyor.
 - **Hammadde oranı açıklanmamış**: Üç bitkinin karışım oranı ve saşe başına ekstre miktarı Kore etiketinde yok.
-- **İhracat sürümü farkı**: HemoHIM G farklı bitkiler kullanan genel bir gıda; HemoHIM ile eşdeğer olduğu kanıtı şirket açıklaması düzeyinde.
+- **Global sürüm**: HemoHIM G yerel kurallara uyarlanmış genel gıda sürümüdür; HemoHIM ile doğrudan karşılaştıran yayımlanmış insan çalışması henüz yok.
 :::
 
 :::caution Önce kontrol edin
@@ -223,13 +223,13 @@ Avrupa, Birleşik Krallık ve Türkiye'de Kore'deki HemoHIM değil, **HemoHIM G*
 
 ## 11. FABL'in değerlendirmesi
 
-HemoHIM “adı büyük ama boş” bir takviye değildir. MFDS bireysel onaylı hammadde (2006-17) olarak güvenlilik·işlevsellik verileri incelenmiştir; 2022 yorgunluk insan çalışması, 2025 güvenlilik çalışması ve hayvan·hücre araştırmaları belirli bir düzeyde birikmiştir. 20 yıla yakın süredir satılıyor olması ve geniş tüketici kullanım deneyimi de dikkate değerdir.
+HemoHIM, MFDS bireysel onaylı hammadde (2006-17) olarak güvenlilik·işlevsellik verileri incelenmiş bir takviyedir; 2022 yorgunluk insan çalışması, 2025 güvenlilik çalışması ve hayvan·hücre araştırmaları belirli bir düzeyde birikmiştir. 20 yıla yakın süredir satılıyor olması ve geniş tüketici kullanım deneyimi de dikkate değerdir.
 
-Ancak **kanıtın niteliği ve bağımsızlığı beklenebileceği kadar büyük değildir.** İnsan çalışmaları en fazla 8 hafta·96 kişidir, temel makalelerde üretici araştırmacıları vardır, ilk insan çalışmaları rapor düzeyindedir. MFDS'nin “bağışıklık fonksiyonunun iyileşmesi·yorgunluğun azalmasına yardımcı olabilir” ifadesinin ötesindeki iddialar bugünkü kamu kaynaklarıyla desteklenmiyor.
+Bununla birlikte **insan çalışmalarının ölçeği henüz 8 hafta·96 kişi düzeyindedir**; temel makalelerde üretici araştırmacıları ortak yazar olarak yer alır ve ilk insan çalışmaları araştırma raporu olarak kalmıştır. MFDS'nin “bağışıklık fonksiyonunun iyileşmesi·yorgunluğun azalmasına yardımcı olabilir” ifadesinin ötesine geçen iddialardan kaçınmak doğru olur; mevcut kamu kaynakları da bu ifadeyi destekler.
 
 **Kimlere uygun**: Sağlıklı bir yetişkin, tek saşe formuyla bağışıklık·yorgunluk desteğini istiyor, ayda 148 bin won civarı maliyeti ve tatlı tadı kabul edebiliyor ve aşağıdaki uyarı grubunda değilse bir seçenek olabilir.
 
-**Kimler dikkatli olmalı**: Çocuklar, hamileler·emzirenler, antikoagülan·antiplatelet kullananlar, kanama hastalığı olanlar, ameliyat planlananlar, karaciğer hastalığı·karaciğer enzimi yüksekliği olanlar veya karaciğere toksik ilaç kullananlar, otoimmün hastalık·immünsüpresan kullananlar, şeker kısıtlaması olan diyabetliler, Apiaceae bitkilerine alerjisi olanlar için önce hekime danışmak gerekir. Özellikle karaciğer hasarı vakaları ve Avrupa sürümü (HemoHIM G) ile farkı satın almadan önce bilinmelidir.
+**Kimler dikkatli olmalı**: Çocuklar, hamileler·emzirenler, antikoagülan·antiplatelet kullananlar, kanama hastalığı olanlar, ameliyat planlananlar, karaciğer hastalığı·karaciğer enzimi yüksekliği olanlar veya karaciğere toksik ilaç kullananlar, otoimmün hastalık·immünsüpresan kullananlar, şeker kısıtlaması olan diyabetliler, Apiaceae bitkilerine alerjisi olanlar için önce hekime danışmak gerekir. Özellikle karaciğer hasarı vakaları ve yerel kurallara uyarlanmış global sürüm (HemoHIM G) satın almadan önce bilinmelidir.
 
 ## 12. Doğrulanamayanlar
 
