@@ -6,16 +6,16 @@ FABL Product Lab은 애터미의 공식 사이트가 아니며, 애터미로부�
 
 ## Homepages
 
-- [한국어 (ko)](https://lab.atomyfabl.com/ko/) — 9 posts
-- [Türkçe (tr)](https://lab.atomyfabl.com/tr/) — 9 posts
-- [Български (bg)](https://lab.atomyfabl.com/bg/) — 9 posts
-- [Русский (ru)](https://lab.atomyfabl.com/ru/) — 9 posts
-- [Deutsch (de)](https://lab.atomyfabl.com/de/) — 9 posts
-- [العربية (ar)](https://lab.atomyfabl.com/ar/) — 9 posts
-- [ไทย (th)](https://lab.atomyfabl.com/th/) — 9 posts
-- [فارسی (fa)](https://lab.atomyfabl.com/fa/) — 9 posts
-- [Кыргызча (ky)](https://lab.atomyfabl.com/ky/) — 9 posts
-- [English (en)](https://lab.atomyfabl.com/en/) — 9 posts
+- [한국어 (ko)](https://lab.atomyfabl.com/ko/) — 11 posts
+- [Türkçe (tr)](https://lab.atomyfabl.com/tr/) — 11 posts
+- [Български (bg)](https://lab.atomyfabl.com/bg/) — 11 posts
+- [Русский (ru)](https://lab.atomyfabl.com/ru/) — 11 posts
+- [Deutsch (de)](https://lab.atomyfabl.com/de/) — 11 posts
+- [العربية (ar)](https://lab.atomyfabl.com/ar/) — 11 posts
+- [ไทย (th)](https://lab.atomyfabl.com/th/) — 11 posts
+- [فارسی (fa)](https://lab.atomyfabl.com/fa/) — 11 posts
+- [Кыргызча (ky)](https://lab.atomyfabl.com/ky/) — 11 posts
+- [English (en)](https://lab.atomyfabl.com/en/) — 11 posts
 
 ## About
 
@@ -43,6 +43,8 @@ FABL Product Lab은 애터미의 공식 사이트가 아니며, 애터미로부�
 - [애터미 알래스카 E-오메가3 — 2캡슐에 EPA·DHA 700 mg, 알래스카 명태·에틸에스테르 공정과 식약처 기능성](https://lab.atomyfabl.com/ko/007-atomy-alaska-e-omega3/) — 2026-12-31
 - [애터미 바이탈컬러 비타민C — 한 포에 500 mg(기준치 500%), 7가지 컬러푸드·감미료와 식약처 기능성](https://lab.atomyfabl.com/ko/008-atomy-color-food-vitamin-c/) — 2027-01-01
 - [애터미 프로바이오틱스 10플러스 친생 유산균 — 한 포에 보장균 30억 CFU, 12종 균주·프리바이오틱스와 장 건강 기능성](https://lab.atomyfabl.com/ko/009-atomy-probiotics-10plus/) — 2027-01-01
+- [애터미 스킨케어 시스템 더페임 — 5종에서 4종으로, 425 mL·96,800원과 기능성 고시·전성분 해부](https://lab.atomyfabl.com/ko/010-atomy-the-fame-skincare/) — 2027-01-01
+- [애터미 한방 헤어 샴푸 — 500 mL·10,300원, 생모단 10%·HGSC 16종 허브, 전성분과 두피 주의사항](https://lab.atomyfabl.com/ko/011-atomy-herbal-shampoo/) — 2027-01-01
 
 ### Türkçe (tr)
 
@@ -55,6 +57,8 @@ FABL Product Lab은 애터미의 공식 사이트가 아니며, 애터미로부�
 - [Atomy Alaska E-Omega 3 — 2 kapsülde EPA+DHA 700 mg, Alaska morinası, etil ester süreci ve MFDS işlevleri](https://lab.atomyfabl.com/tr/007-atomy-alaska-e-omega3/) — 2026-12-31
 - [Atomy Vital Color Vitamin C — Her Stickte 500 mg (%500), 7 Renkli Gıda, Tatlandırıcılar ve MFDS İşlevleri](https://lab.atomyfabl.com/tr/008-atomy-color-food-vitamin-c/) — 2027-01-01
 - [Atomy Probiotics 10+ — Stick Başına Garanti 3 Milyar CFU, 12 Karışık Suş, Prebiyotikler ve Bağırsak Sağlığı İşlevleri](https://lab.atomyfabl.com/tr/009-atomy-probiotics-10plus/) — 2027-01-01
+- [Atomy Skin Care System The Fame — 5'ten 4'e: 425 mL, 96.800 won, işlevsel bildirim ve tam içerik](https://lab.atomyfabl.com/tr/010-atomy-the-fame-skincare/) — 2027-01-01
+- [Atomy Herbal Hair Shampoo — 500 mL, 10.300 won: Saengmodan %10, HGSC 16 bitki, tam içerik ve saç derisi uyarıları](https://lab.atomyfabl.com/tr/011-atomy-herbal-shampoo/) — 2027-01-01
 
 ### Български (bg)
 
@@ -67,6 +71,8 @@ FABL Product Lab은 애터미의 공식 사이트가 아니며, 애터미로부�
 - [Atomy Alaska E-Omega 3 — EPA+DHA 700 mg в 2 капсули, аляскински полок, етилов естер и функции по MFDS](https://lab.atomyfabl.com/bg/007-atomy-alaska-e-omega3/) — 2026-12-31
 - [Atomy Vital Color Vitamin C — 500 mg в един стик (500% от дневната стойност), 7 цветни храни, подсладители и функции по MFDS](https://lab.atomyfabl.com/bg/008-atomy-color-food-vitamin-c/) — 2027-01-01
 - [Atomy Probiotics 10+ — гарантирани 3 милиарда CFU на стик, 12 смесени щама, пребиотици и функции за здраве на червата](https://lab.atomyfabl.com/bg/009-atomy-probiotics-10plus/) — 2027-01-01
+- [Atomy Skin Care System The Fame — от 5 на 4 части: 425 mL за 96 800 вона, функционално обозначение и пълен състав](https://lab.atomyfabl.com/bg/010-atomy-the-fame-skincare/) — 2027-01-01
+- [Atomy Herbal Hair Shampoo — 500 mL за 10 300 вона: Saengmodan 10%, HGSC 16 билки, състав и внимание при скалпа](https://lab.atomyfabl.com/bg/011-atomy-herbal-shampoo/) — 2027-01-01
 
 ### Русский (ru)
 
@@ -79,6 +85,8 @@ FABL Product Lab은 애터미의 공식 사이트가 아니며, 애터미로부�
 - [Atomy Alaska E-Omega 3 — EPA+DHA 700 мг в 2 капсулах, аляскинский минтай, этиловый эфир и функции MFDS](https://lab.atomyfabl.com/ru/007-atomy-alaska-e-omega3/) — 2026-12-31
 - [Atomy Vital Color Vitamin C — 500 мг в стике (500% от суточной нормы), 7 цветных продуктов, подсластители и функции MFDS](https://lab.atomyfabl.com/ru/008-atomy-color-food-vitamin-c/) — 2027-01-01
 - [Atomy Probiotics 10+ — гарантированные 3 млрд CFU в стике, 12 смешанных штаммов, пребиотики и функции для здоровья кишечника](https://lab.atomyfabl.com/ru/009-atomy-probiotics-10plus/) — 2027-01-01
+- [Atomy Skin Care System The Fame — с 5 на 4 средства: 425 mL за 96 800 вон, функциональная пометка и полный состав](https://lab.atomyfabl.com/ru/010-atomy-the-fame-skincare/) — 2027-01-01
+- [Atomy Herbal Hair Shampoo — 500 mL за 10 300 вон: Saengmodan 10%, HGSC 16 трав, состав и меры предосторожности для кожи головы](https://lab.atomyfabl.com/ru/011-atomy-herbal-shampoo/) — 2027-01-01
 
 ### Deutsch (de)
 
@@ -91,6 +99,8 @@ FABL Product Lab은 애터미의 공식 사이트가 아니며, 애터미로부�
 - [Atomy Alaska E-Omega 3 — EPA+DHA 700 mg in 2 Weichkapseln, Alaska-Pollack, Ethylester-Verfahren und MFDS-Aussagen](https://lab.atomyfabl.com/de/007-atomy-alaska-e-omega3/) — 2026-12-31
 - [Atomy Vital Color Vitamin C — 500 mg pro Stick (500 % des Referenzwerts), 7 Farb-Lebensmittel, Süßungsmittel und MFDS-Funktionen](https://lab.atomyfabl.com/de/008-atomy-color-food-vitamin-c/) — 2027-01-01
 - [Atomy Probiotics 10+ — 3 Mrd. CFU garantiert pro Stick, 12 Mischstämme, Präbiotika und Darmgesundheits-Funktionen](https://lab.atomyfabl.com/de/009-atomy-probiotics-10plus/) — 2027-01-01
+- [Atomy Skin Care System The Fame — von 5 auf 4 Teile: 425 mL für 96.800 Won, Funktionsangaben und Inhaltsstoffe](https://lab.atomyfabl.com/de/010-atomy-the-fame-skincare/) — 2027-01-01
+- [Atomy Herbal Hair Shampoo — 500 mL für 10.300 Won: Saengmodan 10 %, HGSC 16 Kräuter, Inhaltsstoffe und Kopfhaut-Hinweise](https://lab.atomyfabl.com/de/011-atomy-herbal-shampoo/) — 2027-01-01
 
 ### العربية (ar)
 
@@ -103,6 +113,8 @@ FABL Product Lab은 애터미의 공식 사이트가 아니며, 애터미로부�
 - [أتومي ألاسكا إي-أوميغا 3 — EPA+DHA 700 ملغ في كبسولتين، بولاك ألاسكا، إستر إيثيلي ووظائف MFDS](https://lab.atomyfabl.com/ar/007-atomy-alaska-e-omega3/) — 2026-12-31
 - [أتومي فيتال كولور فيتامين C — 500 ملغ في كل عبوة (500% من القيمة اليومية)، 7 أطعمة ملوّنة، محليات ووظائف معتمدة من MFDS](https://lab.atomyfabl.com/ar/008-atomy-color-food-vitamin-c/) — 2027-01-01
 - [أتومي بروبيوتيكس 10+ — 3 مليارات CFU مضمونة في كل عبوة، 12 سلالة مختلطة، بريبيوتيك ووظائف صحة الأمعاء](https://lab.atomyfabl.com/ar/009-atomy-probiotics-10plus/) — 2027-01-01
+- [أتومي سكين كير سيستم ذا فيم — من 5 إلى 4 قطع: 425 مل بـ96,800 وون، الإعلان الوظيفي والمكوّنات الكاملة](https://lab.atomyfabl.com/ar/010-atomy-the-fame-skincare/) — 2027-01-01
+- [أتومي شامبو الشعر بالأعشاب — 500 مل بـ10,300 وون: Saengmodan 10%، HGSC 16 عشبة، المكوّنات وتنبيهات فروة الرأس](https://lab.atomyfabl.com/ar/011-atomy-herbal-shampoo/) — 2027-01-01
 
 ### ไทย (th)
 
@@ -115,6 +127,8 @@ FABL Product Lab은 애터미의 공식 사이트가 아니며, 애터미로부�
 - [Atomy Alaska E-Omega 3 — EPA+DHA 700 มก. ใน 2 แคปซูล ปลาพอลล็อกอะแลสกา เอทิลเอสเทอร์ และคุณสมบัติ MFDS](https://lab.atomyfabl.com/th/007-atomy-alaska-e-omega3/) — 2026-12-31
 - [Atomy Vital Color Vitamin C — 500 มก. ต่อซอง (500% ของค่าแนะนำต่อวัน), อาหารสี 7 ชนิด, สารให้ความหวาน และคุณสมบัติที่ MFDS รับรอง](https://lab.atomyfabl.com/th/008-atomy-color-food-vitamin-c/) — 2027-01-01
 - [Atomy Probiotics 10+ — รับประกัน 3 พันล้าน CFU ต่อซอง, 12 สายพันธุ์ผสม, พรีไบโอติก และคุณสมบัติด้านสุขภาพลำไส้](https://lab.atomyfabl.com/th/009-atomy-probiotics-10plus/) — 2027-01-01
+- [Atomy Skin Care System The Fame — จาก 5 เหลือ 4 ชิ้น: 425 มล. 96,800 วอน ประกาศฟังก์ชันและส่วนผสมทั้งหมด](https://lab.atomyfabl.com/th/010-atomy-the-fame-skincare/) — 2027-01-01
+- [Atomy Herbal Hair Shampoo — 500 มล. 10,300 วอน: Saengmodan 10%·HGSC 16 สมุนไพร ส่วนผสมทั้งหมด และข้อควรระวังหนังศีรษะ](https://lab.atomyfabl.com/th/011-atomy-herbal-shampoo/) — 2027-01-01
 
 ### فارسی (fa)
 
@@ -127,6 +141,8 @@ FABL Product Lab은 애터미의 공식 사이트가 아니며, 애터미로부�
 - [آتومی آلاسکا ای-امگا ۳ — ۷۰۰ میلی‌گرم EPA+DHA در ۲ کپسول، پولاک آلاسکا، استر اتیل و عملکردهای MFDS](https://lab.atomyfabl.com/fa/007-atomy-alaska-e-omega3/) — 2026-12-31
 - [آتومی ویتال کالر ویتامین C — ۵۰۰ میلی‌گرم در هر ساشه (۵۰۰٪ ارزش روزانه)، ۷ غذای رنگی، شیرین‌کننده‌ها و عملکردهای مصوب MFDS](https://lab.atomyfabl.com/fa/008-atomy-color-food-vitamin-c/) — 2027-01-01
 - [آتومی پروبیوتیکس ۱۰+ — ۳ میلیارد CFU تضمینی در هر ساشه، ۱۲ سویهٔ ترکیبی، پری‌بیوتیک و عملکردهای سلامت روده](https://lab.atomyfabl.com/fa/009-atomy-probiotics-10plus/) — 2027-01-01
+- [آتومی اسکین کر سیستم د فیم — از ۵ به ۴ عدد: ۴۲۵ میلی‌لیتر، ۹۶٬۸۰۰ وون، اعلام عملکرد و ترکیبات کامل](https://lab.atomyfabl.com/fa/010-atomy-the-fame-skincare/) — 2027-01-01
+- [آتومی شامپوی گیاهی مو — ۵۰۰ میلی‌لیتر، ۱۰٬۳۰۰ وون: Saengmodan ۱۰٪، HGSC ۱۶ گیاه، ترکیبات و هشدارهای پوست سر](https://lab.atomyfabl.com/fa/011-atomy-herbal-shampoo/) — 2027-01-01
 
 ### Кыргызча (ky)
 
@@ -139,6 +155,8 @@ FABL Product Lab은 애터미의 공식 사이트가 아니며, 애터미로부�
 - [Atomy Alaska E-Omega 3 — 2 капсулада EPA+DHA 700 мг, Аляска полок, этил эфири жана MFDS функциялары](https://lab.atomyfabl.com/ky/007-atomy-alaska-e-omega3/) — 2026-12-31
 - [Atomy Vital Color Vitamin C — бир стикте 500 мг (күнүмдүк норманын 500%ы), 7 түстүү азык, таттуулагычтар жана MFDS функциялары](https://lab.atomyfabl.com/ky/008-atomy-color-food-vitamin-c/) — 2027-01-01
 - [Atomy Probiotics 10+ — ар бир стикте 3 млрд CFU кепилдик, 12 аралаш штамм, пребиотиктер жана ичеги саламаттыгынын функциялары](https://lab.atomyfabl.com/ky/009-atomy-probiotics-10plus/) — 2027-01-01
+- [Atomy Skin Care System The Fame — 5тен 4кө: 425 mL, 96 800 вон, функциялык белги жана толук курам](https://lab.atomyfabl.com/ky/010-atomy-the-fame-skincare/) — 2027-01-01
+- [Atomy Herbal Hair Shampoo — 500 mL, 10 300 вон: Saengmodan 10%, HGSC 16 чөп, курамы жана баш тери эскертүүлөрү](https://lab.atomyfabl.com/ky/011-atomy-herbal-shampoo/) — 2027-01-01
 
 ### English (en)
 
@@ -151,6 +169,8 @@ FABL Product Lab은 애터미의 공식 사이트가 아니며, 애터미로부�
 - [Atomy Alaska E-Omega 3 — EPA+DHA 700 mg in 2 Softgels, Alaska Pollock, Ethyl Ester Processing and MFDS Claims](https://lab.atomyfabl.com/en/007-atomy-alaska-e-omega3/) — 2026-12-31
 - [Atomy Vital Color Vitamin C — 500 mg per Stick (500% DV), 7 Colour Foods, Sweeteners and MFDS Functions](https://lab.atomyfabl.com/en/008-atomy-color-food-vitamin-c/) — 2027-01-01
 - [Atomy Probiotics 10+ — 3 Billion CFU Guaranteed per Stick, 12 Mixed Strains, Prebiotics and Gut-Health Functions](https://lab.atomyfabl.com/en/009-atomy-probiotics-10plus/) — 2027-01-01
+- [Atomy Skin Care System The Fame — From 5 Pieces to 4: 425 mL for KRW 96,800, Functional Claims and Full Ingredients](https://lab.atomyfabl.com/en/010-atomy-the-fame-skincare/) — 2027-01-01
+- [Atomy Herbal Hair Shampoo — 500 mL for KRW 10,300: Saengmodan 10%, HGSC 16 Herbs, Full Ingredients and Scalp Cautions](https://lab.atomyfabl.com/en/011-atomy-herbal-shampoo/) — 2027-01-01
 
 ## Resources
 
