@@ -78,9 +78,9 @@ SITE_TAGLINE = "Ingredient · Formulation · Technology · Evidence"
 DEFAULT_LANG = "ko"
 CHARS_PER_MINUTE_BY_LANG = {
     "ko": 480, "tr": 1000, "de": 1000, "bg": 950, "ru": 950, "ky": 950,
-    "ar": 900, "fa": 900, "th": 900,
+    "ar": 900, "fa": 900, "th": 900, "en": 1000,
 }
-LANGS_ALL_ORDER = ["ko", "tr", "bg", "ru", "de", "ar", "th", "fa", "ky"]
+LANGS_ALL_ORDER = ["ko", "tr", "bg", "ru", "de", "ar", "th", "fa", "ky", "en"]
 GOOGLE_FONTS_URL = (
     "https://fonts.googleapis.com/css2?"
     "family=Noto+Sans+KR:wght@400;500;700;900&"
@@ -104,6 +104,7 @@ SHARE_I18N = {
     "th": {"title": "แชร์บทความนี้", "copy": "คัดลอกลิงก์", "copied": "คัดลอกแล้ว!", "share": "แชร์"},
     "fa": {"title": "اشتراک‌گذاری این مطلب", "copy": "کپی پیوند", "copied": "کپی شد!", "share": "اشتراک‌گذاری"},
     "ky": {"title": "Бул макаланы бөлүшүү", "copy": "Шилтемени көчүрүү", "copied": "Көчүрүлдү!", "share": "Бөлүшүү"},
+    "en": {"title": "Share this article", "copy": "Copy link", "copied": "Copied!", "share": "Share"},
 }
 
 SHARE_ICONS = {
@@ -150,29 +151,29 @@ BRAND_SVG = (
 
 UI_LCL = {
     "ko": "ko-KR", "tr": "tr-TR", "bg": "bg-BG", "ru": "ru-RU", "de": "de-DE",
-    "ar": "ar", "th": "th-TH", "fa": "fa-IR", "ky": "ky-KG",
+    "ar": "ar", "th": "th-TH", "fa": "fa-IR", "ky": "ky-KG", "en": "en",
 }
 
 # Category filter — order matters (first = default). "guide" holds methodology articles.
 CATEGORIES = ["all", "health", "skincare", "household", "compare", "guide"]
 CATEGORY_LABELS = {
     "all": {"ko": "전체", "tr": "Tümü", "bg": "Всички", "ru": "Все", "de": "Alle",
-            "ar": "الكل", "th": "ทั้งหมด", "fa": "همه", "ky": "Баары"},
+            "ar": "الكل", "th": "ทั้งหมด", "fa": "همه", "ky": "Баары", "en": "All"},
     "health": {"ko": "건강기능식품", "tr": "Takviye", "bg": "Хранителни добавки", "ru": "БАДы",
                "de": "Nahrungsergänzung", "ar": "المكمّلات الغذائية", "th": "ผลิตภัณฑ์เสริมอาหาร",
-               "fa": "مکمل‌های غذایی", "ky": "Тамактануу кошумчалары"},
+               "fa": "مکمل‌های غذایی", "ky": "Тамактануу кошумчалары", "en": "Supplements"},
     "skincare": {"ko": "스킨케어", "tr": "Cilt bakımı", "bg": "Грижа за кожата", "ru": "Уход за кожей",
                  "de": "Hautpflege", "ar": "العناية بالبشرة", "th": "สกินแคร์",
-                 "fa": "مراقبت پوست", "ky": "Тери камкордугу"},
+                 "fa": "مراقبت پوست", "ky": "Тери камкордугу", "en": "Skincare"},
     "household": {"ko": "생활용품", "tr": "Ev ürünleri", "bg": "Домашни продукти", "ru": "Товары для дома",
                   "de": "Haushaltsprodukte", "ar": "منتجات منزلية", "th": "ของใช้ในบ้าน",
-                  "fa": "محصولات خانگی", "ky": "Үй буюмдары"},
+                  "fa": "محصولات خانگی", "ky": "Үй буюмдары", "en": "Household"},
     "compare": {"ko": "비교·분석", "tr": "Karşılaştırma", "bg": "Сравнения", "ru": "Сравнения",
                 "de": "Vergleiche", "ar": "مقارنات", "th": "เปรียบเทียบ",
-                "fa": "مقایسه‌ها", "ky": "Салыштыруу"},
+                "fa": "مقایسه‌ها", "ky": "Салыштыруу", "en": "Comparisons"},
     "guide": {"ko": "분석 가이드", "tr": "Analiz rehberi", "bg": "Наръчник", "ru": "Руководство",
               "de": "Leitfaden", "ar": "دليل التحليل", "th": "คู่มือวิเคราะห์",
-              "fa": "راهنمای تحلیل", "ky": "Анализ жолдомосу"},
+              "fa": "راهنمای تحلیل", "ky": "Анализ жолдомосу", "en": "Analysis guide"},
 }
 
 LANGS = [
@@ -185,7 +186,7 @@ LANGS = [
         "ui": {
             "home_title_plain": "제품을, 성분부터 깊이 읽는 연구소",
             "home_title_html": '제품을, 성분부터<br><span class="accent">깊이 읽는 연구소</span>',
-            "home_sub": "공식 상세페이지가 다 말하지 않는 배합·기술·근거·주의사항까지 공개 자료로 확인해 정리합니다. 한국어·터키어·불가리아어·러시아어·독일어·아랍어·태국어·페르시아어·키르기스어 9개 언어.",
+            "home_sub": "공식 상세페이지가 다 말하지 않는 배합·기술·근거·주의사항까지 공개 자료로 확인해 정리합니다. 한국어·터키어·불가리아어·러시아어·독일어·아랍어·태국어·페르시아어·키르기스어·영어 10개 언어.",
             "hero_note": "애터미 공식 사이트가 아닌 독립 분석 사이트입니다. 질병의 진단·치료·예방을 위한 정보가 아니며, 개인별 결과나 수입을 보장하지 않습니다.",
             "principles_title": "우리가 보는 다섯 가지 층",
             "principles": [
@@ -226,7 +227,7 @@ LANGS = [
         "ui": {
             "home_title_plain": "Ürünleri içeriğinden başlayarak derinlemesine okuyan laboratuvar",
             "home_title_html": 'Ürünleri içeriğinden başlayarak<br><span class="accent">derinlemesine okuyoruz</span>',
-            "home_sub": "Resmî ürün sayfasının anlatmadığı formül, teknoloji, kanıt ve uyarıları açık kaynaklardan kontrol edip düzenliyoruz. Korece, Türkçe, Bulgarca, Rusça, Almanca, Arapça, Tayca, Farsça ve Kırgızca: 9 dil.",
+            "home_sub": "Resmî ürün sayfasının anlatmadığı formül, teknoloji, kanıt ve uyarıları açık kaynaklardan kontrol edip düzenliyoruz. Korece, Türkçe, Bulgarca, Rusça, Almanca, Arapça, Tayca, Farsça, Kırgızca ve İngilizce: 10 dil.",
             "hero_note": "Burası Atomy'nin resmî sitesi değil, bağımsız bir inceleme sitesidir. Hastalıkların tanı, tedavi veya önlenmesine yönelik bilgi değildir; kişisel sonuç ya da gelir garantisi vermez.",
             "principles_title": "Baktığımız beş katman",
             "principles": [
@@ -267,7 +268,7 @@ LANGS = [
         "ui": {
             "home_title_plain": "Лаборатория, която чете продуктите от съставките навътре",
             "home_title_html": 'Четем продуктите от съставките<br><span class="accent">надълбоко</span>',
-            "home_sub": "Проверяваме по публични източници това, което официалната страница не разказва: формула, технология, доказателства и предупреждения. На 9 езика: корейски, турски, български, руски, немски, арабски, тайландски, персийски и киргизки.",
+            "home_sub": "Проверяваме по публични източници това, което официалната страница не разказва: формула, технология, доказателства и предупреждения. На 10 езика: корейски, турски, български, руски, немски, арабски, тайландски, персийски, киргизки и английски.",
             "hero_note": "Това не е официалният сайт на Atomy, а независим анализ. Информацията не е за диагностика, лечение или профилактика на заболявания и не гарантира индивидуален резултат или доход.",
             "principles_title": "Петте слоя, които разглеждаме",
             "principles": [
@@ -308,7 +309,7 @@ LANGS = [
         "ui": {
             "home_title_plain": "Лаборатория, которая читает продукты начиная с состава",
             "home_title_html": 'Читаем продукты начиная<br><span class="accent">с состава</span>',
-            "home_sub": "Проверяем по открытым источникам то, о чём не рассказывает официальная страница: состав, формулу, технологию, доказательства и предостережения. На 9 языках: корейский, турецкий, болгарский, русский, немецкий, арабский, тайский, персидский и киргизский.",
+            "home_sub": "Проверяем по открытым источникам то, о чём не рассказывает официальная страница: состав, формулу, технологию, доказательства и предостережения. На 10 языках: корейский, турецкий, болгарский, русский, немецкий, арабский, тайский, персидский, киргизский и английский.",
             "hero_note": "Это не официальный сайт Atomy, а независимый разбор. Информация не предназначена для диагностики, лечения или профилактики заболеваний и не гарантирует личный результат или доход.",
             "principles_title": "Пять слоёв, которые мы смотрим",
             "principles": [
@@ -349,7 +350,7 @@ LANGS = [
         "ui": {
             "home_title_plain": "Ein Labor, das Produkte von den Inhaltsstoffen her liest",
             "home_title_html": 'Produkte von den Inhaltsstoffen<br><span class="accent">her gelesen</span>',
-            "home_sub": "Wir prüfen anhand öffentlicher Quellen, was die offizielle Produktseite nicht erzählt: Rezeptur, Technologie, Belege und Hinweise. In 9 Sprachen: Koreanisch, Türkisch, Bulgarisch, Russisch, Deutsch, Arabisch, Thailändisch, Persisch und Kirgisisch.",
+            "home_sub": "Wir prüfen anhand öffentlicher Quellen, was die offizielle Produktseite nicht erzählt: Rezeptur, Technologie, Belege und Hinweise. In 10 Sprachen: Koreanisch, Türkisch, Bulgarisch, Russisch, Deutsch, Arabisch, Thailändisch, Persisch, Kirgisisch und Englisch.",
             "hero_note": "Dies ist keine offizielle Atomy-Seite, sondern eine unabhängige Analyse. Die Inhalte dienen nicht der Diagnose, Behandlung oder Vorbeugung von Krankheiten und versprechen weder persönliche Ergebnisse noch Einkommen.",
             "principles_title": "Fünf Ebenen, die wir betrachten",
             "principles": [
@@ -390,7 +391,7 @@ LANGS = [
         "ui": {
             "home_title_plain": "مختبر يقرأ المنتجات بدءًا من المكوّنات",
             "home_title_html": 'نقرأ المنتجات بدءًا من<br><span class="accent">المكوّنات</span>',
-            "home_sub": "نتحقّق من المصادر المعلنة مما لا تذكره صفحة المنتج الرسمية: التركيبة والتقنية والأدلة والتحذيرات. بتسع لغات: الكورية والتركية والبلغارية والروسية والألمانية والعربية والتايلاندية والفارسية والقرغيزية.",
+            "home_sub": "نتحقّق من المصادر المعلنة مما لا تذكره صفحة المنتج الرسمية: التركيبة والتقنية والأدلة والتحذيرات. بعشر لغات: الكورية والتركية والبلغارية والروسية والألمانية والعربية والتايلاندية والفارسية والقرغيزية والإنجليزية.",
             "hero_note": "هذا موقع تحليل مستقل وليس الموقع الرسمي لـ Atomy. المعلومات ليست لتشخيص الأمراض أو علاجها أو الوقاية منها، ولا تضمن نتيجة شخصية أو دخلًا.",
             "principles_title": "خمس طبقات ننظر إليها",
             "principles": [
@@ -431,7 +432,7 @@ LANGS = [
         "ui": {
             "home_title_plain": "ห้องแล็บที่อ่านผลิตภัณฑ์เริ่มจากส่วนผสม",
             "home_title_html": 'อ่านผลิตภัณฑ์เริ่มจาก<br><span class="accent">ส่วนผสม</span>',
-            "home_sub": "เราตรวจสอบจากแหล่งข้อมูลที่เปิดเผย ในสิ่งที่หน้ารายละเอียดอย่างเป็นทางการไม่ได้บอก ทั้งสูตร ส่วนผสม เทคโนโลยี หลักฐาน และข้อควรระวัง เผยแพร่ 9 ภาษา: เกาหลี ตุรกี บัลแกเรีย รัสเซีย เยอรมัน อาหรับ ไทย เปอร์เซีย และคีร์กีซ",
+            "home_sub": "เราตรวจสอบจากแหล่งข้อมูลที่เปิดเผย ในสิ่งที่หน้ารายละเอียดอย่างเป็นทางการไม่ได้บอก ทั้งสูตร ส่วนผสม เทคโนโลยี หลักฐาน และข้อควรระวัง เผยแพร่ 10 ภาษา: เกาหลี ตุรกี บัลแกเรีย รัสเซีย เยอรมัน อาหรับ ไทย เปอร์เซีย คีร์กีซ และอังกฤษ",
             "hero_note": "ที่นี่ไม่ใช่เว็บไซต์ทางการของ Atomy แต่เป็นการวิเคราะห์อิสระ ข้อมูลนี้ไม่ใช่คำแนะนำเพื่อวินิจฉัย รักษา หรือป้องกันโรค และไม่รับประกันผลลัพธ์ส่วนบุคคลหรือรายได้",
             "principles_title": "ห้าชั้นที่เราดู",
             "principles": [
@@ -472,7 +473,7 @@ LANGS = [
         "ui": {
             "home_title_plain": "آزمایشگاهی که محصول را از ترکیبات می‌خواند",
             "home_title_html": 'محصول را از ترکیبات<br><span class="accent">می‌خوانیم</span>',
-            "home_sub": "آنچه صفحهٔ رسمی محصول نمی‌گوید را از منابع عمومی بررسی می‌کنیم: ترکیب، فناوری، شواهد و هشدارها. به ۹ زبان: کره‌ای، ترکی، بلغاری، روسی، آلمانی، عربی، تایلندی، فارسی و قرقیزی.",
+            "home_sub": "آنچه صفحهٔ رسمی محصول نمی‌گوید را از منابع عمومی بررسی می‌کنیم: ترکیب، فناوری، شواهد و هشدارها. به ۱۰ زبان: کره‌ای، ترکی، بلغاری، روسی، آلمانی، عربی، تایلندی، فارسی، قرقیزی و انگلیسی.",
             "hero_note": "این سایت رسمی Atomy نیست و یک تحلیل مستقل است. اطلاعات آن برای تشخیص، درمان یا پیشگیری بیماری نیست و نتیجهٔ فردی یا درآمد را تضمین نمی‌کند.",
             "principles_title": "پنج لایه‌ای که می‌بینیم",
             "principles": [
@@ -513,7 +514,7 @@ LANGS = [
         "ui": {
             "home_title_plain": "Продуктуну курамынан баштап терең окуган лаборатория",
             "home_title_html": 'Продуктуну курамынан баштап<br><span class="accent">терең окуйбуз</span>',
-            "home_sub": "Расмий баракча айтпаган курам, технология, далилдер жана эскертүүлөрдү ачык булактардан текшеребиз. 9 тилде: корей, түрк, болгар, орус, немис, араб, тай, фарсы жана кыргыз.",
+            "home_sub": "Расмий баракча айтпаган курам, технология, далилдер жана эскертүүлөрдү ачык булактардан текшеребиз. 10 тилде: корей, түрк, болгар, орус, немис, араб, тай, фарсы, кыргыз жана англис.",
             "hero_note": "Бул Atomy'нин расмий сайты эмес, көз карандысыз талдоо. Маалымат ооруну аныктоо, дарылоо же алдын алуу үчүн эмес, жеке натыйжага же кирешеге кепилдик бербейт.",
             "principles_title": "Биз караган беш катмар",
             "principles": [
@@ -543,6 +544,47 @@ LANGS = [
             "coming_body": "Жакында бул тилде да продукт талдоолору чыгат. Макала кошулганда бул барак өзү толукталат.",
             "coming_back": "Корей баракчасына өтүү",
             "home": "Башкы бет",
+        },
+    },
+    {
+        "code": "en",
+        "label": "English",
+        "html_lang": "en",
+        "dir": "ltr",
+        "og_locale": "en_US",
+        "ui": {
+            "home_title_plain": "A lab that reads products from the ingredients up",
+            "home_title_html": 'Reading products from the<br><span class="accent">ingredients up</span>',
+            "home_sub": "We check public sources for what the official product page doesn't tell you — formulation, technology, evidence and cautions. In 10 languages: Korean, Turkish, Bulgarian, Russian, German, Arabic, Thai, Persian, Kyrgyz and English.",
+            "hero_note": "This is an independent analysis site, not Atomy's official site. It is not information for diagnosing, treating or preventing disease, and does not guarantee individual results or income.",
+            "principles_title": "The five layers we look at",
+            "principles": [
+                ["Ingredients", "What is inside — the declared ingredient names, amounts per daily intake, excipients and additives."],
+                ["Formulation", "How it is put together — the ratios of amounts, the combination of ingredients used together, the design for absorption and stability."],
+                ["Technology", "What process it went through — explained only on the basis of published processes, patents and test data; what isn't published stays 'not confirmable'."],
+                ["Evidence", "What backs it up — we cite public research and regulator notices, and separate ingredient studies from finished-product studies."],
+                ["Cautions", "Who should be careful — conditions to check first, such as allergies, medications, pregnancy and breastfeeding, and around surgery."],
+            ],
+            "latest": "Analyses",
+            "all_posts": "All articles",
+            "read": "Read",
+            "min_read": "{n} min read",
+            "prev": "Previous article",
+            "next": "Next article",
+            "back_all": "Back to all articles",
+            "posts_count": "{n} articles",
+            "filter_label": "Category",
+            "filter_empty": "There are no articles in this category yet. A new analysis will appear here automatically.",
+            "about": "About the lab",
+            "cta_about": "About the lab",
+            "cta_post": "Read our criteria",
+            "footer_note": "Ingredient · Formulation · Technology · Evidence · Cautions — reading products from public sources.",
+            "disclaimer": "FABL Product Lab is not the official Atomy site. The articles are reference information compiled from public sources — not medical information and not an income guarantee.",
+            "coming_tag": "Coming soon",
+            "coming_title": "Analyses in this language are in preparation",
+            "coming_body": "Product analyses will appear in this language soon. This page fills in automatically when an article is added.",
+            "coming_back": "Go to the Korean home",
+            "home": "Home",
         },
     },
 ]
@@ -964,6 +1006,7 @@ MONTHS = {
     "th": ["มกราคม", "กุมภาพันธ์", "มีนาคม", "เมษายน", "พฤษภาคม", "มิถุนายน", "กรกฎาคม", "สิงหาคม", "กันยายน", "ตุลาคม", "พฤศจิกายน", "ธันวาคม"],
     "fa": ["ژانویه", "فوریه", "مارس", "آوریل", "مه", "ژوئن", "ژوئیه", "اوت", "سپتامبر", "اکتبر", "نوامبر", "دسامبر"],
     "ky": ["январь", "февраль", "март", "апрель", "май", "июнь", "июль", "август", "сентябрь", "октябрь", "ноябрь", "декабрь"],
+    "en": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"],
 }
 
 
@@ -974,6 +1017,9 @@ def format_date(date_str: str, lang: str, long: bool = False) -> str:
         return date_str
     if lang == "ko":
         return f"{y}년 {m}월 {d}일" if long else f"{y}. {m}. {d}."
+    if lang == "en":
+        name = MONTHS["en"][m - 1]
+        return f"{name} {d}, {y}" if long else f"{name[:3]} {d}, {y}"
     if lang == "th":
         by = y + 543
         if long:
@@ -1782,6 +1828,7 @@ CHOOSER_INTRO = {
     "th": "เลือกภาษา",
     "fa": "زبان را انتخاب کنید",
     "ky": "Тилди тандаңыз",
+    "en": "Choose a language",
 }
 
 
@@ -1799,14 +1846,14 @@ def build_root_chooser(base_url: str, default_og: str | None) -> str:
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{SITE_NAME} — 제품 분석 · 9개국어</title>
-<meta name="description" content="FABL Product Lab — 공개 자료로 제품의 성분·배합·기술·근거·주의사항을 분석하는 다국어 연구소 (한국어 · Türkçe · Български · Русский · Deutsch · العربية · ไทย · فارسی · Кыргызча)">
+<title>{SITE_NAME} — 제품 분석 · 10개국어</title>
+<meta name="description" content="FABL Product Lab — 공개 자료로 제품의 성분·배합·기술·근거·주의사항을 분석하는 다국어 연구소 (한국어 · Türkçe · Български · Русский · Deutsch · العربية · ไทย · فارسی · Кыргызча · English)">
 <link rel="canonical" href="{html.escape(base_url, quote=True)}/">
 <meta name="theme-color" content="#0b2b2d">
 <meta property="og:site_name" content="{SITE_NAME}">
 <meta property="og:type" content="website">
 <meta property="og:title" content="{SITE_NAME}">
-<meta property="og:description" content="제품을 성분부터 깊이 읽는 연구소 · 9개국어">
+<meta property="og:description" content="제품을 성분부터 깊이 읽는 연구소 · 10개국어">
 <meta property="og:url" content="{html.escape(base_url, quote=True)}/">
 {og_image}
 <meta name="twitter:card" content="summary_large_image">
@@ -1960,7 +2007,7 @@ def home_graph_ld(base_url: str) -> dict:
                 "@id": site_id,
                 "url": f"{base_url}/",
                 "name": SITE_NAME,
-                "description": "공개 자료로 제품의 성분·배합·기술·근거·주의사항을 분석하는 9개국어 연구소 (한국어 · Türkçe · Български · Русский · Deutsch · العربية · ไทย · فارسی · Кыргызча)",
+                "description": "공개 자료로 제품의 성분·배합·기술·근거·주의사항을 분석하는 10개국어 연구소 (한국어 · Türkçe · Български · Русский · Deutsch · العربية · ไทย · فارسی · Кыргызча · English)",
                 "inLanguage": LANGS_ALL_ORDER,
                 "publisher": {"@id": org_id},
             },
@@ -1969,7 +2016,7 @@ def home_graph_ld(base_url: str) -> dict:
                 "@id": org_id,
                 "name": SITE_NAME,
                 "url": f"{base_url}/",
-                "description": "공개된 자료만으로 제품의 성분·배합·기술·근거·주의사항을 정리하는 9개국어 독립 분석 사이트입니다.",
+                "description": "공개된 자료만으로 제품의 성분·배합·기술·근거·주의사항을 정리하는 10개국어 독립 분석 사이트입니다.",
                 "logo": {
                     "@type": "ImageObject",
                     "url": f"{base_url}/assets/icon-512.png",
@@ -1992,7 +2039,7 @@ def build_llms_txt(posts_by_lang: dict[str, list[dict]], base_url: str) -> str:
     lines: list[str] = [
         f"# {SITE_NAME}",
         "",
-        "> 공개된 자료만으로 제품의 성분·배합·기술·근거·주의사항을 정리하는 9개국어 독립 분석 사이트입니다. 제품을 사라고 권하는 곳이 아니라, 제품을 읽는 곳입니다.",
+        "> 공개된 자료만으로 제품의 성분·배합·기술·근거·주의사항을 정리하는 10개국어 독립 분석 사이트입니다. 제품을 사라고 권하는 곳이 아니라, 제품을 읽는 곳입니다.",
         "",
         "FABL Product Lab은 애터미의 공식 사이트가 아니며, 애터미로부터 검토나 승인을 받지 않았습니다. 제품명과 상표는 각 소유자의 것입니다. 질병의 진단·치료·예방을 위한 정보가 아니며, 개인별 결과나 수입을 보장하지 않습니다.",
         "",

@@ -1,6 +1,6 @@
 # FABL Product Lab
 
-> 공개된 자료만으로 제품의 성분·배합·기술·근거·주의사항을 정리하는 9개국어 독립 분석 사이트입니다. 제품을 사라고 권하는 곳이 아니라, 제품을 읽는 곳입니다.
+> 공개된 자료만으로 제품의 성분·배합·기술·근거·주의사항을 정리하는 10개국어 독립 분석 사이트입니다. 제품을 사라고 권하는 곳이 아니라, 제품을 읽는 곳입니다.
 
 FABL Product Lab은 애터미의 공식 사이트가 아니며, 애터미로부터 검토나 승인을 받지 않았습니다. 제품명과 상표는 각 소유자의 것입니다. 질병의 진단·치료·예방을 위한 정보가 아니며, 개인별 결과나 수입을 보장하지 않습니다.
 
@@ -15,6 +15,7 @@ FABL Product Lab은 애터미의 공식 사이트가 아니며, 애터미로부�
 - [ไทย (th)](https://lab.atomyfabl.com/th/) — 5 posts
 - [فارسی (fa)](https://lab.atomyfabl.com/fa/) — 5 posts
 - [Кыргызча (ky)](https://lab.atomyfabl.com/ky/) — 5 posts
+- [English (en)](https://lab.atomyfabl.com/en/) — 5 posts
 
 ## About
 
@@ -27,6 +28,7 @@ FABL Product Lab은 애터미의 공식 사이트가 아니며, 애터미로부�
 - [เกี่ยวกับห้องแล็บ (ไทย)](https://lab.atomyfabl.com/th/about/)
 - [دربارهٔ آزمایشگاه (فارسی)](https://lab.atomyfabl.com/fa/about/)
 - [Лаборатория тууралуу (Кыргызча)](https://lab.atomyfabl.com/ky/about/)
+- [About the lab (English)](https://lab.atomyfabl.com/en/about/)
 
 ## Product analyses
 
@@ -101,6 +103,14 @@ FABL Product Lab은 애터미의 공식 사이트가 아니며, 애터미로부�
 - [Atomy Absolute CellActive тери камкордугу — 6 каражат 465 мл, 5 функционалдык косметика жана CellActive кодунун илимий негизи](https://lab.atomyfabl.com/ky/003-atomy-absolute-skincare/) — 2026-12-30
 - [Atomy Toothpaste+ (прополис тиш пастасы) — 663 ppm фторид, дары катмарынан сырткары тиш пастасы, үй-бүлө үчүн аз фториддүү](https://lab.atomyfabl.com/ky/004-atomy-toothpaste/) — 2026-12-30
 - [Atomy тиш щёткасы (суперфин кыл) — 0,18 ммден уч 0,03 ммге, алтын порошок сыноосу жана 2 айда алмаштыруу](https://lab.atomyfabl.com/ky/005-atomy-toothbrush/) — 2026-12-30
+
+### English (en)
+
+- [What FABL Product Analysis Looks At, and How](https://lab.atomyfabl.com/en/001-what-we-analyze/) — 2026-12-30
+- [Atomy HemoHIM — Three Herbs, Recognition No. 2006-17, and the Limits of the Evidence](https://lab.atomyfabl.com/en/002-atomy-hemohim/) — 2026-12-30
+- [Atomy Absolute CellActive Skincare — 6 Products, 465 mL, 5 Functional Cosmetics, and the Science Behind the CellActive Code and Delivery Technology](https://lab.atomyfabl.com/en/003-atomy-absolute-skincare/) — 2026-12-30
+- [Atomy Toothpaste Plus (Propolis Toothpaste) — 663 ppm Fluoride, a Quasi-Drug Dentifrice, and What the Family Low-Fluoride Design and Ingredients Mean](https://lab.atomyfabl.com/en/004-atomy-toothpaste/) — 2026-12-30
+- [Atomy Toothbrush (Ultra-Fine Bristles) — From 0.18 mm to a 0.03 mm Tip, the Gold-Powder Antibacterial Test, and the 2-Month Replacement Guide](https://lab.atomyfabl.com/en/005-atomy-toothbrush/) — 2026-12-30
 
 ## Resources
 
