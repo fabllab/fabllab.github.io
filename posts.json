@@ -10,10 +10,11 @@
     "ar",
     "th",
     "fa",
-    "ky"
+    "ky",
+    "en"
   ],
   "generated": "2026-12-31",
-  "count": 45,
+  "count": 50,
   "posts": [
     {
       "title": "Atomy Diş Fırçası (ince uçlu) — 0,18 mm'den uç 0,03 mm'ye, altın tozu antibakteriyel testi ve 2 aylık değişim",
@@ -656,6 +657,113 @@
       ],
       "image": "https://lab.atomyfabl.com/assets/001-what-we-analyze/img-1.png",
       "reading_minutes": 5
+    },
+    {
+      "title": "Atomy Toothbrush (Ultra-Fine Bristles) — From 0.18 mm to a 0.03 mm Tip, the Gold-Powder Antibacterial Test, and the 2-Month Replacement Guide",
+      "lang": "en",
+      "date": "2026-12-30",
+      "category": "household",
+      "category_label": "Household",
+      "slug": "005-atomy-toothbrush",
+      "url": "https://lab.atomyfabl.com/en/005-atomy-toothbrush/",
+      "summary": "Quantities, prices, PV, colours and materials of the Atomy Toothbrush Regular and Compact; PBT super-slim bristles of 0.18 mm with a rounded 0.03 mm tip; what the gold-powder antibacterial claim and the KIFA test (E. coli 98.5%, S. aureus 98.8%, 24 h) mean; PCTG handle, PP cap, 60 °C heat limit; the official 2-month replacement guide versus the dental 3–4 months; overseas prices — all from public sources only.",
+      "tags": [
+        "Toothbrush",
+        "UltraFineBristles",
+        "GoldPowder",
+        "PBT",
+        "PCTG",
+        "Antibacterial",
+        "ReplacementCycle",
+        "OralCare"
+      ],
+      "image": "https://lab.atomyfabl.com/assets/005-atomy-toothbrush/diagram-ar.webp",
+      "reading_minutes": 14
+    },
+    {
+      "title": "Atomy Toothpaste Plus (Propolis Toothpaste) — 663 ppm Fluoride, a Quasi-Drug Dentifrice, and What the Family Low-Fluoride Design and Ingredients Mean",
+      "lang": "en",
+      "date": "2026-12-30",
+      "category": "household",
+      "category_label": "Household",
+      "slug": "004-atomy-toothpaste",
+      "url": "https://lab.atomyfabl.com/en/004-atomy-toothpaste/",
+      "summary": "Prices and PV by size, the fluoride 663 ppm and four active ingredients of Atomy Toothpaste Plus (formerly Propolis Toothpaste) as a quasi-drug dentifrice, the roles of propolis, xylitol, green tea, myrrh and mastic in the full ingredients, the caution for children under 6, and differences from export versions — all from public sources only.",
+      "tags": [
+        "Toothpaste",
+        "Propolis",
+        "Fluoride",
+        "663ppm",
+        "QuasiDrug",
+        "AminoAcidSurfactant",
+        "Xylitol",
+        "OralCare"
+      ],
+      "image": "https://lab.atomyfabl.com/assets/004-atomy-toothpaste/diagram-ar.webp",
+      "reading_minutes": 16
+    },
+    {
+      "title": "Atomy Absolute CellActive Skincare — 6 Products, 465 mL, 5 Functional Cosmetics, and the Science Behind the CellActive Code and Delivery Technology",
+      "lang": "en",
+      "date": "2026-12-30",
+      "category": "skincare",
+      "category_label": "Skincare",
+      "slug": "003-atomy-absolute-skincare",
+      "url": "https://lab.atomyfabl.com/en/003-atomy-absolute-skincare/",
+      "summary": "Official volumes, prices, PV and functional claims, full ingredients, the CellActive Code and delivery technology patent (10-1917854), the numbers from a 4-week human study in 20 women, caution ingredients such as fragrance, plant extracts and lupin, and differences between the Korean, EU and Turkish versions — all from public sources only.",
+      "tags": [
+        "Absolute",
+        "CellActive",
+        "Skincare",
+        "FunctionalCosmetics",
+        "Whitening",
+        "WrinkleImprovement",
+        "Niacinamide",
+        "Adenosine"
+      ],
+      "image": "https://lab.atomyfabl.com/assets/003-atomy-absolute-skincare/diagram-ar.webp",
+      "reading_minutes": 29
+    },
+    {
+      "title": "Atomy HemoHIM — Three Herbs, Recognition No. 2006-17, and the Limits of the Evidence",
+      "lang": "en",
+      "date": "2026-12-30",
+      "category": "health",
+      "category_label": "Supplements",
+      "slug": "002-atomy-hemohim",
+      "url": "https://lab.atomyfabl.com/en/002-atomy-hemohim/",
+      "summary": "Atomy HemoHIM's officially declared ingredients, amounts and recognition number, the scope of the Korean MFDS recognition, the size and results of the human studies, the global version HemoHIM G tailored to local regulations, and the Hong Kong liver injury cases — all from public sources only.",
+      "tags": [
+        "HemoHIM",
+        "HealthFunctionalFood",
+        "ImmuneFunction",
+        "FatigueRelief",
+        "AngelicaGigas",
+        "Cnidium",
+        "WhitePeony"
+      ],
+      "image": "https://lab.atomyfabl.com/assets/002-atomy-hemohim/diagram-ar.webp",
+      "reading_minutes": 27
+    },
+    {
+      "title": "What FABL Product Analysis Looks At, and How",
+      "lang": "en",
+      "date": "2026-12-30",
+      "category": "guide",
+      "category_label": "Analysis guide",
+      "slug": "001-what-we-analyze",
+      "url": "https://lab.atomyfabl.com/en/001-what-we-analyze/",
+      "summary": "Beside what the official product page says, we set the ingredient list, public records, regulatory notices and research — and note what is confirmed and what is not. First, here are the five layers and five principles this lab uses to read a product.",
+      "tags": [
+        "ProductAnalysis",
+        "Ingredients",
+        "Formulation",
+        "Technology",
+        "Evidence",
+        "Cautions"
+      ],
+      "image": "https://lab.atomyfabl.com/assets/001-what-we-analyze/img-1.png",
+      "reading_minutes": 6
     },
     {
       "title": "Atomy Zahnbürste (Superfeinborste) — 0,18 mm bis Spitze 0,03 mm, Goldpulver-Antibakterielltest und Wechsel alle 2 Monate",
