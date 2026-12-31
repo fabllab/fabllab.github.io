@@ -1542,7 +1542,7 @@ def build_lang_home(cfg: dict, posts: list[dict], posts_by_lang: dict, base_url:
             "url": canonical,
             "inLanguage": code,
         }
-        extra = render_hreflang_alternates(base_url, posts_by_lang) + json_ld_script(ld)
+        extra = render_hreflang_alternates(base_url, posts_by_lang) + json_ld_script(home_graph_ld(base_url)) + json_ld_script(ld)
         return render_shell(
             lang_code=code, root=root, posts_by_lang=posts_by_lang, current_slug=None,
             title=f'{ui["coming_title"]} — {SITE_NAME}', description=ui["coming_body"],
@@ -1620,7 +1620,7 @@ def build_lang_home(cfg: dict, posts: list[dict], posts_by_lang: dict, base_url:
             for p in posts
         ],
     }
-    extra = render_hreflang_alternates(base_url, posts_by_lang) + json_ld_script(ld)
+    extra = render_hreflang_alternates(base_url, posts_by_lang) + json_ld_script(home_graph_ld(base_url)) + json_ld_script(ld)
     extra = f'<meta name="last-modified" content="{posts[0]["date"]}">\n' + extra
     title = f'{SITE_NAME} — {ui["home_title_plain"]}'
     return render_shell(
@@ -1820,7 +1820,7 @@ def build_root_chooser(base_url: str, default_og: str | None) -> str:
 <link rel="stylesheet" href="assets/style.css">
 <link rel="alternate" hreflang="x-default" href="{html.escape(base_url, quote=True)}/">
 {"".join(f'<link rel="alternate" hreflang="{cfg["code"]}" href="{base_url}/{cfg["code"]}/">' for cfg in LANGS)}
-{render_adsense_head()}</head>
+{render_adsense_head()}{json_ld_script(home_graph_ld(base_url))}</head>
 <body class="chooser-page">
 <main id="content" class="chooser">
   <div class="chooser-inner">
@@ -1948,6 +1948,88 @@ def build_posts_json(posts_by_lang: dict[str, list[dict]], base_url: str) -> str
     return json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
 
 
+def home_graph_ld(base_url: str) -> dict:
+    """Site-wide JSON-LD (@graph: WebSite + Organization) for homepages."""
+    org_id = f"{base_url}/#organization"
+    site_id = f"{base_url}/#website"
+    return {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "WebSite",
+                "@id": site_id,
+                "url": f"{base_url}/",
+                "name": SITE_NAME,
+                "description": "공개 자료로 제품의 성분·배합·기술·근거·주의사항을 분석하는 9개국어 연구소 (한국어 · Türkçe · Български · Русский · Deutsch · العربية · ไทย · فارسی · Кыргызча)",
+                "inLanguage": LANGS_ALL_ORDER,
+                "publisher": {"@id": org_id},
+            },
+            {
+                "@type": "Organization",
+                "@id": org_id,
+                "name": SITE_NAME,
+                "url": f"{base_url}/",
+                "description": "공개된 자료만으로 제품의 성분·배합·기술·근거·주의사항을 정리하는 9개국어 독립 분석 사이트입니다.",
+                "logo": {
+                    "@type": "ImageObject",
+                    "url": f"{base_url}/assets/icon-512.png",
+                    "width": 512,
+                    "height": 512,
+                },
+                "founder": {"@type": "Person", "name": "Semih LEE"},
+            },
+        ],
+    }
+
+
+def _md_text(value: str) -> str:
+    """Flatten a plain-text title for safe use inside a Markdown link label."""
+    return " ".join(str(value).split()).replace("[", "\\[").replace("]", "\\]")
+
+
+def build_llms_txt(posts_by_lang: dict[str, list[dict]], base_url: str) -> str:
+    """llms.txt (https://llmstxt.org) — regenerated on every build from live posts."""
+    lines: list[str] = [
+        f"# {SITE_NAME}",
+        "",
+        "> 공개된 자료만으로 제품의 성분·배합·기술·근거·주의사항을 정리하는 9개국어 독립 분석 사이트입니다. 제품을 사라고 권하는 곳이 아니라, 제품을 읽는 곳입니다.",
+        "",
+        "FABL Product Lab은 애터미의 공식 사이트가 아니며, 애터미로부터 검토나 승인을 받지 않았습니다. 제품명과 상표는 각 소유자의 것입니다. 질병의 진단·치료·예방을 위한 정보가 아니며, 개인별 결과나 수입을 보장하지 않습니다.",
+        "",
+        "## Homepages",
+        "",
+    ]
+    for cfg in LANGS:
+        code = cfg["code"]
+        count = len(posts_by_lang.get(code, []))
+        lines.append(f"- [{_md_text(cfg['label'])} ({code})]({base_url}/{code}/) — {count} posts")
+    lines += ["", "## About", ""]
+    for cfg in LANGS:
+        code = cfg["code"]
+        lines.append(f"- [{_md_text(ABOUT[code]['nav'])} ({cfg['label']})]({base_url}/{code}/{ABOUT_SLUG}/)")
+    lines += ["", "## Product analyses", ""]
+    for cfg in LANGS:
+        code = cfg["code"]
+        posts = sorted(posts_by_lang.get(code, []), key=lambda p: p["slug"])
+        if not posts:
+            continue
+        lines.append(f"### {cfg['label']} ({code})")
+        lines.append("")
+        for p in posts:
+            lines.append(f"- [{_md_text(p['title'])}]({base_url}/{code}/{p['slug']}/) — {p['date']}")
+        lines.append("")
+    lines += [
+        "## Resources",
+        "",
+        f"- [Sitemap]({base_url}/sitemap.xml) — every page on the site",
+        f"- [posts.json]({base_url}/posts.json) — machine-readable index of every post (title, url, date, category, summary, tags, image, reading time)",
+        f"- [RSS feed (all languages)]({base_url}/feed.xml) — per-language feeds at /<lang>/feed.xml",
+        f"- [robots.txt]({base_url}/robots.txt)",
+        "",
+    ]
+    return "\n".join(lines)
+
+
 # --------------------------------------------------------------------------
 # Verification
 # --------------------------------------------------------------------------
@@ -2037,6 +2119,7 @@ def build(base_url: str, cname: str = DEFAULT_CNAME) -> None:
     (OUT_DIR / "sitemap.xml").write_text(build_sitemap(posts_by_lang, base_url), encoding="utf-8")
     (OUT_DIR / "robots.txt").write_text(build_robots(base_url), encoding="utf-8")
     (OUT_DIR / "posts.json").write_text(build_posts_json(posts_by_lang, base_url), encoding="utf-8")
+    (OUT_DIR / "llms.txt").write_text(build_llms_txt(posts_by_lang, base_url), encoding="utf-8")
     build_all_feeds(posts_by_lang, base_url)
     if cname:
         (OUT_DIR / "CNAME").write_text(cname + "\n", encoding="utf-8")
