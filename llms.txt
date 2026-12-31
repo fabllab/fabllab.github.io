@@ -6,16 +6,16 @@ FABL Product Lab은 애터미의 공식 사이트가 아니며, 애터미로부�
 
 ## Homepages
 
-- [한국어 (ko)](https://lab.atomyfabl.com/ko/) — 6 posts
-- [Türkçe (tr)](https://lab.atomyfabl.com/tr/) — 6 posts
-- [Български (bg)](https://lab.atomyfabl.com/bg/) — 6 posts
-- [Русский (ru)](https://lab.atomyfabl.com/ru/) — 6 posts
-- [Deutsch (de)](https://lab.atomyfabl.com/de/) — 6 posts
-- [العربية (ar)](https://lab.atomyfabl.com/ar/) — 6 posts
-- [ไทย (th)](https://lab.atomyfabl.com/th/) — 6 posts
-- [فارسی (fa)](https://lab.atomyfabl.com/fa/) — 6 posts
-- [Кыргызча (ky)](https://lab.atomyfabl.com/ky/) — 6 posts
-- [English (en)](https://lab.atomyfabl.com/en/) — 6 posts
+- [한국어 (ko)](https://lab.atomyfabl.com/ko/) — 7 posts
+- [Türkçe (tr)](https://lab.atomyfabl.com/tr/) — 7 posts
+- [Български (bg)](https://lab.atomyfabl.com/bg/) — 7 posts
+- [Русский (ru)](https://lab.atomyfabl.com/ru/) — 7 posts
+- [Deutsch (de)](https://lab.atomyfabl.com/de/) — 7 posts
+- [العربية (ar)](https://lab.atomyfabl.com/ar/) — 7 posts
+- [ไทย (th)](https://lab.atomyfabl.com/th/) — 7 posts
+- [فارسی (fa)](https://lab.atomyfabl.com/fa/) — 7 posts
+- [Кыргызча (ky)](https://lab.atomyfabl.com/ky/) — 7 posts
+- [English (en)](https://lab.atomyfabl.com/en/) — 7 posts
 
 ## About
 
@@ -40,6 +40,7 @@ FABL Product Lab은 애터미의 공식 사이트가 아니며, 애터미로부�
 - [애터미 치약 플러스(프로폴리스 치약) — 불소 663 ppm, 의약외품 치약제, 가족용 저불소 설계와 성분의 의미](https://lab.atomyfabl.com/ko/004-atomy-toothpaste/) — 2026-12-30
 - [애터미 칫솔 (초미세모) — 0.18 mm에서 끝 0.03 mm, 금분말 항균 시험과 2개월 교체 안내](https://lab.atomyfabl.com/ko/005-atomy-toothbrush/) — 2026-12-30
 - [애터미 이브닝케어 4종 — 딥 클렌저부터 필오프 마스크까지, 540 mL·35,200원과 전성분·사용 순서](https://lab.atomyfabl.com/ko/006-atomy-evening-care/) — 2026-12-31
+- [애터미 알래스카 E-오메가3 — 2캡슐에 EPA·DHA 700 mg, 알래스카 명태·에틸에스테르 공정과 식약처 기능성](https://lab.atomyfabl.com/ko/007-atomy-alaska-e-omega3/) — 2026-12-31
 
 ### Türkçe (tr)
 
@@ -49,6 +50,7 @@ FABL Product Lab은 애터미의 공식 사이트가 아니며, 애터미로부�
 - [Atomy Diş Macunu Plus (Propolis Diş Macunu) — 663 ppm florür, ilaç dışı diş macunu, aile için düşük florür tasarımı](https://lab.atomyfabl.com/tr/004-atomy-toothpaste/) — 2026-12-30
 - [Atomy Diş Fırçası (ince uçlu) — 0,18 mm'den uç 0,03 mm'ye, altın tozu antibakteriyel testi ve 2 aylık değişim](https://lab.atomyfabl.com/tr/005-atomy-toothbrush/) — 2026-12-30
 - [Atomy Evening Care 4'lü Set — Deep Cleanser'dan Peel-Off Maskeye: 540 mL, 35.200 won, içerikler ve 4 adımlık sıra](https://lab.atomyfabl.com/tr/006-atomy-evening-care/) — 2026-12-31
+- [Atomy Alaska E-Omega 3 — 2 kapsülde EPA+DHA 700 mg, Alaska morinası, etil ester süreci ve MFDS işlevleri](https://lab.atomyfabl.com/tr/007-atomy-alaska-e-omega3/) — 2026-12-31
 
 ### Български (bg)
 
@@ -58,6 +60,7 @@ FABL Product Lab은 애터미의 공식 사이트가 아니며, 애터미로부�
 - [Atomy Toothpaste+ (прополисна паста за зъби) — 663 ppm флуор, продукт извън класа на лекарствата, нискофлуорна рецепта за цялото семейство](https://lab.atomyfabl.com/bg/004-atomy-toothpaste/) — 2026-12-30
 - [Atomy четка за зъби (суперфин косъм) — от 0,18 mm до връх 0,03 mm, тест на златен прах и смяна на 2 месеца](https://lab.atomyfabl.com/bg/005-atomy-toothbrush/) — 2026-12-30
 - [Atomy Evening Care, комплект от 4 — от Deep Cleanser до Peel-Off маска: 540 mL, 35 200 вона, състав и редът на 4-те стъпки](https://lab.atomyfabl.com/bg/006-atomy-evening-care/) — 2026-12-31
+- [Atomy Alaska E-Omega 3 — EPA+DHA 700 mg в 2 капсули, аляскински полок, етилов естер и функции по MFDS](https://lab.atomyfabl.com/bg/007-atomy-alaska-e-omega3/) — 2026-12-31
 
 ### Русский (ru)
 
@@ -67,6 +70,7 @@ FABL Product Lab은 애터미의 공식 사이트가 아니며, 애터미로부�
 - [Atomy Toothpaste+ (прополисная зубная паста) — 663 ppm фтора, продукт вне класса лекарств, низкофтористая формула для всей семьи](https://lab.atomyfabl.com/ru/004-atomy-toothpaste/) — 2026-12-30
 - [Зубная щётка Atomy (супертонкая щетина) — от 0,18 мм до кончика 0,03 мм, тест золотого порошка и замена раз в 2 месяца](https://lab.atomyfabl.com/ru/005-atomy-toothbrush/) — 2026-12-30
 - [Atomy Evening Care, набор из 4 — от Deep Cleanser до Peel-Off маски: 540 mL, 35 200 вон, состав и порядок 4 шагов](https://lab.atomyfabl.com/ru/006-atomy-evening-care/) — 2026-12-31
+- [Atomy Alaska E-Omega 3 — EPA+DHA 700 мг в 2 капсулах, аляскинский минтай, этиловый эфир и функции MFDS](https://lab.atomyfabl.com/ru/007-atomy-alaska-e-omega3/) — 2026-12-31
 
 ### Deutsch (de)
 
@@ -76,6 +80,7 @@ FABL Product Lab은 애터미의 공식 사이트가 아니며, 애터미로부�
 - [Atomy Toothpaste+ (Propolis-Zahnpasta) — 663 ppm Fluorid, Arzneimittel-fremde Zahnpasta, niedrig dosiert für die Familie](https://lab.atomyfabl.com/de/004-atomy-toothpaste/) — 2026-12-30
 - [Atomy Zahnbürste (Superfeinborste) — 0,18 mm bis Spitze 0,03 mm, Goldpulver-Antibakterielltest und Wechsel alle 2 Monate](https://lab.atomyfabl.com/de/005-atomy-toothbrush/) — 2026-12-30
 - [Atomy Evening Care 4er-Set — vom Deep Cleanser bis zur Peel-Off-Maske: 540 mL, 35.200 Won, Inhaltsstoffe und die 4 Schritte](https://lab.atomyfabl.com/de/006-atomy-evening-care/) — 2026-12-31
+- [Atomy Alaska E-Omega 3 — EPA+DHA 700 mg in 2 Weichkapseln, Alaska-Pollack, Ethylester-Verfahren und MFDS-Aussagen](https://lab.atomyfabl.com/de/007-atomy-alaska-e-omega3/) — 2026-12-31
 
 ### العربية (ar)
 
@@ -85,6 +90,7 @@ FABL Product Lab은 애터미의 공식 사이트가 아니며, 애터미로부�
 - [أتومي معجون الأسنان بلس (معجون البروبوليس) — ٦٦٣ ppm فلوريد، معجون خارج تصنيف الأدوية، تصميم منخفض الفلوريد للعائلة](https://lab.atomyfabl.com/ar/004-atomy-toothpaste/) — 2026-12-30
 - [فرشاة أسنان أتومي (شعيرات فائقة الدقة) — من 0.18 مم إلى طرف 0.03 مم، اختبار مسحوق الذهب والاستبدال كل شهرين](https://lab.atomyfabl.com/ar/005-atomy-toothbrush/) — 2026-12-30
 - [أتومي إيفنينغ كير 4 قطع — من ديب كلينسر إلى قناع بيل أوف: 540 مل، 35,200 وون، المكونات الكاملة وترتيب الخطوات الأربع](https://lab.atomyfabl.com/ar/006-atomy-evening-care/) — 2026-12-31
+- [أتومي ألاسكا إي-أوميغا 3 — EPA+DHA 700 ملغ في كبسولتين، بولاك ألاسكا، إستر إيثيلي ووظائف MFDS](https://lab.atomyfabl.com/ar/007-atomy-alaska-e-omega3/) — 2026-12-31
 
 ### ไทย (th)
 
@@ -94,6 +100,7 @@ FABL Product Lab은 애터미의 공식 사이트가 아니며, 애터미로부�
 - [Atomy Toothpaste+ (ยาสีฟันโพรโพลิส) — ฟลูออไรด์ 663 ppm ยาใช้ภายนอกประเภทยาสีฟัน ออกแบบฟลูออไรด์ต่ำสำหรับครอบครัว](https://lab.atomyfabl.com/th/004-atomy-toothpaste/) — 2026-12-30
 - [แปรงสีฟัน Atomy (ขนนุ่มพิเศษ) — จาก 0.18 มม. ถึงปลาย 0.03 มม. การทดสอบผงทอง และรอบเปลี่ยน 2 เดือน](https://lab.atomyfabl.com/th/005-atomy-toothbrush/) — 2026-12-30
 - [Atomy Evening Care 4 ชิ้น — จาก Deep Cleanser ถึง Peel-Off Mask: 540 มล. 35,200 วอน ส่วนผสมทั้งหมด และลำดับ 4 ขั้นตอน](https://lab.atomyfabl.com/th/006-atomy-evening-care/) — 2026-12-31
+- [Atomy Alaska E-Omega 3 — EPA+DHA 700 มก. ใน 2 แคปซูล ปลาพอลล็อกอะแลสกา เอทิลเอสเทอร์ และคุณสมบัติ MFDS](https://lab.atomyfabl.com/th/007-atomy-alaska-e-omega3/) — 2026-12-31
 
 ### فارسی (fa)
 
@@ -103,6 +110,7 @@ FABL Product Lab은 애터미의 공식 사이트가 아니며, 애터미로부�
 - [خمیر دندان آتومی پلاس (خمیر دندان بروپولیس) — ۶۶۳ ppm فلوراید، فرآورده بهداشتی خارج از طبقه دارو، طراحی کم‌فلوراید برای خانواده](https://lab.atomyfabl.com/fa/004-atomy-toothpaste/) — 2026-12-30
 - [مسواک آتومی (موی فوق‌نازک) — از ۰٫۱۸ میلی‌متر تا نوک ۰٫۰۳ میلی‌متر، آزمون پودر طلا و تعویض هر ۲ ماه](https://lab.atomyfabl.com/fa/005-atomy-toothbrush/) — 2026-12-30
 - [آتومی ایونینگ کیر ۴ عددی — از دیپ کلنسر تا ماسک پیل‌آف: ۵۴۰ میلی‌لیتر، ۳۵٬۲۰۰ وون، ترکیبات کامل و ترتیب ۴ مرحله](https://lab.atomyfabl.com/fa/006-atomy-evening-care/) — 2026-12-31
+- [آتومی آلاسکا ای-امگا ۳ — ۷۰۰ میلی‌گرم EPA+DHA در ۲ کپسول، پولاک آلاسکا، استر اتیل و عملکردهای MFDS](https://lab.atomyfabl.com/fa/007-atomy-alaska-e-omega3/) — 2026-12-31
 
 ### Кыргызча (ky)
 
@@ -112,6 +120,7 @@ FABL Product Lab은 애터미의 공식 사이트가 아니며, 애터미로부�
 - [Atomy Toothpaste+ (прополис тиш пастасы) — 663 ppm фторид, дары катмарынан сырткары тиш пастасы, үй-бүлө үчүн аз фториддүү](https://lab.atomyfabl.com/ky/004-atomy-toothpaste/) — 2026-12-30
 - [Atomy тиш щёткасы (суперфин кыл) — 0,18 ммден уч 0,03 ммге, алтын порошок сыноосу жана 2 айда алмаштыруу](https://lab.atomyfabl.com/ky/005-atomy-toothbrush/) — 2026-12-30
 - [Atomy Evening Care 4 даана — Deep Cleanser'ден Peel-Off Mask'ка чейин: 540 mL, 35 200 вон, толук курамы жана 4 кадамдын тартиби](https://lab.atomyfabl.com/ky/006-atomy-evening-care/) — 2026-12-31
+- [Atomy Alaska E-Omega 3 — 2 капсулада EPA+DHA 700 мг, Аляска полок, этил эфири жана MFDS функциялары](https://lab.atomyfabl.com/ky/007-atomy-alaska-e-omega3/) — 2026-12-31
 
 ### English (en)
 
@@ -121,6 +130,7 @@ FABL Product Lab은 애터미의 공식 사이트가 아니며, 애터미로부�
 - [Atomy Toothpaste Plus (Propolis Toothpaste) — 663 ppm Fluoride, a Quasi-Drug Dentifrice, and What the Family Low-Fluoride Design and Ingredients Mean](https://lab.atomyfabl.com/en/004-atomy-toothpaste/) — 2026-12-30
 - [Atomy Toothbrush (Ultra-Fine Bristles) — From 0.18 mm to a 0.03 mm Tip, the Gold-Powder Antibacterial Test, and the 2-Month Replacement Guide](https://lab.atomyfabl.com/en/005-atomy-toothbrush/) — 2026-12-30
 - [Atomy Evening Care 4-Set — From Deep Cleanser to Peel-Off Mask: 540 mL, KRW 35,200, Full Ingredients and the 4-Step Order](https://lab.atomyfabl.com/en/006-atomy-evening-care/) — 2026-12-31
+- [Atomy Alaska E-Omega 3 — EPA+DHA 700 mg in 2 Softgels, Alaska Pollock, Ethyl Ester Processing and MFDS Claims](https://lab.atomyfabl.com/en/007-atomy-alaska-e-omega3/) — 2026-12-31
 
 ## Resources
 
