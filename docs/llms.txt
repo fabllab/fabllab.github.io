@@ -6,16 +6,16 @@ FABL Product Lab은 애터미의 공식 사이트가 아니며, 애터미로부�
 
 ## Homepages
 
-- [한국어 (ko)](https://lab.atomyfabl.com/ko/) — 7 posts
-- [Türkçe (tr)](https://lab.atomyfabl.com/tr/) — 7 posts
-- [Български (bg)](https://lab.atomyfabl.com/bg/) — 7 posts
-- [Русский (ru)](https://lab.atomyfabl.com/ru/) — 7 posts
-- [Deutsch (de)](https://lab.atomyfabl.com/de/) — 7 posts
-- [العربية (ar)](https://lab.atomyfabl.com/ar/) — 7 posts
-- [ไทย (th)](https://lab.atomyfabl.com/th/) — 7 posts
-- [فارسی (fa)](https://lab.atomyfabl.com/fa/) — 7 posts
-- [Кыргызча (ky)](https://lab.atomyfabl.com/ky/) — 7 posts
-- [English (en)](https://lab.atomyfabl.com/en/) — 7 posts
+- [한국어 (ko)](https://lab.atomyfabl.com/ko/) — 9 posts
+- [Türkçe (tr)](https://lab.atomyfabl.com/tr/) — 9 posts
+- [Български (bg)](https://lab.atomyfabl.com/bg/) — 9 posts
+- [Русский (ru)](https://lab.atomyfabl.com/ru/) — 9 posts
+- [Deutsch (de)](https://lab.atomyfabl.com/de/) — 9 posts
+- [العربية (ar)](https://lab.atomyfabl.com/ar/) — 9 posts
+- [ไทย (th)](https://lab.atomyfabl.com/th/) — 9 posts
+- [فارسی (fa)](https://lab.atomyfabl.com/fa/) — 9 posts
+- [Кыргызча (ky)](https://lab.atomyfabl.com/ky/) — 9 posts
+- [English (en)](https://lab.atomyfabl.com/en/) — 9 posts
 
 ## About
 
@@ -41,6 +41,8 @@ FABL Product Lab은 애터미의 공식 사이트가 아니며, 애터미로부�
 - [애터미 칫솔 (초미세모) — 0.18 mm에서 끝 0.03 mm, 금분말 항균 시험과 2개월 교체 안내](https://lab.atomyfabl.com/ko/005-atomy-toothbrush/) — 2026-12-30
 - [애터미 이브닝케어 4종 — 딥 클렌저부터 필오프 마스크까지, 540 mL·35,200원과 전성분·사용 순서](https://lab.atomyfabl.com/ko/006-atomy-evening-care/) — 2026-12-31
 - [애터미 알래스카 E-오메가3 — 2캡슐에 EPA·DHA 700 mg, 알래스카 명태·에틸에스테르 공정과 식약처 기능성](https://lab.atomyfabl.com/ko/007-atomy-alaska-e-omega3/) — 2026-12-31
+- [애터미 바이탈컬러 비타민C — 한 포에 500 mg(기준치 500%), 7가지 컬러푸드·감미료와 식약처 기능성](https://lab.atomyfabl.com/ko/008-atomy-color-food-vitamin-c/) — 2027-01-01
+- [애터미 프로바이오틱스 10플러스 친생 유산균 — 한 포에 보장균 30억 CFU, 12종 균주·프리바이오틱스와 장 건강 기능성](https://lab.atomyfabl.com/ko/009-atomy-probiotics-10plus/) — 2027-01-01
 
 ### Türkçe (tr)
 
@@ -51,6 +53,8 @@ FABL Product Lab은 애터미의 공식 사이트가 아니며, 애터미로부�
 - [Atomy Diş Fırçası (ince uçlu) — 0,18 mm'den uç 0,03 mm'ye, altın tozu antibakteriyel testi ve 2 aylık değişim](https://lab.atomyfabl.com/tr/005-atomy-toothbrush/) — 2026-12-30
 - [Atomy Evening Care 4'lü Set — Deep Cleanser'dan Peel-Off Maskeye: 540 mL, 35.200 won, içerikler ve 4 adımlık sıra](https://lab.atomyfabl.com/tr/006-atomy-evening-care/) — 2026-12-31
 - [Atomy Alaska E-Omega 3 — 2 kapsülde EPA+DHA 700 mg, Alaska morinası, etil ester süreci ve MFDS işlevleri](https://lab.atomyfabl.com/tr/007-atomy-alaska-e-omega3/) — 2026-12-31
+- [Atomy Vital Color Vitamin C — Her Stickte 500 mg (%500), 7 Renkli Gıda, Tatlandırıcılar ve MFDS İşlevleri](https://lab.atomyfabl.com/tr/008-atomy-color-food-vitamin-c/) — 2027-01-01
+- [Atomy Probiotics 10+ — Stick Başına Garanti 3 Milyar CFU, 12 Karışık Suş, Prebiyotikler ve Bağırsak Sağlığı İşlevleri](https://lab.atomyfabl.com/tr/009-atomy-probiotics-10plus/) — 2027-01-01
 
 ### Български (bg)
 
@@ -61,6 +65,8 @@ FABL Product Lab은 애터미의 공식 사이트가 아니며, 애터미로부�
 - [Atomy четка за зъби (суперфин косъм) — от 0,18 mm до връх 0,03 mm, тест на златен прах и смяна на 2 месеца](https://lab.atomyfabl.com/bg/005-atomy-toothbrush/) — 2026-12-30
 - [Atomy Evening Care, комплект от 4 — от Deep Cleanser до Peel-Off маска: 540 mL, 35 200 вона, състав и редът на 4-те стъпки](https://lab.atomyfabl.com/bg/006-atomy-evening-care/) — 2026-12-31
 - [Atomy Alaska E-Omega 3 — EPA+DHA 700 mg в 2 капсули, аляскински полок, етилов естер и функции по MFDS](https://lab.atomyfabl.com/bg/007-atomy-alaska-e-omega3/) — 2026-12-31
+- [Atomy Vital Color Vitamin C — 500 mg в един стик (500% от дневната стойност), 7 цветни храни, подсладители и функции по MFDS](https://lab.atomyfabl.com/bg/008-atomy-color-food-vitamin-c/) — 2027-01-01
+- [Atomy Probiotics 10+ — гарантирани 3 милиарда CFU на стик, 12 смесени щама, пребиотици и функции за здраве на червата](https://lab.atomyfabl.com/bg/009-atomy-probiotics-10plus/) — 2027-01-01
 
 ### Русский (ru)
 
@@ -71,6 +77,8 @@ FABL Product Lab은 애터미의 공식 사이트가 아니며, 애터미로부�
 - [Зубная щётка Atomy (супертонкая щетина) — от 0,18 мм до кончика 0,03 мм, тест золотого порошка и замена раз в 2 месяца](https://lab.atomyfabl.com/ru/005-atomy-toothbrush/) — 2026-12-30
 - [Atomy Evening Care, набор из 4 — от Deep Cleanser до Peel-Off маски: 540 mL, 35 200 вон, состав и порядок 4 шагов](https://lab.atomyfabl.com/ru/006-atomy-evening-care/) — 2026-12-31
 - [Atomy Alaska E-Omega 3 — EPA+DHA 700 мг в 2 капсулах, аляскинский минтай, этиловый эфир и функции MFDS](https://lab.atomyfabl.com/ru/007-atomy-alaska-e-omega3/) — 2026-12-31
+- [Atomy Vital Color Vitamin C — 500 мг в стике (500% от суточной нормы), 7 цветных продуктов, подсластители и функции MFDS](https://lab.atomyfabl.com/ru/008-atomy-color-food-vitamin-c/) — 2027-01-01
+- [Atomy Probiotics 10+ — гарантированные 3 млрд CFU в стике, 12 смешанных штаммов, пребиотики и функции для здоровья кишечника](https://lab.atomyfabl.com/ru/009-atomy-probiotics-10plus/) — 2027-01-01
 
 ### Deutsch (de)
 
@@ -81,6 +89,8 @@ FABL Product Lab은 애터미의 공식 사이트가 아니며, 애터미로부�
 - [Atomy Zahnbürste (Superfeinborste) — 0,18 mm bis Spitze 0,03 mm, Goldpulver-Antibakterielltest und Wechsel alle 2 Monate](https://lab.atomyfabl.com/de/005-atomy-toothbrush/) — 2026-12-30
 - [Atomy Evening Care 4er-Set — vom Deep Cleanser bis zur Peel-Off-Maske: 540 mL, 35.200 Won, Inhaltsstoffe und die 4 Schritte](https://lab.atomyfabl.com/de/006-atomy-evening-care/) — 2026-12-31
 - [Atomy Alaska E-Omega 3 — EPA+DHA 700 mg in 2 Weichkapseln, Alaska-Pollack, Ethylester-Verfahren und MFDS-Aussagen](https://lab.atomyfabl.com/de/007-atomy-alaska-e-omega3/) — 2026-12-31
+- [Atomy Vital Color Vitamin C — 500 mg pro Stick (500 % des Referenzwerts), 7 Farb-Lebensmittel, Süßungsmittel und MFDS-Funktionen](https://lab.atomyfabl.com/de/008-atomy-color-food-vitamin-c/) — 2027-01-01
+- [Atomy Probiotics 10+ — 3 Mrd. CFU garantiert pro Stick, 12 Mischstämme, Präbiotika und Darmgesundheits-Funktionen](https://lab.atomyfabl.com/de/009-atomy-probiotics-10plus/) — 2027-01-01
 
 ### العربية (ar)
 
@@ -91,6 +101,8 @@ FABL Product Lab은 애터미의 공식 사이트가 아니며, 애터미로부�
 - [فرشاة أسنان أتومي (شعيرات فائقة الدقة) — من 0.18 مم إلى طرف 0.03 مم، اختبار مسحوق الذهب والاستبدال كل شهرين](https://lab.atomyfabl.com/ar/005-atomy-toothbrush/) — 2026-12-30
 - [أتومي إيفنينغ كير 4 قطع — من ديب كلينسر إلى قناع بيل أوف: 540 مل، 35,200 وون، المكونات الكاملة وترتيب الخطوات الأربع](https://lab.atomyfabl.com/ar/006-atomy-evening-care/) — 2026-12-31
 - [أتومي ألاسكا إي-أوميغا 3 — EPA+DHA 700 ملغ في كبسولتين، بولاك ألاسكا، إستر إيثيلي ووظائف MFDS](https://lab.atomyfabl.com/ar/007-atomy-alaska-e-omega3/) — 2026-12-31
+- [أتومي فيتال كولور فيتامين C — 500 ملغ في كل عبوة (500% من القيمة اليومية)، 7 أطعمة ملوّنة، محليات ووظائف معتمدة من MFDS](https://lab.atomyfabl.com/ar/008-atomy-color-food-vitamin-c/) — 2027-01-01
+- [أتومي بروبيوتيكس 10+ — 3 مليارات CFU مضمونة في كل عبوة، 12 سلالة مختلطة، بريبيوتيك ووظائف صحة الأمعاء](https://lab.atomyfabl.com/ar/009-atomy-probiotics-10plus/) — 2027-01-01
 
 ### ไทย (th)
 
@@ -101,6 +113,8 @@ FABL Product Lab은 애터미의 공식 사이트가 아니며, 애터미로부�
 - [แปรงสีฟัน Atomy (ขนนุ่มพิเศษ) — จาก 0.18 มม. ถึงปลาย 0.03 มม. การทดสอบผงทอง และรอบเปลี่ยน 2 เดือน](https://lab.atomyfabl.com/th/005-atomy-toothbrush/) — 2026-12-30
 - [Atomy Evening Care 4 ชิ้น — จาก Deep Cleanser ถึง Peel-Off Mask: 540 มล. 35,200 วอน ส่วนผสมทั้งหมด และลำดับ 4 ขั้นตอน](https://lab.atomyfabl.com/th/006-atomy-evening-care/) — 2026-12-31
 - [Atomy Alaska E-Omega 3 — EPA+DHA 700 มก. ใน 2 แคปซูล ปลาพอลล็อกอะแลสกา เอทิลเอสเทอร์ และคุณสมบัติ MFDS](https://lab.atomyfabl.com/th/007-atomy-alaska-e-omega3/) — 2026-12-31
+- [Atomy Vital Color Vitamin C — 500 มก. ต่อซอง (500% ของค่าแนะนำต่อวัน), อาหารสี 7 ชนิด, สารให้ความหวาน และคุณสมบัติที่ MFDS รับรอง](https://lab.atomyfabl.com/th/008-atomy-color-food-vitamin-c/) — 2027-01-01
+- [Atomy Probiotics 10+ — รับประกัน 3 พันล้าน CFU ต่อซอง, 12 สายพันธุ์ผสม, พรีไบโอติก และคุณสมบัติด้านสุขภาพลำไส้](https://lab.atomyfabl.com/th/009-atomy-probiotics-10plus/) — 2027-01-01
 
 ### فارسی (fa)
 
@@ -111,6 +125,8 @@ FABL Product Lab은 애터미의 공식 사이트가 아니며, 애터미로부�
 - [مسواک آتومی (موی فوق‌نازک) — از ۰٫۱۸ میلی‌متر تا نوک ۰٫۰۳ میلی‌متر، آزمون پودر طلا و تعویض هر ۲ ماه](https://lab.atomyfabl.com/fa/005-atomy-toothbrush/) — 2026-12-30
 - [آتومی ایونینگ کیر ۴ عددی — از دیپ کلنسر تا ماسک پیل‌آف: ۵۴۰ میلی‌لیتر، ۳۵٬۲۰۰ وون، ترکیبات کامل و ترتیب ۴ مرحله](https://lab.atomyfabl.com/fa/006-atomy-evening-care/) — 2026-12-31
 - [آتومی آلاسکا ای-امگا ۳ — ۷۰۰ میلی‌گرم EPA+DHA در ۲ کپسول، پولاک آلاسکا، استر اتیل و عملکردهای MFDS](https://lab.atomyfabl.com/fa/007-atomy-alaska-e-omega3/) — 2026-12-31
+- [آتومی ویتال کالر ویتامین C — ۵۰۰ میلی‌گرم در هر ساشه (۵۰۰٪ ارزش روزانه)، ۷ غذای رنگی، شیرین‌کننده‌ها و عملکردهای مصوب MFDS](https://lab.atomyfabl.com/fa/008-atomy-color-food-vitamin-c/) — 2027-01-01
+- [آتومی پروبیوتیکس ۱۰+ — ۳ میلیارد CFU تضمینی در هر ساشه، ۱۲ سویهٔ ترکیبی، پری‌بیوتیک و عملکردهای سلامت روده](https://lab.atomyfabl.com/fa/009-atomy-probiotics-10plus/) — 2027-01-01
 
 ### Кыргызча (ky)
 
@@ -121,6 +137,8 @@ FABL Product Lab은 애터미의 공식 사이트가 아니며, 애터미로부�
 - [Atomy тиш щёткасы (суперфин кыл) — 0,18 ммден уч 0,03 ммге, алтын порошок сыноосу жана 2 айда алмаштыруу](https://lab.atomyfabl.com/ky/005-atomy-toothbrush/) — 2026-12-30
 - [Atomy Evening Care 4 даана — Deep Cleanser'ден Peel-Off Mask'ка чейин: 540 mL, 35 200 вон, толук курамы жана 4 кадамдын тартиби](https://lab.atomyfabl.com/ky/006-atomy-evening-care/) — 2026-12-31
 - [Atomy Alaska E-Omega 3 — 2 капсулада EPA+DHA 700 мг, Аляска полок, этил эфири жана MFDS функциялары](https://lab.atomyfabl.com/ky/007-atomy-alaska-e-omega3/) — 2026-12-31
+- [Atomy Vital Color Vitamin C — бир стикте 500 мг (күнүмдүк норманын 500%ы), 7 түстүү азык, таттуулагычтар жана MFDS функциялары](https://lab.atomyfabl.com/ky/008-atomy-color-food-vitamin-c/) — 2027-01-01
+- [Atomy Probiotics 10+ — ар бир стикте 3 млрд CFU кепилдик, 12 аралаш штамм, пребиотиктер жана ичеги саламаттыгынын функциялары](https://lab.atomyfabl.com/ky/009-atomy-probiotics-10plus/) — 2027-01-01
 
 ### English (en)
 
@@ -131,6 +149,8 @@ FABL Product Lab은 애터미의 공식 사이트가 아니며, 애터미로부�
 - [Atomy Toothbrush (Ultra-Fine Bristles) — From 0.18 mm to a 0.03 mm Tip, the Gold-Powder Antibacterial Test, and the 2-Month Replacement Guide](https://lab.atomyfabl.com/en/005-atomy-toothbrush/) — 2026-12-30
 - [Atomy Evening Care 4-Set — From Deep Cleanser to Peel-Off Mask: 540 mL, KRW 35,200, Full Ingredients and the 4-Step Order](https://lab.atomyfabl.com/en/006-atomy-evening-care/) — 2026-12-31
 - [Atomy Alaska E-Omega 3 — EPA+DHA 700 mg in 2 Softgels, Alaska Pollock, Ethyl Ester Processing and MFDS Claims](https://lab.atomyfabl.com/en/007-atomy-alaska-e-omega3/) — 2026-12-31
+- [Atomy Vital Color Vitamin C — 500 mg per Stick (500% DV), 7 Colour Foods, Sweeteners and MFDS Functions](https://lab.atomyfabl.com/en/008-atomy-color-food-vitamin-c/) — 2027-01-01
+- [Atomy Probiotics 10+ — 3 Billion CFU Guaranteed per Stick, 12 Mixed Strains, Prebiotics and Gut-Health Functions](https://lab.atomyfabl.com/en/009-atomy-probiotics-10plus/) — 2027-01-01
 
 ## Resources
 
