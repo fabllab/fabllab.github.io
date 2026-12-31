@@ -1184,15 +1184,55 @@ def render_hreflang_alternates(base_url: str, posts_by_lang: dict, slug: str | N
     return "\n".join(links) + "\n"
 
 
-def pick_thumbnail(slug: str) -> str | None:
+IMG_EXTS = (".webp", ".png", ".jpg", ".jpeg")
+LOCALIZED_DIAGRAM_RE = re.compile(r"^diagram-[a-z]{2}\.", re.IGNORECASE)
+
+
+def pick_thumbnail(slug: str, lang: str) -> str | None:
+    """Pick the thumbnail for *slug* in *lang*.
+
+    Order:
+      1. the language's own diagram (ko: diagram-ko.webp if present, else diagram.webp;
+         others: diagram-{lang}.webp)
+      2. a non-localized image (img-1.*, cover.*, diagram.webp) — never another
+         language's diagram-{other}.webp
+      3. last resort: any image in the folder
+    """
     folder = ASSETS_DIR / slug
     if not folder.is_dir():
         return None
-    for name in ("img-1.webp", "img-1.png", "img-1.jpg"):
-        if (folder / name).exists():
-            return f"assets/{slug}/{name}"
+
+    def hit(names: list[str]) -> str | None:
+        for name in names:
+            if (folder / name).exists():
+                return f"assets/{slug}/{name}"
+        return None
+
+    # 1) language-matched diagram
+    if lang == "ko":
+        found = hit([f"diagram-ko{ext}" for ext in IMG_EXTS] + [f"diagram{ext}" for ext in IMG_EXTS])
+    else:
+        found = hit([f"diagram-{lang}{ext}" for ext in IMG_EXTS])
+    if found:
+        return found
+
+    # 2) non-localized images
+    fallback_names = [f"img-1{ext}" for ext in IMG_EXTS]
+    fallback_names += [f"cover{ext}" for ext in IMG_EXTS]
+    fallback_names += [f"diagram{ext}" for ext in IMG_EXTS]
+    found = hit(fallback_names)
+    if found:
+        return found
     for candidate in sorted(folder.iterdir()):
-        if candidate.suffix.lower() in {".webp", ".png", ".jpg", ".jpeg"}:
+        if candidate.suffix.lower() not in IMG_EXTS:
+            continue
+        if LOCALIZED_DIAGRAM_RE.match(candidate.name):
+            continue
+        return f"assets/{slug}/{candidate.name}"
+
+    # 3) last resort
+    for candidate in sorted(folder.iterdir()):
+        if candidate.suffix.lower() in IMG_EXTS:
             return f"assets/{slug}/{candidate.name}"
     return None
 
@@ -1248,7 +1288,7 @@ def load_posts() -> tuple[dict[str, list[dict]], list[str]]:
                 "tags": tags,
                 "body": body.strip() + "\n",
                 "minutes": compute_reading_minutes(body, code),
-                "thumb": pick_thumbnail(slug),
+                "thumb": pick_thumbnail(slug, code),
                 "source": path.name,
             }
             if not post["summary"]:
@@ -1431,7 +1471,10 @@ def build_feed(posts: list[dict], base_url: str, *, title: str, description: str
         cats += "".join(f"<category>{html.escape(t)}</category>" for t in p["tags"])
         enc = ""
         if p["thumb"]:
-            enc = f'<enclosure url="{html.escape(base_url + "/" + p["thumb"], quote=True)}" type="image/png" length="0"/>'
+            mime = {".webp": "image/webp", ".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg"}.get(
+                Path(p["thumb"]).suffix.lower(), "image/png"
+            )
+            enc = f'<enclosure url="{html.escape(base_url + "/" + p["thumb"], quote=True)}" type="{mime}" length="0"/>'
         items.append(
             "    <item>\n"
             f"      <title>{html.escape(p['title'])}</title>\n"
