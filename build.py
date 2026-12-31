@@ -73,6 +73,106 @@ def render_adsense_head() -> str:
     return (
         f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={ADSENSE_CLIENT}" crossorigin="anonymous"></script>\n'
     )
+
+
+# Manual AdSense units created for lab.atomyfabl.com (atomytr01@gmail.com account):
+#   lab-top-display      display, responsive   — before the first analysis section
+#   lab-mid-inarticle    in-article, fluid     — before the <h2> nearest 50% of the body
+#   lab-bottom-display   display, responsive   — end of body, just before the share bar
+ADSENSE_UNITS = {
+    "top": {"slot": "7130556411", "layout": "display"},
+    "mid": {"slot": "1546368889", "layout": "inarticle"},
+    "bottom": {"slot": "8252066399", "layout": "display"},
+}
+
+# First top-level <h2> of an article body is the summary section in the product
+# analyses; it reads as a summary in every supported language.
+SUMMARY_HEADING_HINTS = (
+    "요약", "summary", "özet", "резюме", "кратко", "zusammenfassung",
+    "in 30 sekunden", "الخلاصة", "ملخّص", "ملخص", "สรุป", "خلاصه", "жыйынтык",
+)
+
+_AD_TAG_SCAN_RE = re.compile(r"<div\b|</div\s*>|<h2\b[^>]*>", re.IGNORECASE)
+
+
+def render_ad_slot(kind: str) -> str:
+    """One lab-styled manual AdSense slot (the loader lives once in <head>)."""
+    unit = ADSENSE_UNITS[kind]
+    if unit["layout"] == "inarticle":
+        ins = (
+            '<ins class="adsbygoogle" style="display:block; text-align:center;" '
+            'data-ad-layout="in-article" data-ad-format="fluid" '
+            f'data-ad-client="{ADSENSE_CLIENT}" data-ad-slot="{unit["slot"]}"></ins>'
+        )
+    else:
+        ins = (
+            '<ins class="adsbygoogle" style="display:block" '
+            f'data-ad-client="{ADSENSE_CLIENT}" data-ad-slot="{unit["slot"]}" '
+            'data-ad-format="auto" data-full-width-responsive="true"></ins>'
+        )
+    return (
+        f'<aside class="ad-slot ad-slot--{kind}" aria-label="Advertisement">'
+        '<span class="ad-slot-label" aria-hidden="true">AD</span>'
+        f'{ins}'
+        '<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>'
+        '</aside>\n'
+    )
+
+
+def _visible_len(fragment: str) -> int:
+    return len(re.sub(r"\s+", "", re.sub(r"<[^>]+>", "", fragment)))
+
+
+def inject_article_ads(md_html: str) -> str:
+    """Place the three manual AdSense slots inside one article body.
+
+    Only top-level <h2> headings count: headings nested inside analysis panels
+    (e.g. the two-column compare panel) are skipped by tracking <div> depth.
+    """
+    h2s: list[tuple[int, str]] = []
+    depth = 0
+    for m in _AD_TAG_SCAN_RE.finditer(md_html):
+        tag = m.group(0).lower()
+        if tag.startswith("</div"):
+            depth = max(0, depth - 1)
+        elif tag.startswith("<div"):
+            depth += 1
+        elif depth == 0 and tag.startswith("<h2"):
+            close = md_html.find("</h2>", m.end())
+            h2s.append((m.start(), md_html[m.end():close] if close != -1 else ""))
+
+    if not h2s:
+        return md_html
+
+    first_text = re.sub(r"<[^>]+>", "", h2s[0][1]).strip().lower()
+    is_summary = any(hint in first_text for hint in SUMMARY_HEADING_HINTS)
+    top_idx = 1 if (is_summary and len(h2s) >= 2) else 0
+
+    inserts: list[tuple[int, str]] = [(h2s[top_idx][0], render_ad_slot("top"))]
+
+    # Middle slot: only on articles with at least 3 top-level <h2> sections.
+    if len(h2s) >= 3:
+        positions: list[int] = []
+        acc = 0
+        last = 0
+        for pos, _ in h2s:
+            acc += _visible_len(md_html[last:pos])
+            positions.append(acc)
+            last = pos
+        total = acc + _visible_len(md_html[last:])
+        candidates = [i for i in range(top_idx + 1, len(h2s) - 1)]
+        if total and candidates:
+            mid_idx = min(candidates, key=lambda i: abs(positions[i] - total / 2))
+            share = positions[mid_idx] / total
+            if 0.30 <= share <= 0.70:
+                inserts.append((h2s[mid_idx][0], render_ad_slot("mid")))
+
+    out = md_html
+    for pos, chunk in sorted(inserts, key=lambda item: item[0], reverse=True):
+        out = out[:pos] + chunk + out[pos:]
+    return out.rstrip() + "\n" + render_ad_slot("bottom")
+
+
 SITE_NAME = "FABL Product Lab"
 SITE_TAGLINE = "Ingredient · Formulation · Technology · Evidence"
 DEFAULT_LANG = "ko"
@@ -1684,6 +1784,7 @@ def build_post_page(post: dict, posts: list[dict], posts_by_lang: dict, base_url
 
     body_md = strip_first_h1(post["body"])
     md_html = render_markdown(body_md, {"slug": post["slug"], "root": root})
+    md_html = inject_article_ads(md_html)
 
     idx = next(i for i, p in enumerate(posts) if p["slug"] == post["slug"])
     older = posts[idx + 1] if idx + 1 < len(posts) else None
