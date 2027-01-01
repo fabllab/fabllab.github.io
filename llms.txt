@@ -6,16 +6,16 @@ FABL Product Lab은 애터미의 공식 사이트가 아니며, 애터미로부�
 
 ## Homepages
 
-- [한국어 (ko)](https://lab.atomyfabl.com/ko/) — 13 posts
-- [Türkçe (tr)](https://lab.atomyfabl.com/tr/) — 13 posts
-- [Български (bg)](https://lab.atomyfabl.com/bg/) — 13 posts
-- [Русский (ru)](https://lab.atomyfabl.com/ru/) — 13 posts
-- [Deutsch (de)](https://lab.atomyfabl.com/de/) — 13 posts
-- [العربية (ar)](https://lab.atomyfabl.com/ar/) — 13 posts
-- [ไทย (th)](https://lab.atomyfabl.com/th/) — 13 posts
-- [فارسی (fa)](https://lab.atomyfabl.com/fa/) — 13 posts
-- [Кыргызча (ky)](https://lab.atomyfabl.com/ky/) — 13 posts
-- [English (en)](https://lab.atomyfabl.com/en/) — 13 posts
+- [한국어 (ko)](https://lab.atomyfabl.com/ko/) — 15 posts
+- [Türkçe (tr)](https://lab.atomyfabl.com/tr/) — 15 posts
+- [Български (bg)](https://lab.atomyfabl.com/bg/) — 15 posts
+- [Русский (ru)](https://lab.atomyfabl.com/ru/) — 15 posts
+- [Deutsch (de)](https://lab.atomyfabl.com/de/) — 15 posts
+- [العربية (ar)](https://lab.atomyfabl.com/ar/) — 15 posts
+- [ไทย (th)](https://lab.atomyfabl.com/th/) — 15 posts
+- [فارسی (fa)](https://lab.atomyfabl.com/fa/) — 15 posts
+- [Кыргызча (ky)](https://lab.atomyfabl.com/ky/) — 15 posts
+- [English (en)](https://lab.atomyfabl.com/en/) — 15 posts
 
 ## About
 
@@ -47,6 +47,8 @@ FABL Product Lab은 애터미의 공식 사이트가 아니며, 애터미로부�
 - [애터미 한방 헤어 샴푸 — 500 mL·10,300원, 생모단 10%·HGSC 16종 허브, 전성분과 두피 주의사항](https://lab.atomyfabl.com/ko/011-atomy-herbal-shampoo/) — 2027-01-01
 - [애터미 석류미인 — 2포에 엘라그산 31.92 mg, 터키산 석류농축액·개별인정형 3중 기능성과 주의사항](https://lab.atomyfabl.com/ko/012-atomy-pomegranate-beauty/) — 2027-01-01
 - [애터미 홍삼단 — 1포에 진세노사이드 20 mg, 4년근 홍삼 100%(농축액분말 97%+분말 3%)와 5가지 기능성](https://lab.atomyfabl.com/ko/013-atomy-hongsamdan/) — 2027-01-01
+- [애터미 아이루테인 — 1캡슐에 루테인 20 mg, 마리골드꽃추출물·비타민A·아연 3중 복합 기능성과 주의사항](https://lab.atomyfabl.com/ko/014-atomy-lutein/) — 2027-01-02
+- [애터미 선크림 — SPF50+ PA+++, 60 mL 8,000원, 유기 3·무기 2의 5중 필터와 화이트·베이지 차이](https://lab.atomyfabl.com/ko/015-atomy-sunscreen/) — 2027-01-02
 
 ### Türkçe (tr)
 
@@ -63,6 +65,8 @@ FABL Product Lab은 애터미의 공식 사이트가 아니며, 애터미로부�
 - [Atomy Herbal Hair Shampoo — 500 mL, 10.300 won: Saengmodan %10, HGSC 16 bitki, tam içerik ve saç derisi uyarıları](https://lab.atomyfabl.com/tr/011-atomy-herbal-shampoo/) — 2027-01-01
 - [Atomy Pomegranate Beauty — 2 saşede 31,92 mg ellagik asit: Türk nar konsantresi, bireysel onaylı üçlü fonksiyon ve uyarılar](https://lab.atomyfabl.com/tr/012-atomy-pomegranate-beauty/) — 2027-01-01
 - [Atomy Hongsamdan — saşe başına 20 mg ginsenozit: %100 4 yıllık Kore kırmızı ginsengi (konsantre tozu %97 + toz %3) ve beş fonksiyon](https://lab.atomyfabl.com/tr/013-atomy-hongsamdan/) — 2027-01-01
+- [Atomy Eye Lutein — kapsül başına 20 mg lutein: aynısafa çiçeği ekstresi, A vitamini ve çinko ile üçlü fonksiyon](https://lab.atomyfabl.com/tr/014-atomy-lutein/) — 2027-01-02
+- [Atomy Güneş Kremi — SPF50+ PA+++, 60 mL 8.000 won: beş UV filtresi (3 organik + 2 mineral) ve Beyaz ile Bej farkı](https://lab.atomyfabl.com/tr/015-atomy-sunscreen/) — 2027-01-02
 
 ### Български (bg)
 
@@ -79,6 +83,8 @@ FABL Product Lab은 애터미의 공식 사이트가 아니며, 애터미로부�
 - [Atomy Herbal Hair Shampoo — 500 mL за 10 300 вона: Saengmodan 10%, HGSC 16 билки, състав и внимание при скалпа](https://lab.atomyfabl.com/bg/011-atomy-herbal-shampoo/) — 2027-01-01
 - [Atomy Pomegranate Beauty — 31,92 mg елагова киселина в 2 стика: турски концентрат от нар, индивидуално призната тройна функция и предупреждения](https://lab.atomyfabl.com/bg/012-atomy-pomegranate-beauty/) — 2027-01-01
 - [Atomy Hongsamdan — 20 mg гинзенозиди на стик: 100% 4-годишен корейски червен женшен (97% прах от концентрат + 3% прах) и пет функции](https://lab.atomyfabl.com/bg/013-atomy-hongsamdan/) — 2027-01-01
+- [Atomy Eye Lutein — 20 mg лутеин в капсула: екстракт от невен, витамин A и цинк в тройна формула](https://lab.atomyfabl.com/bg/014-atomy-lutein/) — 2027-01-02
+- [Atomy слънцезащитен крем — SPF50+ PA+++, 60 mL за 8 000 вона: пет UV филтъра (3 органични + 2 минерални) и разликата бял / бежов](https://lab.atomyfabl.com/bg/015-atomy-sunscreen/) — 2027-01-02
 
 ### Русский (ru)
 
@@ -95,6 +101,8 @@ FABL Product Lab은 애터미의 공식 사이트가 아니며, 애터미로부�
 - [Atomy Herbal Hair Shampoo — 500 mL за 10 300 вон: Saengmodan 10%, HGSC 16 трав, состав и меры предосторожности для кожи головы](https://lab.atomyfabl.com/ru/011-atomy-herbal-shampoo/) — 2027-01-01
 - [Atomy Pomegranate Beauty — 31,92 мг эллаговой кислоты в 2 стиках: турецкий концентрат граната, индивидуально признанная тройная функция и предостережения](https://lab.atomyfabl.com/ru/012-atomy-pomegranate-beauty/) — 2027-01-01
 - [Atomy Hongsamdan — 20 мг гинсенозидов в стике: 100 % 4-летний корейский красный женьшень (97 % порошок концентрата + 3 % порошок) и пять функций](https://lab.atomyfabl.com/ru/013-atomy-hongsamdan/) — 2027-01-01
+- [Atomy Eye Lutein — 20 мг лютеина в капсуле: экстракт бархатцев, витамин A и цинк в тройной формуле](https://lab.atomyfabl.com/ru/014-atomy-lutein/) — 2027-01-02
+- [Atomy солнцезащитный крем — SPF50+ PA+++, 60 mL за 8 000 вон: пять UV-фильтров (3 органических + 2 минеральных) и разница белого и бежевого](https://lab.atomyfabl.com/ru/015-atomy-sunscreen/) — 2027-01-02
 
 ### Deutsch (de)
 
@@ -111,6 +119,8 @@ FABL Product Lab은 애터미의 공식 사이트가 아니며, 애터미로부�
 - [Atomy Herbal Hair Shampoo — 500 mL für 10.300 Won: Saengmodan 10 %, HGSC 16 Kräuter, Inhaltsstoffe und Kopfhaut-Hinweise](https://lab.atomyfabl.com/de/011-atomy-herbal-shampoo/) — 2027-01-01
 - [Atomy Pomegranate Beauty — 31,92 mg Ellagsäure in 2 Sticks: türkisches Granatapfelkonzentrat, einzeln anerkannte dreifache Funktion und Hinweise](https://lab.atomyfabl.com/de/012-atomy-pomegranate-beauty/) — 2027-01-01
 - [Atomy Hongsamdan — 20 mg Ginsenoside pro Stick: 100 % 4-jähriger koreanischer Roter Ginseng (97 % Konzentratpulver + 3 % Pulver) und fünf Funktionen](https://lab.atomyfabl.com/de/013-atomy-hongsamdan/) — 2027-01-01
+- [Atomy Eye Lutein — 20 mg Lutein pro Kapsel: Ringelblumen-Extrakt, Vitamin A und Zink in einer Dreifach-Formel](https://lab.atomyfabl.com/de/014-atomy-lutein/) — 2027-01-02
+- [Atomy Sonnencreme — SPF50+ PA+++, 60 mL für 8.000 Won: fünf UV-Filter (3 organisch + 2 mineralisch) und der Unterschied Weiß / Beige](https://lab.atomyfabl.com/de/015-atomy-sunscreen/) — 2027-01-02
 
 ### العربية (ar)
 
@@ -127,6 +137,8 @@ FABL Product Lab은 애터미의 공식 사이트가 아니며, 애터미로부�
 - [أتومي شامبو الشعر بالأعشاب — 500 مل بـ10,300 وون: Saengmodan 10%، HGSC 16 عشبة، المكوّنات وتنبيهات فروة الرأس](https://lab.atomyfabl.com/ar/011-atomy-herbal-shampoo/) — 2027-01-01
 - [أتومي بوميغرانيت بيوتي — 31.92 ملغ حمض إيلاجيك في عبوتين: تركيز الرمان التركي، وظيفة ثلاثية معتمدة فرديًا وتحذيرات](https://lab.atomyfabl.com/ar/012-atomy-pomegranate-beauty/) — 2027-01-01
 - [أتومي هونغسامدان — 20 ملغ جينسينوزيد في العبوة: جينسينج أحمر كوري 4 سنوات 100% (97% مسحوق مركّز + 3% مسحوق) وخمس وظائف](https://lab.atomyfabl.com/ar/013-atomy-hongsamdan/) — 2027-01-01
+- [أتومي آي لوتين — 20 ملغ لوتين في الكبسولة: مستخلص زهرة القطيفة و فيتامين A و الزنك في تركيبة ثلاثية](https://lab.atomyfabl.com/ar/014-atomy-lutein/) — 2027-01-02
+- [واقي الشمس أتومي — SPF50+ PA+++، 60 مل بـ8,000 وون: خمسة مرشحات UV (3 عضوية + 2 معدنية) والفرق بين الأبيض والبيج](https://lab.atomyfabl.com/ar/015-atomy-sunscreen/) — 2027-01-02
 
 ### ไทย (th)
 
@@ -143,6 +155,8 @@ FABL Product Lab은 애터미의 공식 사이트가 아니며, 애터미로부�
 - [Atomy Herbal Hair Shampoo — 500 มล. 10,300 วอน: Saengmodan 10%·HGSC 16 สมุนไพร ส่วนผสมทั้งหมด และข้อควรระวังหนังศีรษะ](https://lab.atomyfabl.com/th/011-atomy-herbal-shampoo/) — 2027-01-01
 - [Atomy Pomegranate Beauty — กรดเอลลาจิก 31.92 มก. ใน 2 ซอง: น้ำทับทิมเข้มข้นตุรกี อาหารเสริมสุขภาพแบบรับรองเฉพาะราย 3 หน้าที่ และข้อควรระวัง](https://lab.atomyfabl.com/th/012-atomy-pomegranate-beauty/) — 2027-01-01
 - [Atomy Hongsamdan — จินเซโนไซด์ 20 มก. ต่อซอง: โสมแดงเกาหลีอายุ 4 ปี 100% (ผงเข้มข้น 97% + ผง 3%) และ 5 หน้าที่](https://lab.atomyfabl.com/th/013-atomy-hongsamdan/) — 2027-01-01
+- [Atomy Eye Lutein — ลูทีน 20 มก. ต่อแคปซูล: สารสกัดดาวเรือง วิตามินเอ และซิงก์ ในสูตรสามประสาน](https://lab.atomyfabl.com/th/014-atomy-lutein/) — 2027-01-02
+- [Atomy กันแดด — SPF50+ PA+++, 60 มล. 8,000 วอน: ตัวกรอง UV ห้าชนิด (เคมี 3 + แร่ 2) และความต่างของสีขาวกับสีเบจ](https://lab.atomyfabl.com/th/015-atomy-sunscreen/) — 2027-01-02
 
 ### فارسی (fa)
 
@@ -159,6 +173,8 @@ FABL Product Lab은 애터미의 공식 사이트가 아니며, 애터미로부�
 - [آتومی شامپوی گیاهی مو — ۵۰۰ میلی‌لیتر، ۱۰٬۳۰۰ وون: Saengmodan ۱۰٪، HGSC ۱۶ گیاه، ترکیبات و هشدارهای پوست سر](https://lab.atomyfabl.com/fa/011-atomy-herbal-shampoo/) — 2027-01-01
 - [آتومی پومگرنیت بیوتی — ۳۱٫۹۲ میلی‌گرم اسید الاژیک در ۲ بسته: کنسانتره انار ترکیه، عملکرد سه‌گانه با تأیید فردی و هشدارها](https://lab.atomyfabl.com/fa/012-atomy-pomegranate-beauty/) — 2027-01-01
 - [آتومی هونگسامدان — ۲۰ میلی‌گرم جینسنوزید در هر بسته: جینسینگ سرخ کره‌ای ۴ سالهٔ ۱۰۰٪ (۹۷٪ پودر کنسانتره + ۳٪ پودر) و پنج عملکرد](https://lab.atomyfabl.com/fa/013-atomy-hongsamdan/) — 2027-01-01
+- [آتومی آی لوتئین — ۲۰ میلی‌گرم لوتئین در هر کپسول: عصاره گل همیشه‌بهار، ویتامین A و روی در یک فرمول سه‌گانه](https://lab.atomyfabl.com/fa/014-atomy-lutein/) — 2027-01-02
+- [کرم ضدآفتاب آتومی — SPF50+ PA+++، ۶۰ میلی‌لیتر ۸٬۰۰۰ وون: پنج فیلتر UV (۳ شیمیایی + ۲ معدنی) و تفاوت سفید و بژ](https://lab.atomyfabl.com/fa/015-atomy-sunscreen/) — 2027-01-02
 
 ### Кыргызча (ky)
 
@@ -175,6 +191,8 @@ FABL Product Lab은 애터미의 공식 사이트가 아니며, 애터미로부�
 - [Atomy Herbal Hair Shampoo — 500 mL, 10 300 вон: Saengmodan 10%, HGSC 16 чөп, курамы жана баш тери эскертүүлөрү](https://lab.atomyfabl.com/ky/011-atomy-herbal-shampoo/) — 2027-01-01
 - [Atomy Pomegranate Beauty — 2 стикте 31,92 мг эллаг кислотасы: түрк анар концентраты, жекече таанылган үч функция жана эскертүүлөр](https://lab.atomyfabl.com/ky/012-atomy-pomegranate-beauty/) — 2027-01-01
 - [Atomy Hongsamdan — стикте 20 мг жинсенозид: 100 % 4 жаштагы корей кызыл женьшени (97 % концентрат порошу + 3 % порошок) жана беш функция](https://lab.atomyfabl.com/ky/013-atomy-hongsamdan/) — 2027-01-01
+- [Atomy Eye Lutein — бир капсулада 20 мг лютеин: барханец экстракты, A витамини жана цинк менен үч түрдүү формула](https://lab.atomyfabl.com/ky/014-atomy-lutein/) — 2027-01-02
+- [Atomy күн майы — SPF50+ PA+++, 60 mL 8 000 вон: беш UV фильтри (3 органикалык + 2 минералдык) жана ак менен бежевыйдын айырмасы](https://lab.atomyfabl.com/ky/015-atomy-sunscreen/) — 2027-01-02
 
 ### English (en)
 
@@ -191,6 +209,8 @@ FABL Product Lab은 애터미의 공식 사이트가 아니며, 애터미로부�
 - [Atomy Herbal Hair Shampoo — 500 mL for KRW 10,300: Saengmodan 10%, HGSC 16 Herbs, Full Ingredients and Scalp Cautions](https://lab.atomyfabl.com/en/011-atomy-herbal-shampoo/) — 2027-01-01
 - [Atomy Pomegranate Beauty — 31.92 mg Ellagic Acid in 2 Sticks: Turkish Pomegranate Concentrate, Individually Recognised Triple Function and Cautions](https://lab.atomyfabl.com/en/012-atomy-pomegranate-beauty/) — 2027-01-01
 - [Atomy Hongsamdan — 20 mg Ginsenosides per Stick: 100% 4-Year Korean Red Ginseng (97% Concentrate Powder + 3% Powder) and Five Functions](https://lab.atomyfabl.com/en/013-atomy-hongsamdan/) — 2027-01-01
+- [Atomy Eye Lutein — 20 mg Lutein per Capsule: Marigold Flower Extract, Vitamin A and Zinc in a Triple-Function Formula](https://lab.atomyfabl.com/en/014-atomy-lutein/) — 2027-01-02
+- [Atomy Sunscreen — SPF50+ PA+++, 60 mL for KRW 8,000: Five UV Filters (3 Organic + 2 Mineral) and the White vs Beige Difference](https://lab.atomyfabl.com/en/015-atomy-sunscreen/) — 2027-01-02
 
 ## Resources
 
