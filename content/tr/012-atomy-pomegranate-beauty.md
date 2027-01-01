@@ -20,6 +20,8 @@ Bu yazı resmî ürün bilgisi, içerik listesi, beslenme ve uyarıları; yurt d
 
 ## 30 saniyelik özet
 
+> 💰 **Türkiye resmî mağaza fiyatı (02.01.2027 kontrolü)**: Bu ürün Türkiye resmî mağazasında satılmıyor (02.01.2027 aramasında bulunamadı).
+
 - **Nedir**: Atomy Pomegranate Beauty (Korece adı: Seongnyu Miin), ürün kodu 000183. Gıda türü **bireysel onaylı sağlık fonksiyonel gıdası / nar konsantresi**. 15 g × 60 saşe (900 g), jelatin çubuk. Satıcı Atomy Co., Ltd. (Gongju, Chungnam); Ar-Ge Kolmar BNH Co., Ltd. (Sejong); fason üretim H&G Co., Ltd. (Sejong). Üretimden itibaren **18 ay**.
 - **Fiyat·PV**: **66.000 won / 25.000 PV** (ücretsiz kargo). 30 günlük → günde **2.200 won** (2 saşe), saşe başına **1.100 won**, 100 g'da **7.333 won**.
 - **Ana hammadde**: **nar konsantresi günde 13,3 g (2 saşe)** — 30 g'ın yaklaşık %44'ü. Bireysel onay No. 2014-22 (ellagik asit %0,24, **Türkiye**). Hammadde **HLscience Co., Ltd.** adına 22.05.2014'te onaylanmıştır.

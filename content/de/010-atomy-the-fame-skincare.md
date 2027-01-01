@@ -20,6 +20,8 @@ Der Artikel stellt die offiziellen Angaben, die **vollständigen Inhaltsstofflis
 
 ## Zusammenfassung in 30 Sekunden
 
+> 💰 **Offizieller Atomy-EU-Shop für Deutschland (geprüft am 02.01.2027)**: Im gemeinsamen Atomy-Europe-Shop (https://eu.atomy.com) ist THE FAME am 02.01.2027 nicht verfügbar (Suche ohne Treffer).
+
 - **Was**: Atomy Skin Care System The Fame — 4er-Set (Tonikum, Serum, Lotion, Creme). Vertrieb Atomy; Technik·Rohstoffe Kolmar BNH; Hersteller Kolmar Korea; Korea.
 - **Preis**: Set **96.800 Won / 48.000 PV** (kostenloser Versand). Einzelprodukte zusammen 104.200 Won / 52.500 PV → Set spart **7.400 Won (7,1 %) und 4.500 PV**. Pro mL des 425-mL-Sets: **etwa 227,8 Won**.
 - **Inhalt**: Treatment Toner 180 mL · Face & Eye Serum 65 mL · Balancing Lotion 125 mL · Barrier Cream 55 mL. Die Creme hat eine **Nachfüllung für 20.800 Won / 10.500 PV** (einzeln 25.800).

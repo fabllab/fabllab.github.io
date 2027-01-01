@@ -20,6 +20,8 @@ This article sets out the official product information and **full ingredients (a
 
 ## 30-second summary
 
+> 💰 **Official mall price (checked 2027-01-02)**: US: USD 14.00 / 7,000 PV (https://us.atomy.com/product/A00605) · UK: GBP 13.00 / 7,000 PV (https://uk.atomy.com/product/B00601) · SG: SGD 18 non-member / 16 member (https://sg.atomy.com/product/S00605). Singapore does not display PV publicly.
+
 - **What**: Atomy Herbal Hair Shampoo — ordinary cosmetic (**not a functional cosmetic**). Seller Atomy; technology·raw materials Kolmar BNH (SBT); manufacturer Kolmar Korea; made in Korea. 500 mL, 620 g, 77×77×205 mm. 24 months from manufacture.
 - **Price**: single **KRW 10,300 / 4,000 PV** (KRW 2,060/100 mL, about KRW 20.6/mL). **4-pack KRW 40,000 / 16,000 PV** (KRW 10,000 each, free shipping, KRW 2,000/100 mL).
 - **Official features**: **Saengmodan 10% + HGSC COMPLEX (16 herbs)**, **pH 5.0–6.0**. Ten herbal extracts (Angelica dahurica root·mulberry bark·Cnidium root·asparagus root·Polygonum root·Chrysanthemum zawadskii·Swertia·Chelidonium·Eclipta·Dictamnus root) and HGSC 16 herbs (matricaria·Angelica root·mulberry root·sea buckthorn·Thuja·Vitex·nettle·avocado·aloe·Cnidium·chrysanthemum·Asarum·elderberry·Eclipta·walnut·jojoba).

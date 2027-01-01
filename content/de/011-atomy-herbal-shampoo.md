@@ -20,6 +20,8 @@ Der Artikel stellt die offiziellen Angaben und **alle Inhaltsstoffe (rund 60 Ein
 
 ## Zusammenfassung in 30 Sekunden
 
+> 💰 **Offizieller Atomy-EU-Shop für Deutschland (geprüft am 02.01.2027)**: Herbal Shampoo 14.50 EUR / 7,000 PV — https://eu.atomy.com/product/700601. Deutschland kauft über den gemeinsamen Atomy-Europe-Shop (https://eu.atomy.com) in Euro.
+
 - **Was**: Atomy Herbal Hair Shampoo — gewöhnliches Kosmetikum (**kein funktionelles Kosmetikum**). Vertrieb Atomy; Technik·Rohstoffe Kolmar BNH (SBT); Hersteller Kolmar Korea; Korea. 500 mL, 620 g, 77×77×205 mm. 24 Monate ab Herstellung.
 - **Preis**: einzeln **10.300 Won / 4.000 PV** (2.060 Won/100 mL, etwa 20,6 Won/mL). **4er-Pack 40.000 Won / 16.000 PV** (10.000 Won je Stück, kostenloser Versand, 2.000 Won/100 mL).
 - **Offizielle Merkmale**: **Saengmodan 10 % + HGSC COMPLEX (16 Kräuter)**, **pH 5,0–6,0**. 10 Kräuterextrakte und HGSC 16 Kräuter (Matricaria·Engelwurz·Maulbeerwurzel·Sanddorn·Thuja·Vitex·Brennnessel·Avocado·Aloe·Cnidium·Chrysantheme·Asarum·Holunder·Eclipta·Walnuss·Jojoba).

@@ -20,6 +20,8 @@ Dieser Artikel vergleicht die offiziellen Produktangaben, Zutaten, Nährwerte un
 
 ## Zusammenfassung in 30 Sekunden
 
+> 💰 **Offizieller Atomy-EU-Shop für Deutschland (geprüft am 02.01.2027)**: Pomegranate Mixed Fruit Jelly 67.50 EUR / 30,000 PV — https://eu.atomy.com/product/700183. Deutschland kauft über den gemeinsamen Atomy-Europe-Shop (https://eu.atomy.com) in Euro.
+
 - **Was es ist**: Atomy Pomegranate Beauty (koreanischer Name: Seongnyu Miin), Artikelnummer 000183. Lebensmitteltyp **einzeln anerkanntes Health-Functional-Food / Granatapfelkonzentrat**. 15 g × 60 Sticks (900 g), Jelly-Stick. Verkauf Atomy Co., Ltd. (Gongju, Chungnam); F&E Kolmar BNH Co., Ltd. (Sejong); Auftragsfertigung H&G Co., Ltd. (Sejong). **18 Monate** ab Herstellung.
 - **Preis·PV**: **66.000 Won / 25.000 PV** (kostenlose Lieferung). 30-Tages-Packung → **2.200 Won pro Tag** (2 Sticks), **1.100 Won pro Stick**, **7.333 Won pro 100 g**.
 - **Kernzutat**: **Granatapfelkonzentrat 13,3 g/Tag (2 Sticks)** — rund 44 % der 30 g. Einzeln anerkannt Nr. 2014-22 (Ellagsäure 0,24 %, **aus der Türkei**). Die Zutat wurde am 22.05.2014 für **HLscience Co., Ltd.** anerkannt.

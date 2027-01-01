@@ -20,6 +20,8 @@ This article sets out the official product information, the **full ingredient li
 
 ## 30-second summary
 
+> 💰 **Official mall price (checked 2027-01-02)**: US: USD 89.00 / 50,000 PV (https://us.atomy.com/product/A00570) · UK: GBP 93.00 / 63,000 PV, older 5-piece The Fame Set (https://uk.atomy.com/product/B00003) · SG: SGD 127 non-member / 110 member (https://sg.atomy.com/product/S00570). Singapore does not display PV publicly.
+
 - **What**: Atomy Skin Care System The Fame — 4-piece set (toner, serum, lotion, cream). Seller Atomy; technology and raw materials Kolmar BNH; manufacturer Kolmar Korea; made in Korea.
 - **Price**: set **KRW 96,800 / 48,000 PV** (free shipping). Singles total KRW 104,200 / 52,500 PV → the set saves **KRW 7,400 (7.1%) and 4,500 PV**. Per mL of the 425 mL set: **about KRW 227.8**.
 - **Contents**: Treatment Toner 180 mL · Face & Eye Serum 65 mL · Balancing Lotion 125 mL · Barrier Cream 55 mL. The cream has a **refill at KRW 20,800 / 10,500 PV** (single KRW 25,800).

@@ -20,6 +20,8 @@ Bu yazı resmî ürün bilgisini ve **tam içeriği (yaklaşık 60 kalem)**, kul
 
 ## 30 saniyelik özet
 
+> 💰 **Türkiye resmî mağaza fiyatı (02.01.2027 kontrolü)**: Türkiye resmî mağazasında bu bitkisel şampuan satılmıyor; farklı bir ürün olan Scalpcare Şampuan (E00691, 582,91 TL) bulunuyor.
+
 - **Nedir**: Atomy Herbal Hair Shampoo — sıradan kozmetik (**işlevsel kozmetik değil**). Satıcı Atomy; teknoloji·hammadde Kolmar BNH (SBT); üretici Kolmar Korea; Kore. 500 mL, 620 g, 77×77×205 mm. Üretimden 24 ay.
 - **Fiyat**: tek **10.300 won / 4.000 PV** (100 mL başına 2.060 won, mL başına yaklaşık 20,6 won). **4'lü 40.000 won / 16.000 PV** (adet 10.000 won, ücretsiz kargo, 100 mL başına 2.000 won).
 - **Resmî özellikler**: **Saengmodan %10 + HGSC COMPLEX (16 bitki)**, **pH 5,0–6,0**. 10 bitkisel ekstre ve HGSC 16 bitki (matricaria·melekotu kökü·dut kökü·yemyeşil iğde·Thuja·Vitex·ısırgan·avokado·aloe·cnidium·krizantem·Asarum·mürver·Eclipta·ceviz·jojoba).

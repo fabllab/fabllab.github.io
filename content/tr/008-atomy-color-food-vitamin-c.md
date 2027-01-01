@@ -20,6 +20,8 @@ Bu yazı, resmî mağazanın ürün bilgisi, içerik listesi, besin değerleri v
 
 ## 30 saniyelik özet
 
+> 💰 **Türkiye resmî mağaza fiyatı (02.01.2027 kontrolü)**: Color Food Vitamin C 858,61 TL; PV oturum açtıktan sonra görüntülenir — https://tr.atomy.com/product/E00121
+
 - **Kimliği**: Takviye edici gıda (gıda türü: **C vitamini 500 mg**). 2 g × 90 stick (180 g). Satıcı Atomy Co., Ltd. (Gongju, Chungnam); üretici Kolmar BNH Co., Ltd. Sejong 3. Fabrika (Jeonui-myeon, Sejong); Ar-Ge Kolmar BNH. Üretimden itibaren 24 ay.
 - **Fiyat·PV**: **20.800 won / 7.500 PV** (01.01.2027, kupon uygulanmış). 90 günlük → günde yaklaşık **231 won**, stick başına 231 won, 100 g başına yaklaşık **11.556 won**.
 - **İçerik**: 1 stick (2 g): **C vitamini 500 mg (%500)**, 8 kcal, karbonhidrat 2 g (%1), protein 0 g, yağ 0 g, sodyum 10 mg (%1). C vitamini **askorbik asit + sodyum L-askorbat** biçimindedir.

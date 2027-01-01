@@ -20,6 +20,8 @@ Bu yazı, resmî mağazanın ürün bilgisi, içerik listesi, besin değerleri v
 
 ## 30 saniyelik özet
 
+> 💰 **Türkiye resmî mağaza fiyatı (02.01.2027 kontrolü)**: Probiotics 1.137,20 TL; PV oturum açtıktan sonra görüntülenir. Bu ürünün Kore'deki 10+ ile aynı formülasyon olup olmadığı halka açık sayfada doğrulanamıyor — https://tr.atomy.com/product/E00160
+
 - **Kimliği**: Takviye edici gıda (gıda türü: **probiyotik**). 2,5 g × 30 stick × 4 kutu (300 g), toz stick. Satıcı Atomy Co., Ltd. (Gongju, Chungnam); üretici Kolmar BNH Co., Ltd. Eumseong Fabrikası (Eumseong, Chungbuk); Ar-Ge Kolmar BNH. Üretimden itibaren **12 ay**.
 - **Fiyat·PV**: **56.800 won / 21.500 PV** (ücretsiz kargo, 01.01.2027). 120 günlük → günde yaklaşık **473 won**, stick başına 473 won, 100 g başına yaklaşık **18.933 won**.
 - **Bakteri sayısı**: Stick (2,5 g) başına **garanti 3.000.000.000 CFU (3 milyar)**. Resmî ifade "30 milyar içerik, 3 milyar alım garantisi".

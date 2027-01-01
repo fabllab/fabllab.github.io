@@ -18,6 +18,8 @@ Atomy diş fırçası, “saniyede bir satılan milli fırça” ve “kümülat
 
 ## 30 saniyede özet
 
+> 💰 **Türkiye resmî mağaza fiyatı (02.01.2027 kontrolü)**: Diş Fırçası (8 adet) 464,36 TL; PV oturum açtıktan sonra görüntülenir — https://tr.atomy.com/product/E00510
+
 - **Kimlik**: Deotech Korea'nın ürettiği **normal tüketici ürünü diş fırçası** (ilaç dışı değil). Kıl malzemesi altın tozu + PBT, gövde PCTG, kapak PP.
 - **Boyut·fiyat**: Normal 1 paket(8 adet) **9.600 won / 4.800 PV**(adet 1.200 won) · Kompakt 1 paket(8 adet) **9.400 won / 3.600 PV**(adet 1.175 won) (30.12.2026).
 - **Kıl**: **0,18 mm süper ince kıl**, ucu **0,03 mm ve altına yuvarlatılmış ‘ince uçlu’**. Diş eti tahrişini azaltmak için tasarlandı.

@@ -20,6 +20,8 @@ This article compares the official product information, ingredient list, nutriti
 
 ## 30-second summary
 
+> 💰 **Official mall price (checked 2027-01-02)**: US: USD 35.00 / 14,000 PV (https://us.atomy.com/product/A00173) · UK: GBP 27.50 / 15,000 PV (https://uk.atomy.com/product/B00173) · SG: SGD 46 non-member / 40 member (https://sg.atomy.com/product/S00173). Singapore does not display PV publicly.
+
 - **What it is**: Atomy Eye Lutein (ATOMY EYE LUTEIN), code 000173. Food type **health functional food**. 500 mg × 90 capsules (45 g), one bottle. Seller Atomy Co., Ltd. (Gongju, Chungnam); manufacturer **Kolmar BNH Eumseong plant** (Chungbuk). **24 months** from manufacture.
 - **Price·PV**: **KRW 27,000 / 9,500 PV** (PV ratio 35.2%). 90-day supply → **KRW 300 per day**, KRW 9,000 per 30 days, **KRW 60,000 per 100 g**. Orders under KRW 30,000 carry KRW 2,900 shipping, so a single bottle costs **KRW 29,900** delivered.
 - **Three functional ingredients (per capsule)**: **lutein 20 mg** (marigold flower extract) · **vitamin A 230 µgRE** (33%) · **zinc 4.5 mg** (53%).

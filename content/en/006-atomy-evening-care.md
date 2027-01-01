@@ -20,6 +20,8 @@ This article compares the official shop's product information, full ingredients 
 
 ## 30-second summary
 
+> 💰 **Official mall price (checked 2027-01-02)**: US: USD 45.00 / 21,000 PV (https://us.atomy.com/product/A00355) · UK: GBP 33.00 / 14,000 PV (https://uk.atomy.com/product/B00351) · SG: SGD 55 non-member / 48 member (https://sg.atomy.com/product/S00355). Singapore does not display PV publicly.
+
 - **What it is**: a four-piece cosmetic set (Deep Cleanser 150 mL · Foam Cleanser 150 mL · Peeling Gel 120 mL · Peel-Off Mask 120 mL, **540 mL** total). Cosmetics responsible seller: Atomy Co., Ltd.; technology and raw materials: Kolmar BNH (SBT); manufacturer: Kolmar Korea; country of manufacture: Republic of Korea.
 - **Function**: all four are **general cosmetics** — the official "functional cosmetics review" field says **"not applicable"**. There is no whitening or wrinkle-improvement claim.
 - **Price · PV**: set **KRW 35,200 / 12,000 PV** · singles **KRW 8,800 / 3,000 PV each** (Deep 150 mL, Foam 150 mL, Peeling 120 mL, Peel-Off 120 mL — four singles total KRW 35,200) · 4-pack box **KRW 33,600 / 12,000 PV** (KRW 8,400 each) (2026-12-31).

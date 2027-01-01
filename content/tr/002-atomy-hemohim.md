@@ -20,6 +20,8 @@ Bu yazı Atomy'nin veya Kolmar BNH'nin tanıtım ifadelerini kopyalamadan; resm�
 
 ## 30 saniyede özet
 
+> 💰 **Türkiye resmî mağaza fiyatı (02.01.2027 kontrolü)**: Bu ürün Türkiye resmî mağazasında satılmıyor (02.01.2027: arama ve ürün kodu kontrolünde bulunamadı).
+
 - **Kimlik**: Atomy'nin sattığı, Kolmar BNH'nin ürettiği **bireysel onaylı takviye gıda (health functional food)**. Hammadde adı `HemoHIM melek otu vb. karma ekstresi`, MFDS onay numarası **2006-17** (17 Ağustos 2006).
 - **Onaylı işlev**: ① Bağışıklık fonksiyonunun iyileşmesine yardımcı olabilir ② Yorgunluğun azalmasına yardımcı olabilir (Eylül 2023'te eklendi). “Yardımcı olabilir” ifadesi hastalıkların önlenmesi veya tedavisi anlamına gelmez.
 - **Form ve kullanım**: 20 mL × 60 saşe (1.200 mL). Günde 2 kez, her seferinde 1 saşe. Kore resmî mağaza fiyatı **148.000 won / 100.000 PV** (30.12.2026, kupon uygulanmış) — günlük yaklaşık 4.933 won.

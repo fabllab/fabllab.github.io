@@ -18,6 +18,8 @@ The Atomy Toothbrush is one of Atomy's signature household products, introduced 
 
 ## 30-second summary
 
+> 💰 **Official mall price (checked 2027-01-02)**: US: USD 12.00 / 7,000 PV (https://us.atomy.com/product/A00510) · UK: GBP 8.00 / 5,000 PV (https://uk.atomy.com/product/B00510) · SG: SGD 16 non-member / 14 member (8 pcs), compact SGD 15 / 13 (https://sg.atomy.com/product/S00510). Singapore does not display PV publicly.
+
 - **What it is**: A **general consumer-goods toothbrush** manufactured by Deotech Korea Co., Ltd. (not a quasi-drug). Bristle material is gold powder and PBT; the handle is PCTG; the cap is PP.
 - **Sizes · prices**: Regular toothbrush, 1 pack (8 pcs) **KRW 9,600 / 4,800 PV** (KRW 1,200 each) · Compact toothbrush, 1 pack (8 pcs) **KRW 9,400 / 3,600 PV** (KRW 1,175 each) (2026-12-30).
 - **Bristles**: **0.18 mm super-slim bristles**, with tips rounded to **0.03 mm or less — "ultra-fine bristles."** The tip rounding is designed to reduce gum irritation.

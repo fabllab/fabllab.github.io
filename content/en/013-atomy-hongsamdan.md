@@ -20,6 +20,8 @@ This article compares the official product information, ingredients, nutrition a
 
 ## 30-second summary
 
+> 💰 **Official mall price (checked 2027-01-02)**: US: USD 95.00 / 53,000 PV (https://us.atomy.com/product/A00107) · UK: GBP 70.50 / 55,000 PV (https://uk.atomy.com/product/B00107) · SG: not carried (search 2027-01-02).
+
 - **What it is**: Atomy Hongsamdan (ATOMY HONGSAMDAN, KOREAN RED GINSENG SPHERICAL GRANULE), code 000108. Food type **health functional food / red ginseng**. 1 g × 60 sticks (60 g), stick-packed granules. Seller Atomy Co., Ltd. (Gongju, Chungnam); **R&D and manufacturer Hongsamdan Co., Ltd.** (3520 Charyeong-ro, Jingan-myeon, Gongju, Chungnam). **24 months** from manufacture.
 - **Price·PV**: **KRW 80,000 / 40,000 PV** (free shipping). 60-day supply → **KRW 1,333 per day** (one stick), KRW 1,333 per stick, **KRW 133,333 per 100 g**. Gift set (special packing) **KRW 82,500 / 40,000 PV**.
 - **Raw material**: **100% 4-year red ginseng** [Korean red ginseng concentrate powder 97% (ginsenosides Rg1·Rb1·Rg3 total 20.7 mg/g; solids 93% or more) + Korean red ginseng powder 3% (4 mg/g; solids 93% or more)]. **No excipient, sweetener or flavouring.**

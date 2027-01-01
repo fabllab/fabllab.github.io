@@ -18,6 +18,8 @@ Atomy Toothpaste+ ist eines der meistverkauften Haushaltsprodukte von Atomy („
 
 ## Zusammenfassung in 30 Sekunden
 
+> 💰 **Offizieller Atomy-EU-Shop für Deutschland (geprüft am 02.01.2027)**: Toothpaste 200 g×5 18.50 EUR / 4,000 PV · 50 g 6.50 EUR / 2,000 PV — https://eu.atomy.com/product/700501. Deutschland kauft über den gemeinsamen Atomy-Europe-Shop (https://eu.atomy.com) in Euro.
+
 - **Was es ist**: Eine **Arzneimittel-fremde Zahnpasta**, hergestellt von Kolmar Korea, Technologie und Rohstoffe von Kolmar BNH. Offizieller Name „Atomy Toothpaste+“; die frühere „Atomy Propolis-Zahnpasta“ wurde 2017 aktualisiert.
 - **Größen·Preis**: 200 g×5 Stück **16.800 Won / 3.000 PV**, 50 g×4 Stück **4.600 Won / 1.000 PV** (30.12.2026, mit Gutschein). Das 200-g-Set kostet rund 1.680 Won je 100 g.
 - **Fluorid**: **663 ppm (0,0663 %)**. Unter der Obergrenze für Arzneimittel-fremde Zahnpasta (1.500 ppm) und **unter 1.000 ppm — eine niedrig fluoridierte Rezeptur**. Gut für Kinder und Erwachsene gemeinsam; bei hohem Kariesrisiko empfiehlt MFDS jedoch Produkte mit 1.000 ppm und mehr.

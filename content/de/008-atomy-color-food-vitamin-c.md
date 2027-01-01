@@ -20,6 +20,8 @@ Dieser Artikel vergleicht die Produktangaben, Zutatenliste, Nährwerte und Hinwe
 
 ## Zusammenfassung in 30 Sekunden
 
+> 💰 **Offizieller Atomy-EU-Shop für Deutschland (geprüft am 02.01.2027)**: Vitamin C 22.50 EUR / 9,000 PV — https://eu.atomy.com/product/700121. Deutschland kauft über den gemeinsamen Atomy-Europe-Shop (https://eu.atomy.com) in Euro.
+
 - **Was es ist**: Nahrungsergänzungsmittel (Lebensmitteltyp: **Vitamin C 500 mg**). 2 g × 90 Sticks (180 g). Vertrieb Atomy Co., Ltd. (Gongju, Chungnam); Hersteller Kolmar BNH Co., Ltd. Werk Sejong 3 (Jeonui-myeon, Sejong); Entwicklung Kolmar BNH. 24 Monate ab Herstellung.
 - **Preis·PV**: **20.800 Won / 7.500 PV** (01.01.2027, mit Coupon). Für 90 Tage → etwa **231 Won pro Tag**, 231 Won pro Stick, etwa **11.556 Won pro 100 g**.
 - **Gehalt**: Pro Stick (2 g): **Vitamin C 500 mg (500 %)**, 8 kcal, Kohlenhydrate 2 g (1 %), Eiweiß 0 g, Fett 0 g, Natrium 10 mg (1 %). Das Vitamin C liegt als **Ascorbinsäure + Natrium-L-ascorbat** vor.

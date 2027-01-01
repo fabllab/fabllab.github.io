@@ -18,6 +18,8 @@ Atomy diş macunu, “100 milyon adet satış” ile öne çıkan temel ev ürü
 
 ## 30 saniyede özet
 
+> 💰 **Türkiye resmî mağaza fiyatı (02.01.2027 kontrolü)**: Diş Macunu 200g×5 720,82 TL · 50g×4 252,49 TL; PV oturum açtıktan sonra görüntülenir — https://tr.atomy.com/product/E00501
+
 - **Kimlik**: Kolmar Korea'nın ürettiği, Kolmar BNH'nin teknoloji ve hammadde sağladığı **ilaç dışı diş macunu**. Resmî adı ‘Atomy Diş Macunu Plus’; eski adı ‘Atomy Propolis Diş Macunu’nun 2017'de yenilenmiş hâli.
 - **Boyut·fiyat**: 200 g×5 adet set **16.800 won / 3.000 PV**, 50 g×4 adet set **4.600 won / 1.000 PV** (30.12.2026, kupon uygulanmış). 200 g'lık set 100 g başına yaklaşık 1.680 won.
 - **Florür**: **663 ppm (%0,0663)**. İlaç dışı diş macunu için üst sınırın (1.500 ppm) altında, **1.000 ppm'in altında tasarlanmış düşük florürlü** bir diş macunu. Çocuklar ve yetişkinlerin birlikte kullanması için uygun bir düzey; buna karşılık çürük riski yüksek yetişkinlere MFDS 1.000 ppm ve üzeri ürün önerir.

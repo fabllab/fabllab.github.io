@@ -20,6 +20,8 @@ Dieser Artikel vergleicht die offiziellen Angaben, Zutaten, Nährwerte und Hinwe
 
 ## Zusammenfassung in 30 Sekunden
 
+> 💰 **Offizieller Atomy-EU-Shop für Deutschland (geprüft am 02.01.2027)**: Hongsamdan 77.50 EUR / 55,000 PV — https://eu.atomy.com/product/700107. Deutschland kauft über den gemeinsamen Atomy-Europe-Shop (https://eu.atomy.com) in Euro.
+
 - **Was es ist**: Atomy Hongsamdan (ATOMY HONGSAMDAN, KOREAN RED GINSENG SPHERICAL GRANULE), Nr. 000108. Lebensmitteltyp **Health-Functional-Food / Roter Ginseng**. 1 g × 60 Sticks (60 g), Granulat im Stick. Verkauf Atomy Co., Ltd. (Gongju, Chungnam); **F&E und Hersteller Hongsamdan Co., Ltd.** (3520 Charyeong-ro, Jingan-myeon, Gongju). **24 Monate** ab Herstellung.
 - **Preis·PV**: **80.000 Won / 40.000 PV** (kostenlose Lieferung). 60-Tages-Packung → **1.333 Won pro Tag** (1 Stick), **133.333 Won pro 100 g**. Geschenkset (Sonderverpackung) **82.500 Won / 40.000 PV**.
 - **Rohstoff**: **100 % 4-jähriger Roter Ginseng** [koreanisches Konzentratpulver 97 % (Ginsenoside Rg1·Rb1·Rg3 gesamt 20,7 mg/g; Trockensubstanz 93 %+) + koreanisches Pulver 3 % (4 mg/g; 93 %+)]. **Kein Hilfsstoff, Süßungsmittel, Aroma.**

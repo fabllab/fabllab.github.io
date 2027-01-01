@@ -20,6 +20,8 @@ Bu yazı resmî ürün bilgisi, tam içerik listeleri, kullanım ve uyarıları;
 
 ## 30 saniyede özet
 
+> 💰 **Türkiye resmî mağaza fiyatı (02.01.2027 kontrolü)**: Bu ürün Türkiye resmî mağazasında satılmıyor; farklı ürünler olan Absolute Essence UV Güneş Koruyucu Krem (E00276, 713,69 TL) ve Atomy Fresh Güneş Koruyucu Losyon (E01555) bulunuyor.
+
 - **Kimlik**: Atomy Güneş Kremi (ATOMY SUNSCREEN). **UV koruyucu fonksiyonel kozmetik** (MFDS: SPF50+ / PA+++). 60 mL. **Beyaz 000270 / Bej 000280** (tek), **4'lü 000274 / 000284**. Satıcı Atomy Co., Ltd.; teknoloji ve hammadde Kolmar BNH (SBT); üretici **Kolmar Korea Co., Ltd.** Üretimden **30 ay**, **açıldıktan sonra 12 ay**.
 - **Fiyat·PV**: tek **8.000 won / 2.500 PV** (PV oranı %31,25). 4'lü **30.600 won / 10.000 PV** (ücretsiz kargo, adet 7.650 won). mL başına tek 133 won, 4'lü 128 won. 30.000 won altına 2.900 won kargo → tek tüp **10.900 won**.
 - **Koruma**: **SPF50+** (UVB) · **PA+++** (UVA, PPD 8–16). Aynı markada PA++++ ürünler var (Absolute Essence Sun, Sun Stick).

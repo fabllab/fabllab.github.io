@@ -20,6 +20,8 @@ This article does not repeat promotional wording from Atomy or Kolmar Korea. It 
 
 ## 30-second summary
 
+> 💰 **Official mall price (checked 2027-01-02)**: US: USD 260.00 / 175,000 PV (https://us.atomy.com/product/A00207) · UK: GBP 186.00 / 119,000 PV (https://uk.atomy.com/product/B00207) · SG: SGD 351 non-member / 305 member (https://sg.atomy.com/product/S00207). Singapore does not display PV publicly.
+
 - **What it is**: A six-piece skincare set sold by Atomy and manufactured by Kolmar Korea (toner, ampoule, serum, lotion, eye complex, nourishing cream). The technology and raw materials are provided by Kolmar BNH. The total volume across the six is **465 mL**.
 - **Price · PV**: Korean official shop **KRW 198,000 / 100,000 PV** (2026-12-30, with coupon). That's about KRW 426 per mL.
 - **Functional claims**: Of the six, **five (toner, ampoule, serum, eye complex, nourishing cream) are functional cosmetics.** The toner is whitening; the serum and nourishing cream are wrinkle improvement; the ampoule and eye complex are dual-functional, whitening and wrinkle improvement. **Only the lotion has no efficacy claim.**

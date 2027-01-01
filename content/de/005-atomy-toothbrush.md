@@ -18,6 +18,8 @@ Die Atomy Zahnbürste wird als „eine Bürste pro Sekunde“ und „200 Million
 
 ## Zusammenfassung in 30 Sekunden
 
+> 💰 **Offizieller Atomy-EU-Shop für Deutschland (geprüft am 02.01.2027)**: Toothbrush 7.99 EUR / 5,000 PV — https://eu.atomy.com/product/700510. Deutschland kauft über den gemeinsamen Atomy-Europe-Shop (https://eu.atomy.com) in Euro.
+
 - **Was es ist**: **normale Gebrauchszahnbürste** von Deotech Korea (kein Arzneimittel-fremdes Produkt). Borsten Goldpulver + PBT, Stiel PCTG, Kappe PP.
 - **Größe·Preis**: Normal 1 Packung(8 Stück) **9.600 Won / 4.800 PV**(Stück 1.200 Won) · Kompakt 1 Packung(8 Stück) **9.400 Won / 3.600 PV**(Stück 1.175 Won) (30.12.2026).
 - **Borste**: **0,18 mm Superfeinborste**, Spitze **auf ≤0,03 mm abgerundet**. Für weniger Zahnfleischreizung.

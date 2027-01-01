@@ -20,6 +20,8 @@ This article compares the official shop's product information, ingredient list, 
 
 ## 30-second summary
 
+> 💰 **Official mall price (checked 2027-01-02)**: US: USD 24.00 / 11,000 PV (https://us.atomy.com/product/A00121) · UK: GBP 19.50 / 9,000 PV (https://uk.atomy.com/product/B00121) · SG: SGD 32 non-member / 28 member (https://sg.atomy.com/product/S00121). Singapore does not display PV publicly.
+
 - **What it is**: Health functional food (food type: **vitamin C 500 mg**). 2 g × 90 sticks (180 g). Sold by Atomy Co., Ltd. (Gongju, Chungnam); manufactured by Kolmar BNH Co., Ltd. Sejong Plant 3 (Jeonui-myeon, Sejong); R&D by Kolmar BNH. 24 months from manufacture.
 - **Price·PV**: **KRW 20,800 / 7,500 PV** (2027-01-01, coupon applied). 90-day supply → about **KRW 231 per day**, KRW 231 per stick, about **KRW 11,556 per 100 g**.
 - **Content**: Per stick (2 g): **vitamin C 500 mg (500%)**, 8 kcal, carbohydrate 2 g (1%), protein 0 g, fat 0 g, sodium 10 mg (1%). The vitamin C is **ascorbic acid + sodium L-ascorbate**.

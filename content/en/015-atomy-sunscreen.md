@@ -20,6 +20,8 @@ This article compares the official product information, full ingredient lists, d
 
 ## 30-second summary
 
+> 💰 **Official mall price (checked 2027-01-02)**: US: USD 12.00 / 6,000 PV, white · beige (https://us.atomy.com/product/A00275) · UK: not carried (product page unavailable) · SG: SGD 14 non-member / 12 member, white · beige (https://sg.atomy.com/product/S00275). Singapore does not display PV publicly.
+
 - **What it is**: Atomy Sunscreen (ATOMY SUNSCREEN). **UV-blocking functional cosmetic** (MFDS reviewed: SPF50+ / PA+++). 60 mL. **White 000270 / Beige 000280** (single), **4-packs 000274 / 000284**. Seller Atomy Co., Ltd.; technology and raw materials Kolmar BNH (SBT); manufacturer **Kolmar Korea Co., Ltd.** **30 months** from manufacture, **12 months after opening**.
 - **Price·PV**: single **KRW 8,000 / 2,500 PV** (PV ratio 31.25%). 4-pack **KRW 30,600 / 10,000 PV** (free shipping, KRW 7,650 each). KRW 133 per mL single, KRW 128 per mL in a 4-pack. Orders under KRW 30,000 carry KRW 2,900 shipping → one tube alone costs **KRW 10,900** delivered.
 - **Protection**: **SPF50+** (UVB) · **PA+++** (UVA, PPD 8–16). The same brand has PA++++ products (Absolute Essence Sun, Sun Stick).

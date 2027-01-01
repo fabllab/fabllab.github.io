@@ -20,6 +20,8 @@ This article compares the official product information, ingredients, nutrition f
 
 ## 30-second summary
 
+> 💰 **Official mall price (checked 2027-01-02)**: US: USD 77.00 / 37,000 PV (https://us.atomy.com/product/A00183) · UK: GBP 62.00 / 30,000 PV (https://uk.atomy.com/product/B00183) · SG: SGD 127 non-member / 110 member (https://sg.atomy.com/product/S00183). Singapore does not display PV publicly.
+
 - **What it is**: Atomy Pomegranate Beauty (Korean name: Seongnyu Miin), product code 000183. Food type **individually recognised health functional food / pomegranate concentrate**. 15 g × 60 sticks (900 g), jelly stick. Seller Atomy Co., Ltd. (Gongju, Chungnam); R&D Kolmar BNH Co., Ltd. (Sejong); contract manufacturer H&G Co., Ltd. (Sejong). **18 months** from manufacture.
 - **Price·PV**: **KRW 66,000 / 25,000 PV** (free shipping). 30-day supply → **KRW 2,200 per day** (2 sticks), **KRW 1,100 per stick**, **KRW 7,333 per 100 g**.
 - **Core ingredient**: **pomegranate concentrate 13.3 g/day (2 sticks)** — about 44% of the 30 g. Individually recognised No. 2014-22 (ellagic acid 0.24%, **from Türkiye**). The ingredient was recognised for **HLscience Co., Ltd.** on 2014-05-22.

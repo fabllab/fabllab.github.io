@@ -20,6 +20,8 @@ This article does not repeat promotional wording from Atomy or Kolmar BNH. It se
 
 ## 30-second summary
 
+> 💰 **Official mall price (checked 2027-01-02)**: US: USD 105.00 / 66,000 PV (https://us.atomy.com/product/A00001) · UK: GBP 93.00 / 73,000 PV, HemoHIM G (https://uk.atomy.com/product/B90101) · SG: SGD 164 non-member / 143 member (https://sg.atomy.com/product/S00001). Singapore does not display PV publicly.
+
 - **What it is**: An **individually recognized health functional food** sold by Atomy and manufactured by Kolmar BNH. The ingredient name is `HemoHIM Angelica and Others Mixed Extract`, and the MFDS recognition number is **No. 2006-17** (17 August 2006).
 - **Recognized functions**: ① May help improve immune function ② May help relieve fatigue (added September 2023). "May help" means it is not prevention or treatment of disease.
 - **Form and intake**: 20 mL × 60 pouches (1,200 mL). Twice a day, one pouch each time. The Korean official shop price is **KRW 148,000 / 100,000 PV** (2026-12-30, with coupon), about KRW 4,933 a day.

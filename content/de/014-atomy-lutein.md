@@ -20,6 +20,8 @@ Der Beitrag vergleicht die offiziellen Produktdaten, Zutatenliste, Nährwerte un
 
 ## 30-Sekunden-Zusammenfassung
 
+> 💰 **Offizieller Atomy-EU-Shop für Deutschland (geprüft am 02.01.2027)**: Eye Lutein 32.00 EUR / 15,000 PV — https://eu.atomy.com/product/700173. Deutschland kauft über den gemeinsamen Atomy-Europe-Shop (https://eu.atomy.com) in Euro.
+
 - **Was es ist**: Atomy Eye Lutein (ATOMY EYE LUTEIN), Code 000173. Lebensmitteltyp **Health-Functional-Food**. 500 mg × 90 Kapseln (45 g), eine Flasche. Vertrieb Atomy Co., Ltd. (Gongju, Chungnam); Hersteller **Kolmar BNH, Werk Eumseong**. **24 Monate** ab Herstellung.
 - **Preis·PV**: **27.000 Won / 9.500 PV** (PV-Anteil 35,2 %). 90 Tage → **300 Won pro Tag**, 9.000 Won pro 30 Tage, **60.000 Won pro 100 g**. Bestellungen unter 30.000 Won kosten 2.900 Won Versand; eine Flasche kostet **29.900 Won**.
 - **Drei funktionelle Stoffe (pro Kapsel)**: **Lutein 20 mg** (Ringelblumen-Extrakt) · **Vitamin A 230 µgRE** (33 %) · **Zink 4,5 mg** (53 %).

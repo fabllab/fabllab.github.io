@@ -20,6 +20,8 @@ Bu yazı resmî ürün bilgisi, içerik listesi, besin değerleri ve uyarıları
 
 ## 30 saniyede özet
 
+> 💰 **Türkiye resmî mağaza fiyatı (02.01.2027 kontrolü)**: Lutein 1.419,29 TL; PV oturum açtıktan sonra görüntülenir — https://tr.atomy.com/product/E90173
+
 - **Kimlik**: Atomy Eye Lutein (ATOMY EYE LUTEIN), kod 000173. Gıda türü **takviye edici gıda**. 500 mg × 90 kapsül (45 g), 1 şişe. Satıcı Atomy Co., Ltd. (Gongju, Chungnam); üretici **Kolmar BNH Eumseong fabrikası**. Üretimden itibaren **24 ay**.
 - **Fiyat·PV**: **27.000 won / 9.500 PV** (PV oranı %35,2). 90 günlük → **günde 300 won**, 30 günde 9.000 won, 100 g'da **60.000 won**. 30.000 won altındaki siparişe 2.900 won kargo eklenir; tek şişe **29.900 won**.
 - **Üç fonksiyonel bileşen (kapsül başına)**: **lutein 20 mg** (aynısafa çiçeği ekstresi) · **A vitamini 230 µgRE** (%33) · **çinko 4,5 mg** (%53).

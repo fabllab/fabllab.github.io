@@ -20,6 +20,8 @@ Bu yazı resmî mağazanın gıda türü, içerik, besin bilgileri ve uyarılar�
 
 ## 30 saniye özeti
 
+> 💰 **Türkiye resmî mağaza fiyatı (02.01.2027 kontrolü)**: Bu ürün Türkiye resmî mağazasında satılmıyor; farklı bir ürün olan Vegetable Algae Omega 3 (E04006, 2.241,96 TL) bulunuyor.
+
 - **Nedir**: takviye edici gıda (gıda türü: **EPA ve DHA içeren yağ, E vitamini**). 550 mg × 180 yumuşak kapsül (99 g). Satıcı Atomy; üretici Kolmar BNH Eumseong fabrikası (Ar-Ge Sejong). Üretimden itibaren 24 ay.
 - **Fiyat · PV**: **21.200 won / 7.000 PV** (31.12.2026). Günde 2 kapsülle **90 günlük** → günde yaklaşık **236 won**, 100 mg EPA+DHA başına yaklaşık **34 won**.
 - **İçerik**: günlük 2 kapsül (1.100 mg) → **EPA+DHA 700 mg**, E vitamini 3,5 mg α-TE (%32), 9 kcal, yağ 1 g (%2), sodyum 0 mg.

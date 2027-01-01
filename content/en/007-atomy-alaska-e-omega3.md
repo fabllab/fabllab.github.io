@@ -20,6 +20,8 @@ This article compares the official shop's food type, ingredients, nutrition fact
 
 ## 30-second summary
 
+> 💰 **Official mall price (checked 2027-01-02)**: US: not carried — rTG Omega 3 (USD 35.00 / 18,000 PV, A04041) is a different product · UK: GBP 20.00 / 9,000 PV (https://uk.atomy.com/product/B00111) · SG: SGD 36 non-member / 31 member (https://sg.atomy.com/product/S00111). Singapore does not display PV publicly.
+
 - **What it is**: health functional food (food type: **oil containing EPA and DHA, vitamin E**). 550 mg × 180 softgels (99 g). Seller Atomy Co., Ltd.; manufacturer Kolmar BNH Co., Ltd. Eumseong plant (R&D Sejong). 24 months from manufacture.
 - **Price · PV**: **KRW 21,200 / 7,000 PV** (2026-12-31). At two softgels a day that is a **90-day supply** → about **KRW 236 per day**, about **KRW 34 per 100 mg EPA+DHA**.
 - **Content**: per daily serving of 2 softgels (1,100 mg) — **EPA+DHA 700 mg**, vitamin E 3.5 mg α-TE (32%), 9 kcal, fat 1 g (2%), sodium 0 mg.

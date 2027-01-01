@@ -20,6 +20,8 @@ Dieser Artikel vergleicht Produktangaben, vollständige Inhaltsstoffe und Preise
 
 ## Zusammenfassung in 30 Sekunden
 
+> 💰 **Offizieller Atomy-EU-Shop für Deutschland (geprüft am 02.01.2027)**: Evening Care 4 Set 37.00 EUR / 14,000 PV — https://eu.atomy.com/product/700351. Deutschland kauft über den gemeinsamen Atomy-Europe-Shop (https://eu.atomy.com) in Euro.
+
 - **Was es ist**: ein vierteiliges Kosmetikset (Deep Cleanser 150 mL · Foam Cleanser 150 mL · Peeling Gel 120 mL · Peel-Off Mask 120 mL, **540 mL**). Verantwortlicher Vertreiber Atomy; Technik und Rohstoffe Kolmar BNH (SBT); Hersteller Kolmar Korea; Herstellungsland Südkorea.
 - **Funktion**: alle vier sind **normale Kosmetik** — das offizielle Feld „Prüfung als funktionelle Kosmetik" heißt **„nicht zutreffend"**. Keine Aufhellungs- oder Faltenminderungsaussage.
 - **Preis · PV**: Set **35.200 Won / 12.000 PV** · einzeln **je 8.800 Won / 3.000 PV** (Deep 150, Foam 150, Peeling 120, Peel-Off 120 mL — vier zusammen 35.200 Won) · 4er-Packung **33.600 Won / 12.000 PV** (Stück 8.400 Won) (31.12.2026).

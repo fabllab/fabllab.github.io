@@ -20,6 +20,8 @@ Bu yazı, resmî mağazanın ürün bilgisi, tam içerikleri ve fiyatlarını yu
 
 ## 30 saniye özeti
 
+> 💰 **Türkiye resmî mağaza fiyatı (02.01.2027 kontrolü)**: Evening Care Set 1.873,27 TL; PV oturum açtıktan sonra görüntülenir — https://tr.atomy.com/product/E00351
+
 - **Nedir**: dört parçalı kozmetik set (Deep Cleanser 150 mL · Foam Cleanser 150 mL · Peeling Gel 120 mL · Peel-Off Mask 120 mL, toplam **540 mL**). Kozmetik sorumlu satıcı Atomy; teknoloji ve hammadde Kolmar BNH (SBT); üretici Kolmar Korea; menşe Güney Kore.
 - **İşlev**: dördü de **genel kozmetik** — resmî "fonksiyonel kozmetik incelemesi" alanı **"yok"**. Beyazlatma veya kırışıklık iddiası yoktur.
 - **Fiyat · PV**: set **35.200 won / 12.000 PV** · tekli **her biri 8.800 won / 3.000 PV** (Deep 150, Foam 150, Peeling 120, Peel-Off 120 mL — dördü 35.200 won) · 4'lü kutu **33.600 won / 12.000 PV** (adet 8.400 won) (31.12.2026).

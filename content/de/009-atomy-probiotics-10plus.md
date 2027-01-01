@@ -20,6 +20,8 @@ Dieser Artikel vergleicht die Produktangaben, Zutatenliste, Nährwerte und Hinwe
 
 ## Zusammenfassung in 30 Sekunden
 
+> 💰 **Offizieller Atomy-EU-Shop für Deutschland (geprüft am 02.01.2027)**: Biotics 10 Plus (60 Sachets, 150 g) 29.50 EUR / 15,000 PV — https://eu.atomy.com/product/700160. Deutschland kauft über den gemeinsamen Atomy-Europe-Shop (https://eu.atomy.com) in Euro.
+
 - **Was es ist**: Nahrungsergänzungsmittel (Lebensmitteltyp: **Probiotika**). 2,5 g × 30 Sticks × 4 Boxen (300 g), Pulverstick. Vertrieb Atomy Co., Ltd. (Gongju, Chungnam); Hersteller Kolmar BNH Co., Ltd. Werk Eumseong (Eumseong, Chungbuk); Entwicklung Kolmar BNH. **12 Monate** ab Herstellung.
 - **Preis·PV**: **56.800 Won / 21.500 PV** (kostenloser Versand, 01.01.2027). 120 Tage → etwa **473 Won pro Tag**, 473 Won pro Stick, etwa **18.933 Won pro 100 g**.
 - **Keimzahl**: **3.000.000.000 CFU (3 Mrd.) garantiert pro Stick (2,5 g)**. Die offizielle Formulierung lautet „30 Mrd. enthalten, 3 Mrd. Aufnahme garantiert“.

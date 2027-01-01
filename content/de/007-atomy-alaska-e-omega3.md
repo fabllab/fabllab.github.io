@@ -20,6 +20,8 @@ Dieser Artikel vergleicht die offiziellen Angaben zu Lebensmitteltyp, Inhaltssto
 
 ## Zusammenfassung in 30 Sekunden
 
+> 💰 **Offizieller Atomy-EU-Shop für Deutschland (geprüft am 02.01.2027)**: Alaska E-Omega 3 22.50 EUR / 9,000 PV — https://eu.atomy.com/product/700111. Deutschland kauft über den gemeinsamen Atomy-Europe-Shop (https://eu.atomy.com) in Euro.
+
 - **Was es ist**: Nahrungsergänzungsmittel (Lebensmitteltyp: **Öl mit EPA und DHA, Vitamin E**). 550 mg × 180 Weichkapseln (99 g). Vertreiber Atomy; Hersteller Kolmar BNH Werk Eumseong (F&E Sejong). 24 Monate ab Herstellung.
 - **Preis · PV**: **21.200 Won / 7.000 PV** (31.12.2026). Bei 2 Kapseln täglich eine **90-Tage-Packung** → etwa **236 Won pro Tag**, etwa **34 Won pro 100 mg EPA+DHA**.
 - **Gehalt**: pro Tagesdosis 2 Kapseln (1.100 mg) — **EPA+DHA 700 mg**, Vitamin E 3,5 mg α-TE (32 %), 9 kcal, Fett 1 g (2 %), Natrium 0 mg.

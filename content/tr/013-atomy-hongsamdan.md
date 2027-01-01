@@ -20,6 +20,8 @@ Bu yazı resmî ürün bilgisi, içerik, beslenme ve uyarıları; yurt dışı m
 
 ## 30 saniyelik özet
 
+> 💰 **Türkiye resmî mağaza fiyatı (02.01.2027 kontrolü)**: Hongsamdan 3.810,61 TL; PV oturum açtıktan sonra görüntülenir — https://tr.atomy.com/product/E00107
+
 - **Nedir**: Atomy Hongsamdan (ATOMY HONGSAMDAN, KOREAN RED GINSENG SPHERICAL GRANULE), kod 000108. Gıda türü **sağlık fonksiyonel gıdası / kırmızı ginseng**. 1 g × 60 saşe (60 g), saşede granül. Satıcı Atomy Co., Ltd. (Gongju, Chungnam); **Ar-Ge ve üretici Hongsamdan Co., Ltd.** (3520 Charyeong-ro, Jingan-myeon, Gongju, Chungnam). Üretimden itibaren **24 ay**.
 - **Fiyat·PV**: **80.000 won / 40.000 PV** (ücretsiz kargo). 60 günlük → günde **1.333 won** (1 saşe), saşe başına 1.333 won, 100 g'da **133.333 won**. Hediye seti (özel ambalaj) **82.500 won / 40.000 PV**.
 - **Hammadde**: **%100 4 yıllık kırmızı ginseng** [Kore kırmızı ginseng konsantre tozu %97 (ginsenozit Rg1·Rb1·Rg3 toplamı 20,7 mg/g; kuru madde %93+) + Kore kırmızı ginseng tozu %3 (4 mg/g; kuru madde %93+)]. **Dolgu maddesi, tatlandırıcı, aroma yok.**

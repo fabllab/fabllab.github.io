@@ -20,6 +20,8 @@ Bu yazı Atomy ve Kolmar'ın tanıtım ifadelerini kopyalamadan; resmî mağazan
 
 ## 30 saniyede özet
 
+> 💰 **Türkiye resmî mağaza fiyatı (02.01.2027 kontrolü)**: Absolute CellActive Cilt Bakım Seti 11.019,60 TL; PV oturum açtıktan sonra görüntülenir (halka açık sayfada gösterilmez) — https://tr.atomy.com/product/E00207
+
 - **Kimlik**: Atomy'nin sattığı, Kolmar Korea'nın ürettiği 6 ürünlük cilt bakımı seti (tonik, ampul, serum, losyon, göz kompleksi, besleyici krem). Teknoloji ve hammaddeler Kolmar BNH'den geliyor. Toplam hacim **465 mL**.
 - **Fiyat·PV**: Kore resmî mağazası **198.000 won / 100.000 PV** (30.12.2026, kupon uygulanmış). Hacme göre mL başına yaklaşık 426 won.
 - **Fonksiyonel beyan**: 6 ürünün **5'i fonksiyonel kozmetik**: tonik aydınlatıcı; serum ve besleyici krem kırışıklık karşıtı; ampul ve göz kompleksi hem aydınlatıcı hem kırışıklık karşıtı. **Yalnızca losyonda etki beyanı yok.**

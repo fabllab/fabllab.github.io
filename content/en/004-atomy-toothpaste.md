@@ -18,6 +18,8 @@ Atomy Toothpaste is one of Atomy's flagship household products, promoted as "100
 
 ## 30-second summary
 
+> 💰 **Official mall price (checked 2027-01-02)**: US: USD 22.00 / 6,000 PV, 50 g USD 6.00 / 4,000 PV (https://us.atomy.com/product/A00505) · UK: GBP 16.50 / 3,800 PV (200 g × 5), 50 g × 4 GBP 5.50 / 2,000 PV (https://uk.atomy.com/product/B00501) · SG: SGD 26 non-member / 23 member (5-pack), 50 g × 4 SGD 9 / 8 (https://sg.atomy.com/product/S00505). Singapore does not display PV publicly.
+
 - **What it is**: A **quasi-drug dentifrice** manufactured by Kolmar Korea, with technology and raw materials provided by Kolmar BNH. Its current official name is "Atomy Toothpaste Plus"; the former name "Atomy Propolis Toothpaste" was upgraded in 2017.
 - **Sizes · prices**: 200 g × 5 (one set) **KRW 16,800 / 3,000 PV**; 50 g × 4 (one set) **KRW 4,600 / 1,000 PV** (2026-12-30, with coupon). The large 200 g size works out to about KRW 1,680 per 100 g.
 - **Fluoride**: **663 ppm (0.0663%)**. Within the quasi-drug dentifrice allowance (1,500 ppm or less), it is a **low-fluoride toothpaste designed below 1,000 ppm**. It's a concentration good for children and adults to share, while the MFDS recommends 1,000 ppm or more for adults at high risk of cavities.

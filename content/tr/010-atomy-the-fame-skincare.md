@@ -20,6 +20,8 @@ Bu yazı resmî ürün bilgisini, **dört ürünün tam içerik listesini**, Koz
 
 ## 30 saniyelik özet
 
+> 💰 **Türkiye resmî mağaza fiyatı (02.01.2027 kontrolü)**: THE FAME Cilt Bakım Seti (eski 5'li versiyon) 5.234,28 TL; PV oturum açtıktan sonra görüntülenir — https://tr.atomy.com/product/E00003
+
 - **Nedir**: Atomy Skin Care System The Fame — 4'lü set (tonik, serum, losyon, krem). Satıcı Atomy; teknoloji·hammadde Kolmar BNH; üretici Kolmar Korea; menşe Kore.
 - **Fiyat**: set **96.800 won / 48.000 PV** (ücretsiz kargo). Tekliler toplamı 104.200 won / 52.500 PV → set **7.400 won (%7,1) ve 4.500 PV** tasarruf. 425 mL sette mL başına **yaklaşık 227,8 won**.
 - **İçerik**: Treatment Toner 180 mL · Face & Eye Serum 65 mL · Balancing Lotion 125 mL · Barrier Cream 55 mL. Kremin **yedek dolumu 20.800 won / 10.500 PV** (tekli 25.800).

@@ -20,6 +20,8 @@ Dieser Text übernimmt keine Werbesprüche von Atomy oder Kolmar, sondern vergle
 
 ## Zusammenfassung in 30 Sekunden
 
+> 💰 **Offizieller Atomy-EU-Shop für Deutschland (geprüft am 02.01.2027)**: Absolute Skincare Set 195.00 EUR / 115,000 PV — https://eu.atomy.com/product/700207. Deutschland kauft über den gemeinsamen Atomy-Europe-Shop (https://eu.atomy.com) in Euro.
+
 - **Was es ist**: Ein 6er-Hautpflegeset, das Atomy verkauft und Kolmar Korea herstellt (Toner, Ampulle, Serum, Lotion, Augenkomplex, Nährcreme). Technologie und Rohstoffe liefert Kolmar BNH. Gesamtmenge **465 mL**.
 - **Preis·PV**: Offizieller Shop Südkorea **198.000 Won / 100.000 PV** (30.12.2026, mit Gutschein). Umgerechnet rund 426 Won pro mL.
 - **Funktionsangaben**: **5 von 6 Produkten sind funktionelle Kosmetika**: Toner aufhellend; Serum und Nährcreme gegen Falten; Ampulle und Augenkomplex doppelfunktionell (Aufhellung und Falten). **Nur die Lotion hat keine Wirkungsangabe.**

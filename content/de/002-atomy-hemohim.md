@@ -20,6 +20,8 @@ Dieser Text übernimmt keine Werbeformulierungen von Atomy oder Kolmar BNH, sond
 
 ## In 30 Sekunden
 
+> 💰 **Offizieller Atomy-EU-Shop für Deutschland (geprüft am 02.01.2027)**: HemoHIM G 105.00 EUR / 73,000 PV — https://eu.atomy.com/product/790101. Deutschland kauft über den gemeinsamen Atomy-Europe-Shop (https://eu.atomy.com) in Euro.
+
 - **Was es ist**: ein **Nahrungsergänzungsmittel mit individuell zugelassener Zutat**, vertrieben von Atomy, hergestellt von Kolmar BNH. Zutatenname `HemoHIM Mischtextrakt aus Engelwurz u. a.`, MFDS-Zulassungsnummer **2006-17** (17. August 2006).
 - **Zugelassene Funktion**: ① Kann zur Verbesserung der Immunfunktion beitragen ② Kann zur Verringerung von Müdigkeit beitragen (September 2023 ergänzt). „Kann beitragen“ bedeutet nicht Vorbeugung oder Behandlung von Krankheiten.
 - **Form und Einnahme**: 20 mL × 60 Sachets (1.200 mL). Zweimal täglich 1 Sachet. Preis im koreanischen offiziellen Shop: **148.000 Won / 100.000 PV** (30.12.2026, mit Coupon) — rund 4.933 Won pro Tag.

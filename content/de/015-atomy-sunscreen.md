@@ -20,6 +20,8 @@ Der Beitrag vergleicht die offiziellen Angaben, vollständigen Inhaltsstoffliste
 
 ## 30-Sekunden-Zusammenfassung
 
+> 💰 **Offizieller Atomy-EU-Shop für Deutschland (geprüft am 02.01.2027)**: Im gemeinsamen Atomy-Europe-Shop (https://eu.atomy.com) ist der Atomy Sunscreen 60 mL am 02.01.2027 nicht verfügbar (Produktseite nicht abrufbar); es gibt das andere Produkt Absolute Essence Sunscreen (700276, 12.50 EUR / 6,000 PV).
+
 - **Was es ist**: Atomy Sonnencreme (ATOMY SUNSCREEN). **UV-Schutz-Kosmetik** (MFDS: SPF50+ / PA+++). 60 mL. **Weiß 000270 / Beige 000280** (einzeln), **4er 000274 / 000284**. Vertrieb Atomy Co., Ltd.; Technologie und Rohstoffe Kolmar BNH (SBT); Hersteller **Kolmar Korea Co., Ltd.** **30 Monate** ab Herstellung, **12 Monate nach dem Öffnen**.
 - **Preis·PV**: einzeln **8.000 Won / 2.500 PV** (PV-Anteil 31,25 %). 4er **30.600 Won / 10.000 PV** (versandfrei, 7.650 Won/Stück). Pro mL einzeln 133 Won, im 4er 128 Won. Unter 30.000 Won 2.900 Won Versand → eine Tube **10.900 Won**.
 - **Schutz**: **SPF50+** (UVB) · **PA+++** (UVA, PPD 8–16). Dieselbe Marke hat PA++++-Produkte (Absolute Essence Sun, Sun Stick).

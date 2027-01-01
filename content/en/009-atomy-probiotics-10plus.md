@@ -20,6 +20,8 @@ This article compares the official shop's product information, ingredient list, 
 
 ## 30-second summary
 
+> 💰 **Official mall price (checked 2027-01-02)**: US: not carried — US Probiotics (USD 40.00 / 20,000 PV, A04011) is a different product · UK: GBP 27.50 / 15,000 PV, 60 pouches (https://uk.atomy.com/product/B00160) · SG: SGD 49 non-member / 43 member (https://sg.atomy.com/product/S00160). Singapore does not display PV publicly.
+
 - **What it is**: Health functional food (food type: **probiotics**). 2.5 g × 30 sticks × 4 boxes (300 g), powder stick. Sold by Atomy Co., Ltd. (Gongju, Chungnam); manufactured by Kolmar BNH Co., Ltd. Eumseong Plant (Eumseong, Chungbuk); R&D by Kolmar BNH. **12 months** from manufacture.
 - **Price·PV**: **KRW 56,800 / 21,500 PV** (free shipping, 2027-01-01). 120-day supply → about **KRW 473 per day**, KRW 473 per stick, about **KRW 18,933 per 100 g**.
 - **Bacteria count**: **3,000,000,000 CFU (3 billion) guaranteed per stick (2.5 g)**. The official wording is "30 billion contained, 3 billion intake guaranteed".
